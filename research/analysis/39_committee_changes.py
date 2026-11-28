@@ -10,6 +10,7 @@ from docx.text.paragraph import Paragraph
 
 SRC, PIE, OUT, MODE = sys.argv[1:5]
 ABS_LS = float(sys.argv[5]) if len(sys.argv) > 5 else 1.15
+FIG11_SCALE = float(sys.argv[6]) if len(sys.argv) > 6 else 0.85
 MARKED = MODE == 'marked'
 d = Document(SRC); body = d.element.body
 W = '{http://www.w3.org/XML/1998/namespace}space'
@@ -59,6 +60,10 @@ def replace(par, old, new, label=None, highlight=True):
         else:
             r.text = after
     if label: log.append(label)
+
+def nxt_text(p):
+    n = p._p.getnext()
+    return ptext(n) if n is not None and n.tag == qn('w:p') else ''
 
 def append_text(par, text):
     r0 = par.runs[-1]
@@ -126,11 +131,15 @@ for t in d.tables:
 log.append('Significance threshold written as p ≤ 0.05 throughout')
 
 # =============================================================== 5. results: pie charts and the shorter Table 3.1
+# Figure 1.1 slightly smaller so it stays on the page with the hypotheses instead of standing alone
+# (Figure 6 becomes Figure 3.6, which sits above Table 3.10)
+for cap_start, sc in (('Figure 1.', 0.8), ('Figure 6.', 0.85)):
+    fig_ = next(p for p in paras() if p._p.find('.//' + qn('w:drawing')) is not None and nxt_text(p).startswith(cap_start))
+    for tag in ('{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}extent', '{http://schemas.openxmlformats.org/drawingml/2006/main}ext'):
+        for e in fig_._p.iter(tag):
+            e.set('cx', str(int(int(e.get('cx')) * sc))); e.set('cy', str(int(int(e.get('cy')) * sc)))
 res = find('All 300 participants completed the questionnaire')
 replace(res, '(Table 1)', '(Figure 3.1, Table 3.1)')
-def nxt_text(p):
-    n = p._p.getnext()
-    return ptext(n) if n is not None and n.tag == qn('w:p') else ''
 fig2_img = next(p for p in paras() if p._p.find('.//' + qn('w:drawing')) is not None and nxt_text(p).startswith('Figure 2.'))
 img_p = copy.deepcopy(fig2_img._p)
 for r in img_p.findall(qn('w:r')): img_p.remove(r)
@@ -222,8 +231,14 @@ for ti in (7, 8, 9, 10, 11, 12):
     for j in pcols:                                   # room for "<0.001***" on one line
         w = int(gcs[j].get(qn('w:w')))
         if w < 1060:
-            donor = max((k for k in range(1, len(gcs)) if k not in pcols), key=lambda k: int(gcs[k].get(qn('w:w'))))
-            gcs[donor].set(qn('w:w'), str(int(gcs[donor].get(qn('w:w'))) - (1060 - w))); gcs[j].set(qn('w:w'), '1060')
+            # take the width from the two widest short-number columns (never the long "Adjusted effect" text)
+            cand = [k for k in range(1, len(gcs)) if k not in pcols and not hdr[k].startswith('Adjusted effect')]
+            donors = sorted(cand, key=lambda k: -int(gcs[k].get(qn('w:w'))))[:2]
+            need = 1060 - w
+            for n_, k in enumerate(donors):
+                cut = need // len(donors) + (need % len(donors) if n_ == 0 else 0)
+                gcs[k].set(qn('w:w'), str(int(gcs[k].get(qn('w:w'))) - cut))
+            gcs[j].set(qn('w:w'), '1060')
     nxt = t._tbl.getnext()
     if ptext(nxt).startswith('Note. p: Mann–Whitney'):
         np_ = Paragraph(nxt, d._body)
@@ -313,10 +328,20 @@ for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5.
     sp_ = h._p.makeelement(qn('w:p'), {}); ppr = sp_.makeelement(qn('w:pPr'), {})
     if title != '1. Introduction': ppr.append(ppr.makeelement(qn('w:pageBreakBefore'), {}))
     ppr.append(ppr.makeelement(qn('w:spacing'), {qn('w:before'): '0', qn('w:after'): '4400'})); sp_.append(ppr)
+    prev = h._p.getprevious()                         # drop empty leftover paragraphs before the title page (they spill onto a blank page)
+    while prev is not None and prev.tag == qn('w:p') and not ptext(prev).strip() and prev.find('.//' + qn('w:drawing')) is None \
+            and prev.find('.//' + qn('w:sectPr')) is None and prev.find('.//' + qn('w:br')) is None:
+        nxt_prev = prev.getprevious(); prev.getparent().remove(prev); prev = nxt_prev
     h._p.addprevious(sp_)
     brk = h._p.makeelement(qn('w:p'), {}); rr = brk.makeelement(qn('w:r'), {}); rr.append(rr.makeelement(qn('w:br'), {qn('w:type'): 'page'})); brk.append(rr)
     h._p.addnext(brk)
 log.append('Each chapter starts with its own title page (Introduction, Method, Results, Discussion, Conclusions and Recommendations)')
+
+# picture paragraphs at single line spacing: the 1.5 line spacing was inflating each picture's line and pushing
+# Figure 1.1 and Table 3.10 onto pages of their own
+for p in paras():
+    if p._p.find('.//' + qn('w:drawing')) is not None: p.paragraph_format.line_spacing = 1.0
+log.append('Figures given single line spacing so Figure 1.1 and Table 3.10 sit on the previous page')
 
 d.save(OUT)
 print('\n'.join('- ' + x for x in log)); print('NEWREF', NEW)
