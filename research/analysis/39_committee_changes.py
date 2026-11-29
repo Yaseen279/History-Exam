@@ -313,29 +313,63 @@ for p in new_list:
 log.append(f'References renumbered in order of first citation (Vancouver); SPSS added as reference {NEW[99]}; {changed} citations renumbered')
 
 # =============================================================== 10. chapter title pages
+# Each chapter (and the references) opens on its own page: a large pale chapter number, a letter-spaced "CHAPTER ONE" label, then the chapter
+# name in large bold navy between two navy rules, set a little above the middle of the page; the text starts on the next page.
 from docx.enum.style import WD_STYLE_TYPE
+NAVY, STEEL, PALE = '1F3B4D', '3F6E8C', 'BFD3E2'
 chap_style = d.styles.add_style('Chapter Title', WD_STYLE_TYPE.PARAGRAPH)
 chap_style.base_style = d.styles['Heading 1']; chap_style.next_paragraph_style = d.styles['Normal']
-chap_style.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER; chap_style.font.size = Pt(36); chap_style.font.bold = True
 _ppr = chap_style.element.get_or_add_pPr(); _ppr.append(_ppr.makeelement(qn('w:outlineLvl'), {qn('w:val'): '0'}))
-for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5. Conclusions and Recommendations'):
+def E(parent, tag, **attrs):
+    e = parent.makeelement(qn(tag), {qn('w:' + k): v for k, v in attrs.items()}); parent.append(e); return e
+def rpr(r_el, size, color, bold=True, spacing=None):
+    old = r_el.find(qn('w:rPr'))
+    if old is not None: r_el.remove(old)
+    rp = r_el.makeelement(qn('w:rPr'), {}); r_el.insert(0, rp)
+    if bold: E(rp, 'w:b'); E(rp, 'w:bCs')
+    E(rp, 'w:color', val=color)
+    if spacing: E(rp, 'w:spacing', val=str(spacing))
+    E(rp, 'w:sz', val=str(size * 2)); E(rp, 'w:szCs', val=str(size * 2))
+WORDS = {'1': 'ONE', '2': 'TWO', '3': 'THREE', '4': 'FOUR', '5': 'FIVE', '6': 'SIX'}
+for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5. Conclusions and Recommendations', '6. References'):
     h = next(p for p in paras() if p.style.name == 'Heading 1' and ptext(p._p).strip() == title)
-    h.style = chap_style
-    pf = h.paragraph_format; pf.alignment = WD_ALIGN_PARAGRAPH.CENTER; pf.space_before = Pt(0); pf.page_break_before = False
-    for r in h.runs: r.font.size = Pt(36); r.font.bold = True
-    mark_par(h._p)
-    # spacer paragraph places the title in the middle of its own page (space-before is dropped at the top of a page)
-    sp_ = h._p.makeelement(qn('w:p'), {}); ppr = sp_.makeelement(qn('w:pPr'), {})
-    if title != '1. Introduction': ppr.append(ppr.makeelement(qn('w:pageBreakBefore'), {}))
-    ppr.append(ppr.makeelement(qn('w:spacing'), {qn('w:before'): '0', qn('w:after'): '4400'})); sp_.append(ppr)
+    num, name = title.split('. ', 1)
     prev = h._p.getprevious()                         # drop empty leftover paragraphs before the title page (they spill onto a blank page)
     while prev is not None and prev.tag == qn('w:p') and not ptext(prev).strip() and prev.find('.//' + qn('w:drawing')) is None \
             and prev.find('.//' + qn('w:sectPr')) is None and prev.find('.//' + qn('w:br')) is None:
         nxt_prev = prev.getprevious(); prev.getparent().remove(prev); prev = nxt_prev
+    # spacer: positions the block on the page (space before is dropped at the top of a page, space after is not)
+    sp_ = h._p.makeelement(qn('w:p'), {}); ppr = E(sp_, 'w:pPr')
+    if num != '1': E(ppr, 'w:pageBreakBefore')
+    E(ppr, 'w:spacing', before='0', after='2600', line='240', lineRule='auto')
     h._p.addprevious(sp_)
-    brk = h._p.makeelement(qn('w:p'), {}); rr = brk.makeelement(qn('w:r'), {}); rr.append(rr.makeelement(qn('w:br'), {qn('w:type'): 'page'})); brk.append(rr)
+    # large pale chapter number
+    big = h._p.makeelement(qn('w:p'), {}); ppr = E(big, 'w:pPr'); E(ppr, 'w:keepNext')
+    E(ppr, 'w:spacing', before='0', after='0', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
+    br_ = E(big, 'w:r'); rpr(br_, 120, PALE); t = E(br_, 'w:t'); t.text = num
+    h._p.addprevious(big)
+    # label "CHAPTER ONE"
+    lab = h._p.makeelement(qn('w:p'), {}); ppr = E(lab, 'w:pPr'); E(ppr, 'w:keepNext')
+    E(ppr, 'w:spacing', before='0', after='300', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
+    lr = E(lab, 'w:r'); rpr(lr, 16, STEEL, spacing=100); t = E(lr, 'w:t'); t.text = 'CHAPTER ' + WORDS[num]; mark(lr)
+    h._p.addprevious(lab)
+    # the title itself (stays a level-1 heading for the navigation pane), between a heavy and a light navy rule
+    h.style = chap_style
+    old = h._p.find(qn('w:pPr')); h._p.remove(old)
+    ppr = h._p.makeelement(qn('w:pPr'), {}); h._p.insert(0, ppr)
+    E(ppr, 'w:pStyle', val='ChapterTitle'); E(ppr, 'w:keepLines')
+    bdr = E(ppr, 'w:pBdr')
+    E(bdr, 'w:top', val='single', sz='24', space='20', color=NAVY); E(bdr, 'w:bottom', val='single', sz='8', space='20', color=NAVY)
+    E(ppr, 'w:spacing', before='0', after='0', line='240', lineRule='auto')
+    E(ppr, 'w:ind', left='567', right='567'); E(ppr, 'w:jc', val='center')
+    runs = [r for r in h._p.findall(qn('w:r'))]
+    for r in runs[1:]: h._p.remove(r)
+    r0 = runs[0]
+    for x in r0.findall(qn('w:t')): r0.remove(x)
+    rpr(r0, 42, NAVY); t = E(r0, 'w:t'); t.text = name
+    brk = h._p.makeelement(qn('w:p'), {}); rr = E(brk, 'w:r'); E(rr, 'w:br', type='page')
     h._p.addnext(brk)
-log.append('Each chapter starts with its own title page (Introduction, Method, Results, Discussion, Conclusions and Recommendations)')
+log.append('Each chapter and the references open on their own title page ("CHAPTER ONE" label, chapter name in large bold navy between two rules)')
 
 # picture paragraphs at single line spacing: the 1.5 line spacing was inflating each picture's line and pushing
 # Figure 1.1 and Table 3.10 onto pages of their own
