@@ -313,8 +313,8 @@ for p in new_list:
 log.append(f'References renumbered in order of first citation (Vancouver); SPSS added as reference {NEW[99]}; {changed} citations renumbered')
 
 # =============================================================== 10. chapter title pages
-# Each chapter (and the references) opens on its own page: a large pale chapter number, a letter-spaced "CHAPTER ONE" label, then the chapter
-# name in large bold navy between two navy rules, set a little above the middle of the page; the text starts on the next page.
+# Each chapter (and the references) opens on its own page: "Chapter 1", the chapter name in bold navy and one short thin
+# line, centred on the page; the text starts on the next page.
 from docx.enum.style import WD_STYLE_TYPE
 NAVY, STEEL, PALE = '1F3B4D', '3F6E8C', 'BFD3E2'
 chap_style = d.styles.add_style('Chapter Title', WD_STYLE_TYPE.PARAGRAPH)
@@ -341,35 +341,32 @@ for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5.
     # spacer: positions the block on the page (space before is dropped at the top of a page, space after is not)
     sp_ = h._p.makeelement(qn('w:p'), {}); ppr = E(sp_, 'w:pPr')
     if num != '1': E(ppr, 'w:pageBreakBefore')
-    E(ppr, 'w:spacing', before='0', after='2600', line='240', lineRule='auto')
+    E(ppr, 'w:spacing', before='0', after='4800', line='240', lineRule='auto')
     h._p.addprevious(sp_)
-    # large pale chapter number
-    big = h._p.makeelement(qn('w:p'), {}); ppr = E(big, 'w:pPr'); E(ppr, 'w:keepNext')
-    E(ppr, 'w:spacing', before='0', after='0', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
-    br_ = E(big, 'w:r'); rpr(br_, 120, PALE); t = E(br_, 'w:t'); t.text = num
-    h._p.addprevious(big)
     # label "CHAPTER ONE"
     lab = h._p.makeelement(qn('w:p'), {}); ppr = E(lab, 'w:pPr'); E(ppr, 'w:keepNext')
-    E(ppr, 'w:spacing', before='0', after='300', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
-    lr = E(lab, 'w:r'); rpr(lr, 16, STEEL, spacing=100); t = E(lr, 'w:t'); t.text = 'CHAPTER ' + WORDS[num]; mark(lr)
+    E(ppr, 'w:spacing', before='0', after='240', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
+    lr = E(lab, 'w:r'); rpr(lr, 16, NAVY, bold=False); t = E(lr, 'w:t'); t.text = 'Chapter ' + num; mark(lr)
     h._p.addprevious(lab)
     # the title itself (stays a level-1 heading for the navigation pane), between a heavy and a light navy rule
     h.style = chap_style
     old = h._p.find(qn('w:pPr')); h._p.remove(old)
     ppr = h._p.makeelement(qn('w:pPr'), {}); h._p.insert(0, ppr)
     E(ppr, 'w:pStyle', val='ChapterTitle'); E(ppr, 'w:keepLines')
-    bdr = E(ppr, 'w:pBdr')
-    E(bdr, 'w:top', val='single', sz='24', space='20', color=NAVY); E(bdr, 'w:bottom', val='single', sz='8', space='20', color=NAVY)
-    E(ppr, 'w:spacing', before='0', after='0', line='240', lineRule='auto')
-    E(ppr, 'w:ind', left='567', right='567'); E(ppr, 'w:jc', val='center')
+    E(ppr, 'w:spacing', before='0', after='0', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
     runs = [r for r in h._p.findall(qn('w:r'))]
     for r in runs[1:]: h._p.remove(r)
     r0 = runs[0]
     for x in r0.findall(qn('w:t')): r0.remove(x)
-    rpr(r0, 42, NAVY); t = E(r0, 'w:t'); t.text = name
+    rpr(r0, 30, NAVY); t = E(r0, 'w:t'); t.text = name
+    # one short thin line under the title
+    rule = h._p.makeelement(qn('w:p'), {}); ppr = E(rule, 'w:pPr'); bdr = E(ppr, 'w:pBdr')
+    E(bdr, 'w:top', val='single', sz='6', space='1', color=NAVY)
+    E(ppr, 'w:spacing', before='280', after='0', line='240', lineRule='auto'); E(ppr, 'w:ind', left='3400', right='3400')
+    h._p.addnext(rule)
     brk = h._p.makeelement(qn('w:p'), {}); rr = E(brk, 'w:r'); E(rr, 'w:br', type='page')
-    h._p.addnext(brk)
-log.append('Each chapter and the references open on their own title page ("CHAPTER ONE" label, chapter name in large bold navy between two rules)')
+    rule.addnext(brk)
+log.append('Each chapter and the references open on their own title page ("Chapter 1", chapter name, short line)')
 
 # picture paragraphs at single line spacing: the 1.5 line spacing was inflating each picture's line and pushing
 # Figure 1.1 and Table 3.10 onto pages of their own

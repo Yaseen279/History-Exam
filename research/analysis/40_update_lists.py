@@ -23,13 +23,13 @@ pages = []
 for pg in txt.split('\f'):
     L = [l.strip() for l in pg.splitlines() if l.strip()]
     if L: pages.append((L[-1], L))
-BODY_START = next(i for i, (_, L) in enumerate(pages) if any(l.strip() == 'CHAPTER ONE' for l in L))
+BODY_START = next(i for i, (_, L) in enumerate(pages) if any(l.strip() == 'Chapter 1' for l in L))
 WORDS = {'1': 'ONE', '2': 'TWO', '3': 'THREE', '4': 'FOUR', '5': 'FIVE', '6': 'SIX'}
 def page_of(title):
     m = re.match(r'(\d)\. ', title)
     if m:                                             # chapter titles: the page carrying "CHAPTER ONE" etc.
         for foot, L in pages[BODY_START:]:
-            if any(l.strip() == 'CHAPTER ' + WORDS[m.group(1)] for l in L): return foot
+            if any(l.strip() == 'Chapter ' + m.group(1) for l in L): return foot
     key = re.sub(r'\s+', ' ', title)[:30]
     for foot, L in pages[BODY_START:]:
         for l in L:
