@@ -341,13 +341,14 @@ for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5.
     # spacer: positions the block on the page (space before is dropped at the top of a page, space after is not)
     sp_ = h._p.makeelement(qn('w:p'), {}); ppr = E(sp_, 'w:pPr')
     if num != '1': E(ppr, 'w:pageBreakBefore')
-    E(ppr, 'w:spacing', before='0', after='4800', line='240', lineRule='auto')
+    is_chapter = num != '6'                           # the references are not a chapter: title only, no "Chapter" label
+    E(ppr, 'w:spacing', before='0', after='4800' if is_chapter else '5360', line='240', lineRule='auto')
     h._p.addprevious(sp_)
-    # label "CHAPTER ONE"
-    lab = h._p.makeelement(qn('w:p'), {}); ppr = E(lab, 'w:pPr'); E(ppr, 'w:keepNext')
-    E(ppr, 'w:spacing', before='0', after='240', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
-    lr = E(lab, 'w:r'); rpr(lr, 16, NAVY, bold=False); t = E(lr, 'w:t'); t.text = 'Chapter ' + num; mark(lr)
-    h._p.addprevious(lab)
+    if is_chapter:                                    # label "Chapter 1"
+        lab = h._p.makeelement(qn('w:p'), {}); ppr = E(lab, 'w:pPr'); E(ppr, 'w:keepNext')
+        E(ppr, 'w:spacing', before='0', after='240', line='240', lineRule='auto'); E(ppr, 'w:jc', val='center')
+        lr = E(lab, 'w:r'); rpr(lr, 16, NAVY, bold=False); t = E(lr, 'w:t'); t.text = 'Chapter ' + num; mark(lr)
+        h._p.addprevious(lab)
     # the title itself (stays a level-1 heading for the navigation pane), between a heavy and a light navy rule
     h.style = chap_style
     old = h._p.find(qn('w:pPr')); h._p.remove(old)
@@ -359,6 +360,7 @@ for title in ('1. Introduction', '2. Method', '3. Results', '4. Discussion', '5.
     r0 = runs[0]
     for x in r0.findall(qn('w:t')): r0.remove(x)
     rpr(r0, 30, NAVY); t = E(r0, 'w:t'); t.text = name
+    if not is_chapter: mark(r0)
     # one short thin line under the title
     rule = h._p.makeelement(qn('w:p'), {}); ppr = E(rule, 'w:pPr'); bdr = E(ppr, 'w:pBdr')
     E(bdr, 'w:top', val='single', sz='6', space='1', color=NAVY)

@@ -74,6 +74,8 @@ for p in toc:
         if title.startswith(o): set_text(p, o.split(' ')[0], n.split(' ')[0]); title = n
     if title.startswith('2.4 Ethical'): eth = p
     if title.startswith('2.5 Statistical'): stat = p
+    if title.startswith('6. References'):            # the references are not a chapter
+        set_text(p, '6. ', ''); title = title[3:]
     if 'Abstract' in title: continue
     try: set_page(p, page_of(title.strip()))
     except KeyError: print('TOC: no page for', title)
