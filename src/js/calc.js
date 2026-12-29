@@ -1,0 +1,20 @@
+/* Calculators. Each returns a sentence, or nothing until every number is there. */
+const n = x => { const v = parseFloat(x); return isFinite(v) ? v : null; };
+const C = (id, name, sub, fields, f) => ({id, n: name, sub, fields, run: v => { const a = fields.map(x => (x[3] ? v[x[0]] || x[4] || '' : n(v[x[0]] === undefined || v[x[0]] === '' ? x[4] : v[x[0]]))); return a.some(x => x === null || x === '') ? '' : f(...a) || ''; }});
+export const CALCS = [
+  C('bmi', 'BMI', 'weight and height', [['kg', 'Weight', 'kg'], ['cm', 'Height', 'cm']], (k, c) => { if (!(k > 0 && c > 0)) return ''; const b = k / (c / 100) ** 2; return `BMI ${b.toFixed(1)} kg/m². ${b < 18.5 ? 'Underweight.' : b < 25 ? 'Healthy range.' : b < 30 ? 'Overweight.' : 'Obese (30 or more).'}`; }),
+  C('map', 'Mean arterial pressure', 'from the blood pressure', [['s', 'Systolic', 'mmHg'], ['d', 'Diastolic', 'mmHg']], (s, d) => `MAP ${Math.round((s + 2 * d) / 3)} mmHg (aim for 65 or more). Pulse pressure ${s - d} mmHg.`),
+  C('shock', 'Shock index', 'pulse ÷ systolic', [['hr', 'Pulse', '/min'], ['s', 'Systolic', 'mmHg']], (h, s) => s > 0 && `Shock index ${(h / s).toFixed(2)}. Normal is about 0.5 to 0.7. Over 1 suggests significant shock.`),
+  C('ca', 'Corrected calcium', 'for a low albumin', [['ca', 'Calcium', 'mmol/L'], ['alb', 'Albumin', 'g/L']], (c, a) => `Corrected calcium ${(c + .02 * (40 - a)).toFixed(2)} mmol/L (normal 2.2 to 2.6).`),
+  C('gap', 'Anion gap', 'without potassium', [['na', 'Sodium', 'mmol/L'], ['cl', 'Chloride', 'mmol/L'], ['hc', 'Bicarbonate', 'mmol/L']], (a, c, b) => `Anion gap ${Math.round((a - c - b) * 10) / 10} mmol/L. Normal is about 8 to 12. A raised gap suggests lactic acidosis, ketoacidosis, kidney failure or toxins.`),
+  C('osm', 'Serum osmolality', 'an estimate', [['na', 'Sodium', 'mmol/L'], ['ur', 'Urea', 'mmol/L'], ['gl', 'Glucose', 'mmol/L']], (a, u, g) => `About ${Math.round(2 * a + u + g)} mOsm/kg (normal 275 to 295).`),
+  C('crcl', 'Creatinine clearance', 'Cockcroft-Gault', [['age', 'Age', 'years'], ['kg', 'Weight', 'kg'], ['cr', 'Creatinine', 'µmol/L'], ['sex', 'Sex', '', ['Male', 'Female']]], (a, k, c, s) => c > 0 && `About ${Math.round((140 - a) * k * (s === 'Female' ? 1.04 : 1.23) / c)} mL/min. An estimate: do not rely on it in the very old, very obese or very thin.`),
+  C('qtc', 'Corrected QT', 'Bazett', [['qt', 'QT', 'ms'], ['hr', 'Heart rate', '/min']], (q, r) => r > 0 && `QTc ${Math.round(q / Math.sqrt(60 / r))} ms. The upper limit is about 440 ms in men and 460 ms in women.`),
+  C('py', 'Pack-years', 'smoking', [['c', 'Cigarettes a day', ''], ['y', 'Years smoked', '']], (c, y) => `${(c / 20 * y).toFixed(1)} pack-years.`),
+  C('alc', 'Alcohol units', 'UK units', [['ml', 'Volume', 'mL'], ['abv', 'Strength', '% ABV']], (m, a) => `${(m * a / 1000).toFixed(1)} units. One unit is 10 mL of pure alcohol.`),
+  C('fluid', 'Maintenance fluids', '4-2-1 rule', [['kg', 'Weight', 'kg']], k => k > 0 && `${Math.round(k <= 10 ? 4 * k : k <= 20 ? 40 + 2 * (k - 10) : 60 + (k - 20))} mL per hour (4 mL/kg for the first 10 kg, 2 for the next 10, then 1 for each kg).`),
+  C('drip', 'Drip rate', 'drops per minute', [['v', 'Volume', 'mL'], ['h', 'Over', 'hours'], ['df', 'Drop factor', 'drops/mL', null, 20]], (v, h, d) => h > 0 && `${Math.round(v * d / (h * 60))} drops per minute with a drop factor of ${d}.`),
+  C('burn', 'Burn fluids', 'Parkland', [['kg', 'Weight', 'kg'], ['p', 'Burned area', '% of body']], (k, p) => `${Math.round(4 * k * p)} mL in 24 hours. Give ${Math.round(2 * k * p)} mL in the first 8 hours from the time of the burn.`),
+  C('saag', 'Ascites gradient', 'SAAG', [['s', 'Serum albumin', 'g/L'], ['a', 'Ascitic albumin', 'g/L']], (s, a) => `SAAG ${Math.round((s - a) * 10) / 10} g/L. ${s - a >= 11 ? '11 or more: portal hypertension.' : 'Under 11: not portal hypertension.'}`),
+  C('edd', 'Expected delivery date', 'from the last period', [['lmp', 'First day of the last period', '', 'date']], l => { const d = new Date(l + 'T12:00:00'); if (isNaN(d)) return ''; d.setDate(d.getDate() + 280); return `About ${d.toDateString()} (280 days after the last period).`; })
+];

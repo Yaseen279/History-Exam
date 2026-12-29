@@ -1,0 +1,1713 @@
+{
+ "SCORES": [
+  {
+   "id": "wells",
+   "name": "Wells score (pulmonary embolism)",
+   "items": [
+    [
+     "Clinical signs of DVT (leg swelling, calf tenderness)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       3
+      ]
+     ]
+    ],
+    [
+     "PE is the most likely diagnosis, or an alternative is less likely",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       3
+      ]
+     ]
+    ],
+    [
+     "Heart rate over 100",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1.5
+      ]
+     ]
+    ],
+    [
+     "Immobilised 3+ days, or surgery in the last 4 weeks",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1.5
+      ]
+     ]
+    ],
+    [
+     "Previous PE or DVT",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1.5
+      ]
+     ]
+    ],
+    [
+     "Haemoptysis",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Malignancy (active, treated in last 6 months, or palliative)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "PE unlikely (4 or less). D-dimer first, and scan only if it is raised."
+    ],
+    [
+     4.5,
+     "PE likely (over 4). CTPA, and treat while waiting if there is any delay."
+    ]
+   ],
+   "note": "Three-level version: under 2 low, 2 to 6 moderate, over 6 high. Do not rely on it in pregnancy."
+  },
+  {
+   "id": "curb",
+   "name": "CURB-65 (pneumonia severity)",
+   "items": [
+    [
+     "Confusion (new)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Urea over 7 mmol/L (BUN over 19 mg/dL)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Respiratory rate 30 or more",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Systolic BP under 90 or diastolic 60 or less",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Age 65 or more",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "Low risk (0 to 1): usually manageable at home."
+    ],
+    [
+     2,
+     "Intermediate (2): hospital assessment or short stay."
+    ],
+    [
+     3,
+     "High risk (3 to 5): urgent admission; consider ICU at 4 to 5."
+    ]
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "HEART score (chest pain)",
+   "items": [
+    [
+     "History",
+     [
+      [
+       "Slightly suspicious",
+       0
+      ],
+      [
+       "Moderately suspicious",
+       1
+      ],
+      [
+       "Highly suspicious",
+       2
+      ]
+     ]
+    ],
+    [
+     "ECG",
+     [
+      [
+       "Normal",
+       0
+      ],
+      [
+       "Non-specific repolarisation changes",
+       1
+      ],
+      [
+       "Significant ST deviation",
+       2
+      ]
+     ]
+    ],
+    [
+     "Age",
+     [
+      [
+       "Under 45",
+       0
+      ],
+      [
+       "45 to 64",
+       1
+      ],
+      [
+       "65 or over",
+       2
+      ]
+     ]
+    ],
+    [
+     "Risk factors (HTN, DM, lipids, smoking, obesity, family history)",
+     [
+      [
+       "None",
+       0
+      ],
+      [
+       "1 to 2 factors",
+       1
+      ],
+      [
+       "3 or more, or known atherosclerotic disease",
+       2
+      ]
+     ]
+    ],
+    [
+     "Troponin",
+     [
+      [
+       "Normal",
+       0
+      ],
+      [
+       "1 to 3 times the limit",
+       1
+      ],
+      [
+       "Over 3 times the limit",
+       2
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "Low (0 to 3): about 2% risk of major cardiac event at 6 weeks. Early discharge may be reasonable."
+    ],
+    [
+     4,
+     "Moderate (4 to 6): about 12 to 17%. Observe, repeat troponin, admit."
+    ],
+    [
+     7,
+     "High (7 to 10): about 50% or more. Early invasive strategy."
+    ]
+   ],
+   "note": "Event rates are approximate, from the derivation and validation studies."
+  },
+  {
+   "id": "chads",
+   "name": "CHA₂DS₂-VASc (AF stroke risk)",
+   "items": [
+    [
+     "Congestive heart failure / LV dysfunction",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Hypertension",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Age",
+     [
+      [
+       "Under 65",
+       0
+      ],
+      [
+       "65 to 74",
+       1
+      ],
+      [
+       "75 or over",
+       2
+      ]
+     ]
+    ],
+    [
+     "Diabetes mellitus",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Prior stroke, TIA or thromboembolism",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ],
+    [
+     "Vascular disease (prior MI, PAD, aortic plaque)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Sex category",
+     [
+      [
+       "Male",
+       0
+      ],
+      [
+       "Female",
+       1
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "0 (male) or 1 (female, from sex alone): low risk, no anticoagulation."
+    ],
+    [
+     1,
+     "1 in a man: consider anticoagulation."
+    ],
+    [
+     2,
+     "2 or more: anticoagulation usually recommended (in a woman, a score of 2 from sex plus one other factor is borderline: consider it). Check bleeding risk (HAS-BLED)."
+    ]
+   ],
+   "note": "The 2024 European guideline leaves out sex (CHA₂DS₂-VA): 1 consider, 2 or more give an anticoagulant."
+  },
+  {
+   "id": "gcs",
+   "name": "Glasgow Coma Scale",
+   "items": [
+    [
+     "Eye opening",
+     [
+      [
+       "None (1)",
+       1
+      ],
+      [
+       "To pain (2)",
+       2
+      ],
+      [
+       "To voice (3)",
+       3
+      ],
+      [
+       "Spontaneous (4)",
+       4
+      ]
+     ]
+    ],
+    [
+     "Verbal response",
+     [
+      [
+       "None (1)",
+       1
+      ],
+      [
+       "Incomprehensible sounds (2)",
+       2
+      ],
+      [
+       "Inappropriate words (3)",
+       3
+      ],
+      [
+       "Confused (4)",
+       4
+      ],
+      [
+       "Oriented (5)",
+       5
+      ]
+     ]
+    ],
+    [
+     "Motor response",
+     [
+      [
+       "None (1)",
+       1
+      ],
+      [
+       "Extension (2)",
+       2
+      ],
+      [
+       "Abnormal flexion (3)",
+       3
+      ],
+      [
+       "Withdrawal from pain (4)",
+       4
+      ],
+      [
+       "Localises pain (5)",
+       5
+      ],
+      [
+       "Obeys commands (6)",
+       6
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     3,
+     "Severe (3 to 8): protect the airway, consider intubation."
+    ],
+    [
+     9,
+     "Moderate (9 to 12)."
+    ],
+    [
+     13,
+     "Mild (13 to 15)."
+    ]
+   ]
+  },
+  {
+   "id": "gbs",
+   "name": "Glasgow-Blatchford (upper GI bleed)",
+   "items": [
+    [
+     "Blood urea (mmol/L)",
+     [
+      [
+       "Under 6.5",
+       0
+      ],
+      [
+       "6.5 to 7.9",
+       2
+      ],
+      [
+       "8.0 to 9.9",
+       3
+      ],
+      [
+       "10.0 to 24.9",
+       4
+      ],
+      [
+       "25 or more",
+       6
+      ]
+     ]
+    ],
+    [
+     "Haemoglobin, MEN (g/dL)",
+     [
+      [
+       "13 or more",
+       0
+      ],
+      [
+       "12 to 12.9",
+       1
+      ],
+      [
+       "10 to 11.9",
+       3
+      ],
+      [
+       "Under 10",
+       6
+      ]
+     ]
+    ],
+    [
+     "Haemoglobin, WOMEN (g/dL)",
+     [
+      [
+       "12 or more",
+       0
+      ],
+      [
+       "10 to 11.9",
+       1
+      ],
+      [
+       "Under 10",
+       6
+      ]
+     ]
+    ],
+    [
+     "Systolic BP (mmHg)",
+     [
+      [
+       "110 or more",
+       0
+      ],
+      [
+       "100 to 109",
+       1
+      ],
+      [
+       "90 to 99",
+       2
+      ],
+      [
+       "Under 90",
+       3
+      ]
+     ]
+    ],
+    [
+     "Heart rate 100 or more",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Melaena",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Syncope",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ],
+    [
+     "Hepatic disease",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ],
+    [
+     "Cardiac failure",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "0 to 1: very low risk. Outpatient management can be considered."
+    ],
+    [
+     2,
+     "2 or more: inpatient assessment, endoscopy as indicated."
+    ],
+    [
+     7,
+     "7 or more: higher chance of needing transfusion or intervention."
+    ]
+   ],
+   "note": "Use only the haemoglobin row for the patient’s sex; leave the other at its first option."
+  },
+  {
+   "id": "alv",
+   "name": "Alvarado score (appendicitis)",
+   "items": [
+    [
+     "Migration of pain to the right iliac fossa",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Anorexia",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Nausea or vomiting",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Tenderness in the right iliac fossa",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ],
+    [
+     "Rebound tenderness",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Temperature 37.3 °C or more",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "WBC over 10 × 10⁹/L (leucocytosis)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       2
+      ]
+     ]
+    ],
+    [
+     "Neutrophils over 75% (left shift)",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "0 to 4: appendicitis unlikely."
+    ],
+    [
+     5,
+     "5 to 6: possible. Observe or image."
+    ],
+    [
+     7,
+     "7 to 8: probable. Surgical review."
+    ],
+    [
+     9,
+     "9 to 10: very probable."
+    ]
+   ]
+  },
+  {
+   "id": "cp",
+   "name": "Child-Pugh (cirrhosis)",
+   "items": [
+    [
+     "Bilirubin",
+     [
+      [
+       "Under 34 µmol/L (2 mg/dL)",
+       1
+      ],
+      [
+       "34 to 50",
+       2
+      ],
+      [
+       "Over 50 (3 mg/dL)",
+       3
+      ]
+     ]
+    ],
+    [
+     "Albumin",
+     [
+      [
+       "Over 35 g/L",
+       1
+      ],
+      [
+       "28 to 35",
+       2
+      ],
+      [
+       "Under 28",
+       3
+      ]
+     ]
+    ],
+    [
+     "INR",
+     [
+      [
+       "Under 1.7",
+       1
+      ],
+      [
+       "1.7 to 2.3",
+       2
+      ],
+      [
+       "Over 2.3",
+       3
+      ]
+     ]
+    ],
+    [
+     "Ascites",
+     [
+      [
+       "None",
+       1
+      ],
+      [
+       "Mild or diuretic-responsive",
+       2
+      ],
+      [
+       "Moderate to severe",
+       3
+      ]
+     ]
+    ],
+    [
+     "Encephalopathy",
+     [
+      [
+       "None",
+       1
+      ],
+      [
+       "Grade 1 to 2, or controlled",
+       2
+      ],
+      [
+       "Grade 3 to 4, or refractory",
+       3
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     5,
+     "Class A (5 to 6): well compensated."
+    ],
+    [
+     7,
+     "Class B (7 to 9): significant functional compromise."
+    ],
+    [
+     10,
+     "Class C (10 to 15): decompensated."
+    ]
+   ]
+  },
+  {
+   "id": "qsofa",
+   "name": "qSOFA (sepsis screen)",
+   "items": [
+    [
+     "Respiratory rate 22 or more",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Altered mentation",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ],
+    [
+     "Systolic BP 100 or less",
+     [
+      [
+       "No",
+       0
+      ],
+      [
+       "Yes",
+       1
+      ]
+     ]
+    ]
+   ],
+   "interp": [
+    [
+     0,
+     "0 to 1: lower risk. Keep looking if clinically unwell."
+    ],
+    [
+     2,
+     "2 or more: higher risk of poor outcome. Assess for sepsis and organ dysfunction."
+    ]
+   ]
+  },
+  {
+   "id": "news",
+   "name": "NEWS2 (from the vitals you entered)",
+   "special": true
+  }
+ ],
+ "CRITERIA": [
+  [
+   "Heart and lungs",
+   [
+    [
+     "NYHA class",
+     "Heart failure symptoms",
+     "I: no limitation. II: slight limitation, symptoms with ordinary activity. III: marked limitation, symptoms with less than ordinary activity. IV: symptoms at rest.",
+     "Use it to describe how limited the patient is."
+    ],
+    [
+     "Killip class",
+     "After an MI",
+     "I: no heart failure. II: crackles at the bases or a third heart sound. III: frank pulmonary oedema. IV: cardiogenic shock.",
+     "Higher class means a worse outlook."
+    ],
+    [
+     "Levine grading",
+     "Heart murmurs",
+     "1: very faint. 2: quiet but heard at once. 3: loud, no thrill. 4: loud with a thrill. 5: heard with the edge of the stethoscope. 6: heard without touching the chest.",
+     "A thrill means grade 4 or more."
+    ],
+    [
+     "Respiratory failure",
+     "Two types",
+     "Type 1: PaO₂ under 8 kPa with normal or low PaCO₂. Type 2: PaO₂ under 8 kPa with PaCO₂ over 6 kPa.",
+     "Type 2 is the one you give oxygen to carefully."
+    ],
+    [
+     "Light’s criteria",
+     "Pleural fluid is an exudate if any one is met",
+     "Fluid protein over 0.5 of serum protein, fluid LDH over 0.6 of serum LDH, or fluid LDH over two-thirds of the upper limit of normal serum LDH.",
+     "Otherwise it is a transudate."
+    ]
+   ]
+  ],
+  [
+   "Shock, trauma and burns",
+   [
+    [
+     "Shock classes (blood loss)",
+     "Hypovolaemic shock",
+     "Class I: under 15 percent. II: 15 to 30. III: 30 to 40. IV: over 40 percent.",
+     "Pulse and blood pressure change late. Watch the pulse pressure and the respiratory rate."
+    ],
+    [
+     "Rule of nines",
+     "Burn surface area (adult)",
+     "Head 9, each arm 9, front of trunk 18, back of trunk 18, each leg 18, genitals 1.",
+     "Add up the burned areas. Use the palm as 1 percent for small patches."
+    ],
+    [
+     "Parkland",
+     "Fluid for burns",
+     "4 mL x weight (kg) x percent burned. Give half in the first 8 hours from the time of the burn, and half over the next 16.",
+     "Crystalloid. Adjust to urine output. ATLS now starts adults at 2 mL, so follow your unit."
+    ]
+   ]
+  ],
+  [
+   "Neurology",
+   [
+    [
+     "MRC power",
+     "Muscle power",
+     "0: none. 1: flicker. 2: moves with gravity removed. 3: moves against gravity. 4: moves against some resistance. 5: normal.",
+     "Grade 4 is often split into 4-, 4 and 4+."
+    ],
+    [
+     "Reflexes",
+     "Tendon reflex grade",
+     "0: absent. 1: present only with reinforcement. 2: normal. 3: brisk. 4: very brisk with clonus.",
+     "Compare left with right."
+    ],
+    [
+     "Glasgow Coma Scale",
+     "E4 V5 M6",
+     "Eyes 1 to 4, Verbal 1 to 5, Motor 1 to 6. Range 3 to 15.",
+     "8 or less means protect the airway. The app has the full calculator."
+    ]
+   ]
+  ],
+  [
+   "Abdomen, liver and blood",
+   [
+    [
+     "SAAG",
+     "Ascites cause",
+     "Serum albumin minus ascitic fluid albumin. 11 g/L or more suggests portal hypertension (cirrhosis, heart failure). Under 11 suggests peritoneal causes (cancer, TB).",
+     "Use with the protein level in the fluid."
+    ],
+    [
+     "Centor criteria",
+     "Sore throat, bacterial cause",
+     "One point each: tonsillar exudate, tender front neck nodes, fever, no cough.",
+     "A higher score means a bacterial cause is more likely."
+    ],
+    [
+     "Alvarado score",
+     "Appendicitis",
+     "The MANTRELS mnemonic, scored out of 10.",
+     "The app has the calculator."
+    ]
+   ]
+  ]
+ ],
+ "NORMAL": [
+  [
+   "Vital signs (adult)",
+   [
+    [
+     "Pulse",
+     "60–100 /min",
+     ""
+    ],
+    [
+     "Respiratory rate",
+     "12–20 /min",
+     ""
+    ],
+    [
+     "Blood pressure",
+     "about 120/80 mmHg",
+     "high from 140/90"
+    ],
+    [
+     "Temperature",
+     "36.5–37.5 °C",
+     "97.7–99.5 °F"
+    ],
+    [
+     "SpO₂",
+     "95–100 % on air",
+     ""
+    ],
+    [
+     "BMI",
+     "18.5–24.9 kg/m²",
+     ""
+    ],
+    [
+     "Mean arterial pressure",
+     "70–100 mmHg",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Blood count",
+   [
+    [
+     "Haemoglobin, men",
+     "13–17 g/dL",
+     "130–170 g/L"
+    ],
+    [
+     "Haemoglobin, women",
+     "12–15 g/dL",
+     "120–150 g/L"
+    ],
+    [
+     "Haematocrit, men / women",
+     "40–52 % / 36–46 %",
+     "0.40–0.52 / 0.36–0.46 L/L"
+    ],
+    [
+     "White cells",
+     "4–11 ×10⁹/L",
+     "4,000–11,000 /µL"
+    ],
+    [
+     "Platelets",
+     "150–400 ×10⁹/L",
+     "150,000–400,000 /µL"
+    ],
+    [
+     "MCV",
+     "80–100 fL",
+     ""
+    ],
+    [
+     "ESR",
+     "under 20 mm/h (rises with age)",
+     ""
+    ],
+    [
+     "INR",
+     "0.8–1.2",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Electrolytes and kidney",
+   [
+    [
+     "Sodium",
+     "135–145 mmol/L",
+     "= mEq/L"
+    ],
+    [
+     "Potassium",
+     "3.5–5.0 mmol/L",
+     "= mEq/L"
+    ],
+    [
+     "Chloride",
+     "98–107 mmol/L",
+     "= mEq/L"
+    ],
+    [
+     "Bicarbonate",
+     "22–29 mmol/L",
+     "= mEq/L"
+    ],
+    [
+     "Urea",
+     "2.5–7.8 mmol/L",
+     "blood urea 15–47 mg/dL (BUN 7–22 mg/dL)"
+    ],
+    [
+     "Creatinine",
+     "60–110 µmol/L",
+     "0.7–1.3 mg/dL"
+    ],
+    [
+     "Calcium (total)",
+     "2.2–2.6 mmol/L",
+     "8.8–10.4 mg/dL"
+    ],
+    [
+     "Phosphate",
+     "0.8–1.5 mmol/L",
+     "2.5–4.6 mg/dL"
+    ],
+    [
+     "Magnesium",
+     "0.7–1.0 mmol/L",
+     "1.7–2.4 mg/dL"
+    ],
+    [
+     "Uric acid, men / women",
+     "200–430 / 140–360 µmol/L",
+     "3.4–7.2 / 2.4–6.0 mg/dL"
+    ]
+   ]
+  ],
+  [
+   "Glucose and fats",
+   [
+    [
+     "Fasting glucose",
+     "3.9–5.6 mmol/L",
+     "70–100 mg/dL"
+    ],
+    [
+     "HbA1c",
+     "under 5.7 %",
+     "under 39 mmol/mol"
+    ],
+    [
+     "Total cholesterol",
+     "under 5.2 mmol/L",
+     "under 200 mg/dL"
+    ],
+    [
+     "Triglycerides",
+     "under 1.7 mmol/L",
+     "under 150 mg/dL"
+    ],
+    [
+     "HDL cholesterol",
+     "over 1.0 mmol/L (men)",
+     "over 40 mg/dL"
+    ],
+    [
+     "Lactate",
+     "under 2 mmol/L",
+     "under 18 mg/dL"
+    ]
+   ]
+  ],
+  [
+   "Liver and protein",
+   [
+    [
+     "Bilirubin (total)",
+     "under 21 µmol/L",
+     "under 1.2 mg/dL"
+    ],
+    [
+     "ALT",
+     "under 40 U/L",
+     ""
+    ],
+    [
+     "ALP",
+     "30–130 U/L",
+     ""
+    ],
+    [
+     "Albumin",
+     "35–50 g/L",
+     "3.5–5.0 g/dL"
+    ],
+    [
+     "Total protein",
+     "60–80 g/L",
+     "6.0–8.0 g/dL"
+    ]
+   ]
+  ],
+  [
+   "Blood gas (arterial)",
+   [
+    [
+     "pH",
+     "7.35–7.45",
+     ""
+    ],
+    [
+     "PaO₂",
+     "10–13 kPa",
+     "75–100 mmHg"
+    ],
+    [
+     "PaCO₂",
+     "4.7–6.0 kPa",
+     "35–45 mmHg"
+    ],
+    [
+     "Bicarbonate",
+     "22–26 mmol/L",
+     ""
+    ],
+    [
+     "Base excess",
+     "−2 to +2 mmol/L",
+     ""
+    ]
+   ]
+  ],
+  [
+   "Inflammation and thyroid",
+   [
+    [
+     "CRP",
+     "under 5 mg/L",
+     "under 0.5 mg/dL"
+    ],
+    [
+     "TSH",
+     "0.4–4.0 mU/L",
+     ""
+    ],
+    [
+     "Free T4",
+     "10–22 pmol/L",
+     "0.8–1.7 ng/dL"
+    ]
+   ]
+  ]
+ ],
+ "MNEMONICS": [
+  [
+   "History and examination",
+   [
+    [
+     "SOCRATES",
+     "Pain, in order",
+     "Site, Onset, Character, Radiation, Associated symptoms, Time course, Exacerbating/relieving factors, Severity.",
+     "Use for any pain. It stops you forgetting radiation or what makes it worse."
+    ],
+    [
+     "MJ THREADS",
+     "Past medical history",
+     "MI, Jaundice, TB, Hypertension, Rheumatic fever, Epilepsy, Asthma, Diabetes, Stroke.",
+     "A quick sweep so you do not miss a major past illness."
+    ],
+    [
+     "IPPA",
+     "Order of examining",
+     "Inspection, Palpation, Percussion, Auscultation.",
+     "For the abdomen change the order: inspect, auscultate, then percuss and palpate, so touching does not change the bowel sounds."
+    ],
+    [
+     "Look, Feel, Move",
+     "Joints and limbs",
+     "Look (swelling, redness, deformity), Feel (warmth, tenderness), Move (active, then passive), then special tests.",
+     "The basic routine for any joint."
+    ],
+    [
+     "Lump",
+     "Describing any lump",
+     "Site, Size, Shape, Surface, Skin, Consistency, Edge, Tenderness, Temperature, Pulsation, Fixity, Transillumination, nearby nodes.",
+     "Say them in this order so nothing is missed in an OSCE."
+    ],
+    [
+     "Ulcer",
+     "Describing any ulcer",
+     "Site, Size, Shape, Edge, Base, Depth, Discharge, Surrounding skin.",
+     "The edge and base give the diagnosis: for example a punched-out edge or a rolled edge."
+    ],
+    [
+     "Presenting a case",
+     "The first 30 seconds",
+     "Age, sex, complaint and duration, key positives, key negatives, one-line impression.",
+     "Short and in this order, then the differential."
+    ]
+   ]
+  ],
+  [
+   "The unwell patient",
+   [
+    [
+     "ABCDE",
+     "Assess in this order",
+     "Airway, Breathing, Circulation, Disability (consciousness, glucose), Exposure.",
+     "Fix each problem before moving to the next letter."
+    ],
+    [
+     "AVPU",
+     "Level of consciousness",
+     "Alert, responds to Voice, responds to Pain, Unresponsive.",
+     "A fast alternative to the Glasgow Coma Scale."
+    ],
+    [
+     "GCS: E4 V5 M6",
+     "Glasgow Coma Scale",
+     "Eyes up to 4, Verbal up to 5, Motor up to 6. Total 3 to 15.",
+     "8 or less is a severe reduction in consciousness."
+    ],
+    [
+     "6 Ps",
+     "Acute limb ischaemia",
+     "Pain, Pallor, Pulselessness, Paraesthesia, Paralysis, Perishing cold.",
+     "Paralysis and paraesthesia mean the limb is threatened."
+    ],
+    [
+     "MANTRELS",
+     "Alvarado score (appendicitis)",
+     "Migration of pain to the right iliac fossa, Anorexia, Nausea or vomiting, Tenderness in the right iliac fossa, Rebound, Elevated temperature, Leucocytosis, Shift of neutrophils.",
+     "Your app already has the Alvarado calculator."
+    ]
+   ]
+  ],
+  [
+   "Triads: heart, lungs and vessels",
+   [
+    [
+     "Beck’s triad",
+     "Cardiac tamponade",
+     "Low blood pressure, raised JVP, muffled heart sounds.",
+     "Think of it in trauma or after a pericardial effusion."
+    ],
+    [
+     "Virchow’s triad",
+     "Why clots form",
+     "Stasis, endothelial injury, hypercoagulability.",
+     "Use it to build a clot risk history for DVT and PE."
+    ],
+    [
+     "SAD",
+     "Aortic stenosis",
+     "Syncope, Angina, Dyspnoea.",
+     "Syncope and angina on exertion are the classic symptoms."
+    ],
+    [
+     "Tetralogy of Fallot",
+     "Four defects",
+     "Ventricular septal defect, overriding aorta, pulmonary stenosis, right ventricular hypertrophy.",
+     "The commonest cyanotic congenital heart disease."
+    ],
+    [
+     "DARTH VADER",
+     "Complications of MI",
+     "Death, Arrhythmia, Rupture (wall, septum, papillary muscle), Heart failure, Valve problem (mitral regurgitation), Aneurysm, Dressler’s syndrome, Embolism, Re-infarction.",
+     "Versions differ. Use it to ask what can go wrong after an MI."
+    ]
+   ]
+  ],
+  [
+   "Triads: abdomen, liver and kidney",
+   [
+    [
+     "Charcot’s triad",
+     "Cholangitis",
+     "Fever, jaundice, right upper quadrant pain.",
+     "Add confusion and hypotension for Reynolds’ pentad: severe cholangitis."
+    ],
+    [
+     "Saint’s triad",
+     "Three gut conditions that travel together",
+     "Hiatus hernia, gallstones, diverticular disease.",
+     "If one is found, think about the other two."
+    ],
+    [
+     "Mackler’s triad",
+     "Oesophageal rupture (Boerhaave)",
+     "Vomiting, chest pain, subcutaneous emphysema.",
+     "One of the deadly six causes of chest pain."
+    ],
+    [
+     "Budd-Chiari triad",
+     "Hepatic vein blockage",
+     "Abdominal pain, ascites, enlarged liver.",
+     "Think of it with clotting disorders."
+    ],
+    [
+     "Renal cell carcinoma",
+     "Classic triad",
+     "Haematuria, loin pain, a mass in the flank.",
+     "All three together are uncommon. Most are found with only one."
+    ],
+    [
+     "Nephrotic syndrome",
+     "Triad",
+     "Heavy proteinuria (over 3.5 g/day), low albumin, oedema (plus high lipids).",
+     "Frothy urine and swelling around the eyes."
+    ],
+    [
+     "Nephritic syndrome",
+     "Triad",
+     "Haematuria, hypertension, oedema or reduced urine.",
+     "Think of post-streptococcal glomerulonephritis in children."
+    ]
+   ]
+  ],
+  [
+   "Triads: brain, hormones and other",
+   [
+    [
+     "Cushing’s triad",
+     "Raised intracranial pressure",
+     "High blood pressure, slow pulse, irregular breathing.",
+     "A late and dangerous sign."
+    ],
+    [
+     "Wernicke’s triad",
+     "Thiamine deficiency",
+     "Confusion, ataxia, ophthalmoplegia.",
+     "Give thiamine at once. If the sugar is low, give glucose straight away and do not wait for the thiamine."
+    ],
+    [
+     "Whipple’s triad",
+     "Proves true hypoglycaemia",
+     "Symptoms of low sugar, low measured glucose, relief when glucose is given.",
+     "Think of insulinoma when it keeps recurring."
+    ],
+    [
+     "Horner’s triad",
+     "Sympathetic chain damage",
+     "Ptosis, miosis (small pupil), anhidrosis.",
+     "Look for a lung apex tumour or carotid dissection."
+    ],
+    [
+     "TRAP",
+     "Parkinsonism",
+     "Tremor, Rigidity, Akinesia or bradykinesia, Postural instability.",
+     "Resting tremor and bradykinesia come first."
+    ],
+    [
+     "Meniere’s triad",
+     "Inner ear disease",
+     "Episodic vertigo, tinnitus, sensorineural hearing loss.",
+     "Often with a feeling of fullness in the ear."
+    ],
+    [
+     "Phaeochromocytoma",
+     "Classic triad",
+     "Headache, sweating, palpitations (with hypertension).",
+     "Episodic attacks are the clue."
+    ],
+    [
+     "Felty’s syndrome",
+     "Triad",
+     "Rheumatoid arthritis, splenomegaly, neutropenia.",
+     "Look for it in long-standing severe RA."
+    ],
+    [
+     "Reactive arthritis",
+     "Triad (“can’t see, can’t pee, can’t climb a tree”)",
+     "Conjunctivitis, urethritis, arthritis.",
+     "Follows an infection by one to four weeks."
+    ],
+    [
+     "FAT RN",
+     "TTP pentad",
+     "Fever, Anaemia (haemolytic), Thrombocytopenia, Renal failure, Neurological signs.",
+     "A medical emergency. The full pentad is rare."
+    ],
+    [
+     "Stones, bones, groans, moans",
+     "Hypercalcaemia",
+     "Kidney stones, bone pain, abdominal pain and constipation, low mood and confusion.",
+     "Add thirst and polyuria. Check calcium in any unexplained cluster."
+    ]
+   ]
+  ],
+  [
+   "Emergencies and frameworks",
+   [
+    [
+     "4 Hs and 4 Ts",
+     "Reversible causes of cardiac arrest",
+     "Hypoxia, Hypovolaemia, Hypo/hyperkalaemia and metabolic, Hypo/hyperthermia. Thrombosis (coronary or pulmonary), Tension pneumothorax, Tamponade, Toxins.",
+     "Run through them in every arrest."
+    ],
+    [
+     "ECG sequence",
+     "Reading an ECG in order",
+     "Rate, Rhythm, Axis, P waves, PR interval, QRS width, ST segment, T waves, QT interval.",
+     "Always the same order, so you never skip one."
+    ],
+    [
+     "ROME",
+     "Acid-base",
+     "Respiratory: pH and CO₂ move in Opposite directions. Metabolic: pH and bicarbonate move in the Equal direction.",
+     "Look at pH first, then CO₂, then bicarbonate."
+    ],
+    [
+     "Pre, Renal, Post",
+     "Acute kidney injury",
+     "Pre-renal (low flow: dehydration, shock, heart failure), Renal (the kidney itself: ATN, glomerulonephritis), Post-renal (obstruction: stones, prostate).",
+     "Do the bladder scan or ask about voiding first."
+    ],
+    [
+     "Pre, Hepatic, Post",
+     "Jaundice",
+     "Pre-hepatic: unconjugated bilirubin, haemolysis, normal urine. Hepatic: mixed. Post-hepatic: conjugated bilirubin, dark urine, pale stools, itch.",
+     "Clinical jaundice shows above about 40 to 50 µmol/L."
+    ],
+    [
+     "Lumen, wall, outside",
+     "Dysphagia",
+     "In the lumen (food bolus, foreign body), in the wall (stricture, cancer, achalasia, oesophagitis), outside the wall (goitre, nodes, aortic aneurysm, mediastinal mass).",
+     "Ask about solids versus liquids, and progressive versus intermittent."
+    ],
+    [
+     "Rule of 2s",
+     "Meckel’s diverticulum",
+     "2 % of people, about 2 feet from the ileocaecal valve, about 2 inches long, 2 types of tissue (gastric and pancreatic), often presents before age 2.",
+     "Think of it with painless rectal bleeding in a child."
+    ],
+    [
+     "Triple assessment",
+     "Breast lump",
+     "Clinical examination, imaging (ultrasound or mammogram), and tissue biopsy (core biopsy).",
+     "All three before a lump is called benign."
+    ],
+    [
+     "4 cardinal features",
+     "Bowel obstruction",
+     "Colicky pain, vomiting, distension, absolute constipation (no stool or wind).",
+     "Early vomiting means a high obstruction. Late distension means low."
+    ],
+    [
+     "SBAR",
+     "Handover or phone call",
+     "Situation, Background, Assessment, Recommendation.",
+     "Say it in that order when you call a senior."
+    ],
+    [
+     "Opioid toxicity",
+     "Triad",
+     "Pinpoint pupils, slow breathing, reduced consciousness.",
+     "Respond with naloxone and watch the airway."
+    ],
+    [
+     "DKA",
+     "Diagnostic triad",
+     "High glucose (over 11 mmol/L or known diabetes), ketones (over 3 mmol/L blood, or 2+ urine), acidosis (pH under 7.3 or bicarbonate under 15).",
+     "All three are needed."
+    ]
+   ]
+  ],
+  [
+   "Causes and differentials",
+   [
+    [
+     "VINDICATE",
+     "A framework for any differential",
+     "Vascular, Infection/Inflammation, Neoplasm, Degenerative/Drugs, Iatrogenic/Intoxication, Congenital, Autoimmune/Allergy, Trauma, Endocrine/Metabolic.",
+     "Use it when you are stuck: go through each letter and ask if it fits."
+    ],
+    [
+     "Deadly six",
+     "Chest pain you must not miss",
+     "ACS, pulmonary embolism, aortic dissection, tension pneumothorax, oesophageal rupture, cardiac tamponade.",
+     "Rule these out before settling on a benign cause."
+    ],
+    [
+     "I GET SMASHED",
+     "Acute pancreatitis",
+     "Idiopathic, Gallstones, Ethanol, Trauma, Steroids, Mumps, Autoimmune, Scorpion sting, Hypercalcaemia/Hypertriglyceridaemia, ERCP, Drugs.",
+     "Gallstones and alcohol cause most cases."
+    ],
+    [
+     "5 Fs",
+     "Abdominal distension",
+     "Fat, Fluid, Flatus, Faeces, Foetus.",
+     "Percussion helps: gas is resonant, fluid shifts, a mass is dull."
+    ],
+    [
+     "4 Fs plus",
+     "Gallstones, risk factors",
+     "Female, Fat, Fertile, Forty (often with Fair).",
+     "These are risk factors for stones, not a diagnosis. Many patients do not fit."
+    ],
+    [
+     "PIRATES",
+     "Causes of atrial fibrillation",
+     "Pulmonary (PE, pneumonia), Ischaemia, Rheumatic valve disease, Anaemia/Alcohol, Thyrotoxicosis, Elevated blood pressure, Sepsis.",
+     "Look for the cause, not only the rhythm."
+    ],
+    [
+     "TAILS",
+     "Microcytic anaemia",
+     "Thalassaemia, Anaemia of chronic disease, Iron deficiency, Lead, Sideroblastic anaemia.",
+     "Iron deficiency is by far the commonest."
+    ],
+    [
+     "FAT RBC",
+     "Macrocytic anaemia",
+     "Foetus (pregnancy), Alcohol, Thyroid (hypothyroidism), Reticulocytosis, B12 or folate deficiency, Cirrhosis or Chemotherapy.",
+     "Check B12, folate, thyroid and alcohol first."
+    ],
+    [
+     "CLUBBING",
+     "Causes of clubbing",
+     "Cyanotic heart disease, Lung (cancer, fibrosis, bronchiectasis, empyema), Ulcerative colitis, Biliary cirrhosis, Infective endocarditis, Neoplasm, Graves’ disease (thyroid acropachy), plus inherited.",
+     "Versions differ between teachers. Learn the groups: heart, lung, gut and liver."
+    ]
+   ]
+  ]
+ ]
+}

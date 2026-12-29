@@ -1,0 +1,2809 @@
+[
+ {
+  "id": "chest",
+  "type": "dx",
+  "new": "Oesophageal rupture (Boerhaave)",
+  "why": "A lethal cause of chest pain that is often mistaken for a cardiac event is absent from the list.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11311301"
+ },
+ {
+  "id": "breath",
+  "type": "dx",
+  "new": "Anaphylaxis / upper airway obstruction",
+  "why": "The most time-critical treatable cause of sudden breathlessness is missing.",
+  "src": "https://www.msdmanuals.com/en-gb/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/angioedema"
+ },
+ {
+  "id": "breath",
+  "type": "dx",
+  "new": "Acute coronary syndrome",
+  "why": "MI can present as breathlessness, but central chest pain here scores only heart failure and troponin is not listed.",
+  "src": "https://www.pcrs-uk.org/sites/pcrs-uk.org/files/WW%20-%20Breathlessness%20PROOF%202.pdf"
+ },
+ {
+  "id": "bleed",
+  "type": "dx",
+  "new": "Thrombotic thrombocytopenic purpura (TTP)",
+  "why": "TTP is a fatal emergency that looks like ITP, and platelet transfusion can harm; it is not listed.",
+  "src": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-thrombotic-thrombocytopenic-purpura-and-thrombotic-microangiopathies"
+ },
+ {
+  "id": "abd",
+  "type": "dx",
+  "new": "Acute mesenteric ischaemia",
+  "why": "A must-not-miss cause with high mortality is absent.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5545843/"
+ },
+ {
+  "id": "abd",
+  "type": "dx",
+  "new": "Testicular torsion",
+  "why": "Torsion can present with lower abdominal pain alone and the testis is lost within hours; it is not listed.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6872765"
+ },
+ {
+  "id": "edema",
+  "type": "dx",
+  "new": "Deep vein thrombosis",
+  "why": "The note says one leg means DVT, but DVT is not a diagnosis and one-leg swelling scores only venous insufficiency.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+ },
+ {
+  "id": "headache",
+  "type": "dx",
+  "new": "Carbon monoxide poisoning",
+  "why": "Fuel heaters and generators make this a real winter risk, it can kill the whole household, and it is not listed.",
+  "src": "https://cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+ },
+ {
+  "id": "haem",
+  "type": "dx",
+  "now": "no such diagnosis",
+  "new": "Aorto-enteric fistula",
+  "why": "The aortic graft answer is flagged but points to no diagnosis, so it cannot change the ranking.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/27423720/"
+ },
+ {
+  "id": "ascites",
+  "type": "dx",
+  "now": "no such diagnosis",
+  "new": "Bowel obstruction",
+  "why": "The complaint is abdominal distension, yet bowel obstruction is missing from the list.",
+  "src": "https://www.ncbi.nlm.nih.gov/books/NBK441888/"
+ },
+ {
+  "id": "fever",
+  "type": "dx",
+  "now": "no such diagnosis",
+  "new": "Crimean-Congo haemorrhagic fever",
+  "why": "Crimean-Congo fever causes repeated, often fatal outbreaks in Iraq and spreads to health staff, but is absent.",
+  "src": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON386"
+ },
+ {
+  "id": "joint",
+  "type": "dx",
+  "now": "no such diagnosis",
+  "new": "Brucellosis (joint)",
+  "why": "Brucellosis is endemic in Iraq and joint disease is its commonest complication, but it is absent here.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6355028"
+ },
+ {
+  "id": "vomit",
+  "type": "dx",
+  "now": "no such diagnosis",
+  "new": "Acute appendicitis",
+  "why": "Appendicitis is a common surgical cause of vomiting and is missing.",
+  "src": "https://www.aafp.org/pubs/afp/issues/2018/0701/p25.html"
+ },
+ {
+  "id": "acuteabd",
+  "type": "dx",
+  "why": "Inferior MI, DKA and torsion all present as abdominal pain and none is on the list.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8430370"
+ },
+ {
+  "id": "ulcer",
+  "type": "dx",
+  "why": "Endemic across most of Iraq and a common cause of a chronic limb ulcer, but absent from the list.",
+  "src": "https://www.emro.who.int/neglected-tropical-diseases/countries/cl-iraq.html"
+ },
+ {
+  "id": "scrotum",
+  "type": "dx",
+  "why": "A rapidly fatal cause of scrotal pain that needs immediate antibiotics and debridement is missing.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8605831/"
+ },
+ {
+  "id": "mass",
+  "type": "dx",
+  "why": "Hydatid disease is endemic in Iraq and a classic liver mass, but is not listed.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6199172"
+ },
+ {
+  "id": "varicose",
+  "type": "dx",
+  "why": "Only previous DVT is listed; acute DVT is the must-not-miss cause and coexists in roughly a quarter of superficial thromboses.",
+  "src": "https://www.cmaj.ca/content/198/43/E1615"
+ },
+ {
+  "id": "skinlump",
+  "type": "dx",
+  "why": "Commonly on the face and limbs in Iraq, where it mimics basal and squamous cell cancer.",
+  "src": "https://www.emro.who.int/neglected-tropical-diseases/countries/cl-iraq.html"
+ },
+ {
+  "id": "dyspep",
+  "type": "dx",
+  "why": "Epigastric pain through to the back with weight loss is a classic presentation, but only pancreatitis is listed.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "postop",
+  "type": "dx",
+  "why": "A leading cause of death after surgery, mostly within 48 h and often silent, is missing.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716711"
+ },
+ {
+  "id": "chest",
+  "type": "flag",
+  "key": "H6",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Abrupt pain that is maximal at onset is the key history clue to dissection, and also fits PE and pneumothorax, yet it is only marked high-yield.",
+  "src": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+ },
+ {
+  "id": "chest",
+  "type": "add",
+  "sec": 14,
+  "key": "Hx900",
+  "new": "Forceful vomiting just before the pain",
+  "w": {
+   "boer": 5
+  },
+  "why": "Chest pain that follows forceful vomiting is the history clue to oesophageal rupture; about a third of cases are atypical.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11311301"
+ },
+ {
+  "id": "chest",
+  "type": "add",
+  "sec": 19,
+  "key": "Hx901",
+  "new": "Sildenafil or tadalafil in 48 h (no nitrates)",
+  "w": {},
+  "why": "Nitrates are contraindicated within 24 h of sildenafil or 48 h of tadalafil because of severe hypotension, and no question asks about it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8294740/table/t126"
+ },
+ {
+  "id": "palp",
+  "type": "flag",
+  "key": "H9",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Palpitations brought on by exercise call for urgent cardiology referral, but the answer is only marked high-yield.",
+  "src": "https://rightdecisions.scot.nhs.uk/dgrefhelp-nhs-dumfries-galloway/cardiology/palpitations"
+ },
+ {
+  "id": "palp",
+  "type": "add",
+  "sec": 10,
+  "key": "Hx900",
+  "new": "Antipsychotic, macrolide or methadone (long QT)",
+  "w": {
+   "vt": 2
+  },
+  "why": "Drug-induced long QT can cause torsades and sudden death; the drug list omits these medicines.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8347245"
+ },
+ {
+  "id": "breath",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx900",
+  "new": "After a food, drug or sting, with hives or lip swelling",
+  "w": {
+   "ana": 6
+  },
+  "why": "Sudden breathlessness after an exposure with hives or swelling means anaphylaxis until excluded.",
+  "src": "https://www.msdmanuals.com/en-gb/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/angioedema"
+ },
+ {
+  "id": "breath",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx901",
+  "new": "Heavy central chest pain, sweating or nausea",
+  "w": {
+   "acs": 4,
+   "hf": 1
+  },
+  "why": "Gives the student a route to MI; add ECG with troponin when it is ticked.",
+  "src": "https://www.pcrs-uk.org/sites/pcrs-uk.org/files/WW%20-%20Breathlessness%20PROOF%202.pdf"
+ },
+ {
+  "id": "breath",
+  "type": "add",
+  "sec": 13,
+  "key": "Hx902",
+  "new": "Known cancer, pericarditis or recent heart surgery",
+  "w": {
+   "tamp": 3,
+   "eff": 2,
+   "pe": 1
+  },
+  "why": "Tamponade (must not miss) and pleural effusion are listed but no answer in the whole complaint scores either; cancer and cardiac procedures are leading causes of tamponade.",
+  "src": "https://www.escardio.org/Journals/E-Journal-of-Cardiology-Practice/Volume-15/cardiac-tamponade-a-clinical-challenge"
+ },
+ {
+  "id": "cough",
+  "type": "flag",
+  "key": "H24",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Weight loss with a cough points to TB or lung cancer, both must-not-miss here, and is a red flag in the other complaints.",
+  "src": "https://bestpractice.bmj.com/topics/en-us/69/urgent-considerations"
+ },
+ {
+  "id": "hemopt",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "new": "Salty fluid or white skin-like pieces coughed up",
+  "w": {
+   "hyd": 5
+  },
+  "why": "This is the near-diagnostic history of a hydatid cyst ruptured into the airway, and rupture can cause anaphylaxis.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12892426/"
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H37",
+  "now": {
+   "hyd": 5
+  },
+  "new": {
+   "hyd": 2
+  },
+  "w": {
+   "hyd": 3
+  },
+  "why": "Dog or sheep contact is a common exposure in Iraq, not a near-diagnostic feature; at 5 it can outrank TB and cancer.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919757"
+ },
+ {
+  "id": "hemopt",
+  "type": "flag",
+  "key": "H26",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Haemoptysis with haematuria suggests pulmonary-renal syndrome, which can destroy the kidneys and lungs in days; it scores 1 with no flag.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9973488/"
+ },
+ {
+  "id": "pallor",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "new": "Dark urine or yellow eyes after fava beans",
+  "w": {
+   "hem": 5
+  },
+  "why": "G6PD deficiency affects about 6% or more of men in Baghdad and no question asks about favism.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2913952/"
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H10",
+  "now": {
+   "bl": 1,
+   "ida": 1
+  },
+  "new": {
+   "bl": 3,
+   "ida": 2
+  },
+  "w": {
+   "bl": 3,
+   "ida": 2
+  },
+  "why": "Black stool is a classic sign of upper GI bleeding, so weight 1 undersells a must-not-miss diagnosis.",
+  "src": "https://www.bsg.org.uk/clinical-resource/guidelines-iron-deficiency-anaemia-in-adults"
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H11",
+  "now": {
+   "bl": 1,
+   "ida": 1
+  },
+  "new": {
+   "bl": 4,
+   "ida": 1
+  },
+  "w": {
+   "bl": 4,
+   "ida": 1
+  },
+  "why": "Vomiting blood is direct evidence of a GI bleed but scores only 1 for it.",
+  "src": "https://www.bsg.org.uk/clinical-resource/guidelines-iron-deficiency-anaemia-in-adults"
+ },
+ {
+  "id": "lymph",
+  "type": "flag",
+  "key": "H1",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "A supraclavicular node carries a high risk of cancer and triggers urgent imaging in NICE guidance.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "bleed",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx900",
+  "new": "Confusion, headache, fits or weakness with the bruising",
+  "w": {
+   "ttp": 4,
+   "itp": 1,
+   "dic": 1
+  },
+  "why": "Neurological symptoms with bruising mean TTP or a bleed in the head; no question covers either.",
+  "src": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-thrombotic-thrombocytopenic-purpura-and-thrombotic-microangiopathies"
+ },
+ {
+  "id": "bleed",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx901",
+  "new": "Fever with a purple rash that is spreading fast",
+  "w": {
+   "dic": 5
+  },
+  "why": "A spreading non-blanching rash with fever is meningococcal sepsis until excluded; fever alone here scores just 1.",
+  "src": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+ },
+ {
+  "id": "abd",
+  "type": "add",
+  "sec": 15,
+  "key": "Hx900",
+  "new": "Irregular heartbeat (AF) or recent heart attack",
+  "w": {
+   "mes": 3,
+   "mi": 1
+  },
+  "why": "Severe pain with a source of emboli should be treated as mesenteric ischaemia until disproved; about half of cases are embolic.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5545843/"
+ },
+ {
+  "id": "abd",
+  "type": "add",
+  "sec": 14,
+  "key": "Hx901",
+  "new": "Pain or swelling in a testis",
+  "w": {
+   "tor": 6
+  },
+  "why": "Patients seldom volunteer this, and there is no question for men to match the one for women.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6230354"
+ },
+ {
+  "id": "bowel",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx900",
+  "new": "No stool or wind, with a swollen belly or vomiting",
+  "w": {
+   "ca": 3,
+   "imp": 2
+  },
+  "why": "Bowel obstruction is an emergency presentation of colorectal cancer and this complaint never asks about it.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "bowel",
+  "type": "add",
+  "sec": 12,
+  "key": "Hx901",
+  "new": "Told you have anaemia or low iron",
+  "w": {
+   "ca": 3,
+   "coel": 2,
+   "ibd": 1
+  },
+  "why": "Iron-deficiency anaemia is a NICE trigger for FIT and suspected colorectal cancer referral.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "bowel",
+  "type": "weight",
+  "key": "H41",
+  "now": {
+   "drug": 2,
+   "inf": 1
+  },
+  "new": {
+   "inf": 3,
+   "drug": 2
+  },
+  "w": {
+   "inf": 3,
+   "drug": 2
+  },
+  "why": "Recent antibiotics are the main risk for C. difficile, so infection should lead; also add a C. difficile toxin test to the stool tests.",
+  "src": "https://www.nice.org.uk/guidance/ng199/chapter/recommendations"
+ },
+ {
+  "id": "jaundice",
+  "type": "flag",
+  "key": "H42",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Paracetamol overdose is time-critical because the antidote loses effect with delay.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/30926241/"
+ },
+ {
+  "id": "jaundice",
+  "type": "flag",
+  "key": "H36",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Jaundice in pregnancy can be hepatitis E, fatty liver of pregnancy or HELLP; hepatitis E liver failure in pregnancy has very high mortality.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3940148"
+ },
+ {
+  "id": "jaundice",
+  "type": "weight",
+  "key": "H24",
+  "now": {
+   "cirr": 2
+  },
+  "new": {
+   "cirr": 2,
+   "hep": 2,
+   "drug": 3
+  },
+  "w": {
+   "cirr": 2,
+   "hep": 2,
+   "drug": 3
+  },
+  "why": "Confusion with new jaundice defines acute liver failure, usually without cirrhosis and most often drug-induced or viral; it now points to cirrhosis alone.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11337735"
+ },
+ {
+  "id": "hematuria",
+  "type": "weight",
+  "key": "H37",
+  "now": {
+   "coag": 2
+  },
+  "new": {
+   "coag": 1,
+   "bca": 1
+  },
+  "w": {
+   "coag": 1,
+   "bca": 1
+  },
+  "why": "Anticoagulants do not explain haematuria: guidance says to investigate as fully as in anyone else, but the present score offers false reassurance.",
+  "src": "https://www.aafp.org/pubs/afp/issues/2021/1200/p655.html"
+ },
+ {
+  "id": "hematuria",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "new": "Coughing blood, rash or joint pain with it",
+  "w": {
+   "gn": 4
+  },
+  "why": "Suggests vasculitis or anti-GBM disease with rapidly progressive kidney failure; no question asks. ANCA and anti-GBM should be sent.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9973488/"
+ },
+ {
+  "id": "edema",
+  "type": "add",
+  "sec": 0,
+  "key": "Hx900",
+  "new": "One leg newly swollen, painful or warm",
+  "w": {
+   "dvt": 5
+  },
+  "why": "Gives new one-sided swelling a route to DVT; it needs a Wells score the same day.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+ },
+ {
+  "id": "edema",
+  "type": "flag",
+  "key": "Hx20",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Lip or face swelling after a food or drug can close the airway; it is the most urgent answer in this complaint and is not flagged.",
+  "src": "https://www.msdmanuals.com/en-gb/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/angioedema"
+ },
+ {
+  "id": "edema",
+  "type": "add",
+  "sec": 9,
+  "key": "Hx901",
+  "new": "Pregnant, with headache, blurred vision or upper tummy pain",
+  "w": {
+   "preg": 5
+  },
+  "why": "This is pre-eclampsia, but pregnancy is presented here only as a harmless cause of swelling.",
+  "src": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+ },
+ {
+  "id": "wtloss",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx900",
+  "new": "Thirst with vomiting, belly pain or fast breathing",
+  "w": {
+   "dm": 4
+  },
+  "why": "New diabetes with these symptoms may be ketoacidosis and needs glucose and ketones at once.",
+  "src": "https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis"
+ },
+ {
+  "id": "wtloss",
+  "type": "add",
+  "sec": 9,
+  "key": "Hx901",
+  "new": "Thoughts of ending their life",
+  "w": {
+   "dep": 3
+  },
+  "why": "NICE says to ask everyone with depression directly about suicidal thoughts; the mood section never does.",
+  "src": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations"
+ },
+ {
+  "id": "thyroid",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx900",
+  "new": "Sore throat, mouth ulcers or fever on antithyroid tablets",
+  "w": {
+   "drug": 4
+  },
+  "why": "This may be agranulocytosis: stop the drug and check a full blood count the same day.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856502/"
+ },
+ {
+  "id": "thyroid",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx901",
+  "new": "Blurred or fading vision, or colours look washed out",
+  "w": {
+   "graves": 4
+  },
+  "why": "Suggests optic nerve compression in Graves eye disease, which can blind and needs urgent treatment.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10261203"
+ },
+ {
+  "id": "thyroid",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx902",
+  "new": "Fever with confusion, agitation or vomiting",
+  "w": {
+   "graves": 3,
+   "mng": 2
+  },
+  "why": "With thyrotoxic symptoms this is thyroid storm, a life-threatening emergency with no question at present.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5667251"
+ },
+ {
+  "id": "headache",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx900",
+  "new": "Others at home ill too, or heater or generator indoors",
+  "w": {
+   "co": 6
+  },
+  "why": "Several people with the same symptoms, or an indoor fuel source, is the main history clue to carbon monoxide.",
+  "src": "https://cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+ },
+ {
+  "id": "headache",
+  "type": "edit",
+  "key": "H6",
+  "now": "Sudden, worst ever, at maximum within a minute",
+  "new": "Sudden, worst ever, at its peak within 5 minutes",
+  "why": "NICE describes thunderclap headache as peaking within 1 to 5 minutes; a one-minute limit would falsely reassure.",
+  "src": "https://www.nice.org.uk/guidance/ng228/chapter/recommendations"
+ },
+ {
+  "id": "headache",
+  "type": "add",
+  "sec": 14,
+  "key": "Hx901",
+  "new": "Pregnant, or gave birth in the last 6 weeks",
+  "w": {
+   "mass": 2,
+   "sah": 1
+  },
+  "why": "Raises the risk of pre-eclampsia, cerebral venous thrombosis and stroke; no question asks.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878351"
+ },
+ {
+  "id": "dizzy",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx900",
+  "new": "New severe headache or neck pain with the dizziness",
+  "w": {
+   "post": 3
+  },
+  "why": "Suggests cerebellar bleeding or vertebral artery dissection, a cause of stroke in young adults; no question asks.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8317999"
+ },
+ {
+  "id": "dizzy",
+  "type": "flag",
+  "key": "H26",
+  "now": "not flagged",
+  "new": "red flag",
+  "why": "Blackouts with an arrhythmia listed as must-not-miss need an ECG and urgent cardiac assessment; not flagged.",
+  "src": "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations"
+ },
+ {
+  "id": "dizzy",
+  "type": "weight",
+  "key": "H6",
+  "now": {
+   "arr": 1,
+   "orth": 1,
+   "anx": 1
+  },
+  "new": {
+   "arr": 1,
+   "orth": 1,
+   "anx": 1,
+   "post": 2
+  },
+  "w": {
+   "arr": 1,
+   "orth": 1,
+   "anx": 1,
+   "post": 2
+  },
+  "why": "A posterior circulation TIA typically lasts minutes, and GRACE-3 says to look for one in spontaneous episodes; it scores nothing here.",
+  "src": "https://www.saem.org/publications/grace/grace-3"
+ },
+ {
+  "id": "syncope",
+  "type": "flag",
+  "key": "H4",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "ESC lists fainting while lying down beside exertional fainting as a major high-risk feature.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7400488/table/euaa065-T2"
+ },
+ {
+  "id": "syncope",
+  "type": "weight",
+  "key": "H23",
+  "now": "{vv:2, arr:1}",
+  "new": "{arr:3}",
+  "w": {
+   "arr": 3
+  },
+  "why": "Pallor then flushing on waking is the classic heart-block (Stokes-Adams) pattern; the present weights favour a simple faint.",
+  "src": "https://patient.info/doctor/history-examination/stokes-adams-attacks"
+ },
+ {
+  "id": "syncope",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx900",
+  "now": "",
+  "new": "Missed period or early pregnancy, with tummy pain",
+  "w": {
+   "bleed": 4
+  },
+  "why": "Ectopic pregnancy can present as fainting and no question asks about pregnancy.",
+  "src": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment"
+ },
+ {
+  "id": "seizure",
+  "type": "flag",
+  "key": "H11",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "A convulsion of 5 minutes or more is status epilepticus and needs immediate treatment.",
+  "src": "https://www.nice.org.uk/guidance/NG217/chapter/7-Treating-status-epilepticus"
+ },
+ {
+  "id": "seizure",
+  "type": "flag",
+  "key": "Hx29",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "A fit in pregnancy or soon after birth is treated as eclampsia even when headache and swelling are absent.",
+  "src": "https://www.mayoclinic.org/diseases-conditions/postpartum-preeclampsia/symptoms-causes/syc-20376646"
+ },
+ {
+  "id": "seizure",
+  "type": "add",
+  "sec": 0,
+  "key": "Hx900",
+  "now": "",
+  "new": "During exercise, or palpitations or chest pain first",
+  "w": {
+   "syn": 4
+  },
+  "why": "Exertion or palpitations before a convulsive collapse suggests an arrhythmia, a dangerous mimic that is not asked about here.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7400488/table/euaa065-T2"
+ },
+ {
+  "id": "seizure",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx901",
+  "now": "",
+  "new": "Tramadol, or too much of a medicine",
+  "w": {
+   "alc": 4
+  },
+  "why": "Tramadol poisoning often causes fits and has been widely reported in the region (Iranian series), but the drug question never names it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637802"
+ },
+ {
+  "id": "weak",
+  "type": "flag",
+  "key": "H10",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "A resolved deficit is a TIA and needs same-day aspirin and specialist review within 24 hours; the app shows it as harmless.",
+  "src": "https://www.nice.org.uk/guidance/ng128/chapter/rationale-and-impact"
+ },
+ {
+  "id": "weak",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx900",
+  "now": "",
+  "new": "Short of breath, weak cough or choking on fluids",
+  "w": {
+   "gbs": 3,
+   "mg": 3
+  },
+  "why": "Breathing failure is what kills in Guillain-Barre syndrome and myasthenia, and nothing asks about it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821638"
+ },
+ {
+  "id": "haem",
+  "type": "weight",
+  "key": "Hx501",
+  "now": "{}",
+  "new": "{aef:6}",
+  "w": {
+   "aef": 6
+  },
+  "why": "GI bleeding after aortic surgery is a fistula until proven otherwise, even if the first bleed is small (needs new key aef).",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/27423720/"
+ },
+ {
+  "id": "ascites",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "now": "",
+  "new": "No stool or wind at all, with vomiting",
+  "w": {
+   "ob": 5
+  },
+  "why": "Distension with vomiting and no stool or wind is obstruction and needs urgent action (needs new key ob).",
+  "src": "https://www.ncbi.nlm.nih.gov/books/NBK441888/"
+ },
+ {
+  "id": "ascites",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx901",
+  "now": "",
+  "new": "Bloated most days, or full after a few bites",
+  "w": {
+   "mal": 2,
+   "ovar": 1
+  },
+  "why": "Persistent bloating with early fullness is a main ovarian cancer presentation and is not asked.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "fever",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx900",
+  "now": "",
+  "new": "Slaughtering, handling raw meat, or a tick bite",
+  "w": {
+   "cchf": 2
+  },
+  "why": "Contact with livestock blood or ticks is the main route of infection in Iraq (needs new key cchf).",
+  "src": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON386"
+ },
+ {
+  "id": "fever",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx901",
+  "now": "",
+  "new": "Bleeding gums, nosebleeds or easy bruising",
+  "w": {
+   "cchf": 4,
+   "sep": 2,
+   "lym": 1
+  },
+  "why": "Fever with bleeding is an emergency that no question covers (needs new key cchf).",
+  "src": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON386"
+ },
+ {
+  "id": "fever",
+  "type": "flag",
+  "key": "Hx23",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "Fever on chemotherapy is neutropenic sepsis until excluded and needs antibiotics at once.",
+  "src": "https://www.nice.org.uk/guidance/cg151/chapter/recommendations"
+ },
+ {
+  "id": "polyuria",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "now": "",
+  "new": "Known cancer",
+  "w": {
+   "hyperca": 4
+  },
+  "why": "Thirst and polyuria in a patient with cancer suggests malignant hypercalcaemia, an emergency; cancer is never asked about.",
+  "src": "https://www.rightdecisions.scot.nhs.uk/acute-oncology-guidelines/oncological-emergencies/management-of-malignant-hypercalcaemia/"
+ },
+ {
+  "id": "polyuria",
+  "type": "weight",
+  "key": "H30",
+  "now": "{drug:2}",
+  "new": "{dm:2}",
+  "w": {
+   "dm": 2
+  },
+  "why": "Steroids cause polyuria by raising the glucose, so they should point to diabetes, not to the diuretic/lithium group.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116713/"
+ },
+ {
+  "id": "polyuria",
+  "type": "weight",
+  "key": "H31",
+  "now": "{drug:2}",
+  "new": "{drug:2, dka:2}",
+  "w": {
+   "drug": 2,
+   "dka": 2
+  },
+  "why": "SGLT2 inhibitors can cause ketoacidosis with near-normal glucose, but the answer gives DKA nothing.",
+  "src": "https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis"
+ },
+ {
+  "id": "htn",
+  "type": "edit",
+  "key": "H1",
+  "now": "Diagnosed under 30",
+  "new": "Diagnosed under 40",
+  "why": "NICE asks for a search for secondary causes under 40, so the cut-off of 30 is too low.",
+  "src": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations"
+ },
+ {
+  "id": "htn",
+  "type": "weight",
+  "key": "H1",
+  "now": "{coarct:3, ren:1, pa:1}",
+  "new": "{ren:2, pa:2, coarct:1, rav:1}",
+  "w": {
+   "ren": 2,
+   "pa": 2,
+   "coarct": 1,
+   "rav": 1
+  },
+  "why": "In young adults kidney disease and aldosteronism are commoner than coarctation, which now dominates.",
+  "src": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations"
+ },
+ {
+  "id": "htn",
+  "type": "edit",
+  "key": "H18",
+  "now": "Over 20 weeks pregnant",
+  "new": "Over 20 weeks pregnant, or gave birth in last 6 weeks",
+  "why": "Pre-eclampsia can first appear up to about 6 weeks after birth and would be missed by the present wording.",
+  "src": "https://www.mayoclinic.org/diseases-conditions/postpartum-preeclampsia/symptoms-causes/syc-20376646"
+ },
+ {
+  "id": "joint",
+  "type": "edit",
+  "key": "H14",
+  "now": "Stiff in the morning for over an hour",
+  "new": "Stiff in the morning for over 30 minutes",
+  "why": "Osteoarthritis stiffness lasts 30 minutes at most, so 30 to 60 minutes now has no answer although it suggests inflammation.",
+  "src": "https://www.nice.org.uk/guidance/ng226/chapter/Context"
+ },
+ {
+  "id": "joint",
+  "type": "flag",
+  "key": "H10",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "A hot red joint must be treated as possible septic arthritis; fever is often absent, so this cannot rest on the fever flag.",
+  "src": "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html"
+ },
+ {
+  "id": "joint",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "now": "",
+  "new": "Raw milk or soft cheese, or works with farm animals",
+  "w": {
+   "bruc": 4
+  },
+  "why": "Raw milk and livestock are the key exposures for brucella arthritis (needs new key bruc).",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178293"
+ },
+ {
+  "id": "backpain",
+  "type": "flag",
+  "key": "H12",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "Sciatica in both legs is a cauda equina warning sign.",
+  "src": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf"
+ },
+ {
+  "id": "backpain",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "now": "",
+  "new": "New loss of sexual function or feeling",
+  "w": {
+   "cord": 3
+  },
+  "why": "New sexual dysfunction is a listed cauda equina symptom and is missing.",
+  "src": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf"
+ },
+ {
+  "id": "backpain",
+  "type": "weight",
+  "key": "H22",
+  "now": "{cord:2}",
+  "new": "{cord:5}",
+  "w": {
+   "cord": 5
+  },
+  "why": "Saddle numbness is far more specific than its weight of 2, which is below that of ordinary sciatica answers; H23 and H24 deserve the same rise.",
+  "src": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf"
+ },
+ {
+  "id": "backpain",
+  "type": "weight",
+  "key": "H27",
+  "now": "{mets:2}",
+  "new": "{mets:4}",
+  "w": {
+   "mets": 4
+  },
+  "why": "Past cancer is the only single history item shown to raise the chance of spinal malignancy much (LR about 24), yet it equals age over 50.",
+  "src": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008686.pub2/information"
+ },
+ {
+  "id": "backpain",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx901",
+  "now": "",
+  "new": "Raw milk or farm animals (brucellosis)",
+  "w": {
+   "inf": 3
+  },
+  "why": "Brucella spondylitis is common where raw milk is drunk and is not asked about.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6379739"
+ },
+ {
+  "id": "rash",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "now": "",
+  "new": "Purple spots that do not fade when pressed",
+  "w": {
+   "mening": 4,
+   "vas": 4
+  },
+  "why": "The key question for meningococcal disease and vasculitis, spots that do not fade on pressure, is missing.",
+  "src": "https://www.nice.org.uk/guidance/NG240/chapter/recommendations"
+ },
+ {
+  "id": "rash",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx901",
+  "now": "",
+  "new": "Swollen tongue or throat, wheeze or faint with the rash",
+  "w": {
+   "urt": 4
+  },
+  "why": "Nothing asks about airway, breathing or faintness, so anaphylaxis can be missed in a patient with wheals.",
+  "src": "https://www.nice.org.uk/guidance/cg134/chapter/Introduction"
+ },
+ {
+  "id": "rash",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx902",
+  "now": "",
+  "new": "Pain far worse than the skin looks, getting worse fast",
+  "w": {
+   "inf": 4
+  },
+  "why": "Pain out of proportion suggests necrotising fasciitis, which the cellulitis answers do not separate.",
+  "src": "https://www.nice.org.uk/guidance/ng141/chapter/Recommendations"
+ },
+ {
+  "id": "rash",
+  "type": "edit",
+  "key": "H32",
+  "now": "New drug in the last 3 weeks",
+  "new": "New drug in the last 2 months",
+  "why": "DRESS usually starts 2 to 6 weeks or later after the drug, so a 3-week limit misses allopurinol and anticonvulsant reactions.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3718748"
+ },
+ {
+  "id": "aki",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx900",
+  "now": "",
+  "new": "Coughing blood, or repeated nosebleeds",
+  "w": {
+   "gn": 4
+  },
+  "why": "Coughing blood with kidney failure is pulmonary-renal syndrome, which is rapidly fatal and not asked about.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9973488/"
+ },
+ {
+  "id": "aki",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx901",
+  "now": "",
+  "new": "Only one working kidney, or a transplant",
+  "w": {
+   "post": 2
+  },
+  "why": "Obstruction of a single kidney causes sudden complete kidney failure and is an emergency.",
+  "src": "https://www.baus.org.uk/trainees/renal_tract_stones_colic.aspx"
+ },
+ {
+  "id": "uti",
+  "type": "flag",
+  "key": "H7",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "Painless visible blood in the urine needs urgent bladder cancer referral (NICE: from age 45), but is not flagged.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "uti",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx900",
+  "now": "",
+  "new": "Stone-type pain together with fever or shivering",
+  "w": {
+   "urosep": 4,
+   "stone": 2,
+   "pyelo": 1
+  },
+  "why": "Fever with stone pain means an infected blocked kidney that needs urgent drainage.",
+  "src": "https://www.baus.org.uk/trainees/renal_tract_stones_colic.aspx"
+ },
+ {
+  "id": "uti",
+  "type": "flag",
+  "key": "H18",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "UTI in pregnancy needs culture and immediate antibiotics because of pyelonephritis and preterm labour.",
+  "src": "https://www.nice.org.uk/guidance/ng109/chapter/Recommendations"
+ },
+ {
+  "id": "legswell",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "now": "",
+  "new": "Pain far worse than the leg looks",
+  "w": {
+   "cell": 3
+  },
+  "why": "Pain out of proportion suggests necrotising fasciitis, which is not separated from cellulitis.",
+  "src": "https://www.nice.org.uk/guidance/ng141/chapter/Recommendations"
+ },
+ {
+  "id": "confusion",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "now": "",
+  "new": "Heater or generator indoors, or others at home ill too",
+  "w": {
+   "hyp": 4
+  },
+  "why": "Heaters and generators indoors cause carbon monoxide poisoning, which presents as confusion and is never asked about.",
+  "src": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+ },
+ {
+  "id": "confusion",
+  "type": "flag",
+  "key": "H15",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "Sweating and a missed meal on insulin is hypoglycaemia, an immediately reversible emergency.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/22104258/"
+ },
+ {
+  "id": "confusion",
+  "type": "flag",
+  "key": "H22",
+  "now": "not flagged",
+  "new": "flagged",
+  "why": "Confusion with unsteadiness or double vision meets criteria for Wernicke's encephalopathy, which needs immediate thiamine.",
+  "src": "https://www.cmaj.ca/content/186/8/E295"
+ },
+ {
+  "id": "vomit",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx900",
+  "now": "",
+  "new": "Pain moved from the navel to the lower right side",
+  "w": {
+   "app": 5
+  },
+  "why": "Pain moving to the right lower abdomen is the most useful history item for appendicitis (needs new key app).",
+  "src": "https://www.aafp.org/pubs/afp/issues/2018/0701/p25.html"
+ },
+ {
+  "id": "vomit",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx901",
+  "now": "",
+  "new": "Early pregnancy with lower tummy pain or bleeding",
+  "w": {
+   "preg": 4
+  },
+  "why": "Ectopic pregnancy can present with gut symptoms and the pregnancy question has no danger answer.",
+  "src": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment"
+ },
+ {
+  "id": "dysph",
+  "type": "weight",
+  "key": "H0",
+  "now": {
+   "neuro": 2,
+   "web": 2
+  },
+  "w": {
+   "neuro": 2,
+   "web": 2,
+   "ca": 2
+  },
+  "why": "Food felt to stick in the throat is often referred from an oesophageal lesion, including cancer; the present weights exclude cancer.",
+  "src": "https://www.qxmd.com/r/29635757"
+ },
+ {
+  "id": "dysph",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx900",
+  "new": "Food stuck now, cannot swallow own saliva",
+  "w": {
+   "eosi": 3,
+   "strict": 1,
+   "ca": 1
+  },
+  "why": "Complete food bolus obstruction needs emergency endoscopy because of aspiration and perforation risk, and nothing asks about it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484774"
+ },
+ {
+  "id": "dysph",
+  "type": "weight",
+  "key": "H7",
+  "now": {
+   "eosi": 2
+  },
+  "w": {
+   "eosi": 4,
+   "strict": 1,
+   "ca": 1
+  },
+  "why": "Food impaction is a leading presentation of eosinophilic oesophagitis, and strictures and cancer also cause it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484774"
+ },
+ {
+  "id": "neck",
+  "type": "weight",
+  "key": "H1",
+  "now": {
+   "bcc": 1,
+   "inf": 1,
+   "met": 1,
+   "cb": 1
+  },
+  "w": {
+   "bcc": 1,
+   "inf": 1,
+   "met": 3,
+   "cb": 1
+  },
+  "why": "A new lateral neck lump in an adult, even a cystic one, is a metastatic node until proven otherwise, not equal to a branchial cyst.",
+  "src": "https://www.mja.com.au/journal/2015/203/9/dangers-diagnosing-cystic-neck-masses-benign-era-hpv-associated-oropharyngeal"
+ },
+ {
+  "id": "neck",
+  "type": "flag",
+  "key": "H20",
+  "now": "Noisy breathing or breathless",
+  "why": "Noisy breathing with a neck lump means a threatened airway and needs same-day help.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "neck",
+  "type": "flag",
+  "key": "H21",
+  "now": "[high-yield] Mouth ulcer that does not heal",
+  "why": "A mouth ulcer lasting over 3 weeks, especially with a neck lump, is an urgent oral cancer referral.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "neck",
+  "type": "weight",
+  "key": "H18",
+  "now": {
+   "thyroid": 1,
+   "met": 1
+  },
+  "w": {
+   "thyroid": 2,
+   "met": 3
+  },
+  "why": "Persistent hoarseness with a neck lump points to laryngeal or invasive thyroid cancer; weight 1 is too low for a red flag.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "breast",
+  "type": "weight",
+  "key": "H1",
+  "now": {
+   "cyst": 4,
+   "fcc": 2
+  },
+  "w": {
+   "cyst": 4,
+   "fcc": 2,
+   "ca": 2
+  },
+  "why": "Cancer has no weight at 30 to 50, yet about 40 to 50% of Iraqi patients are under 50 and NICE refers from age 30.",
+  "src": "https://www.koreascience.or.kr/article/JAKO201417638007881.pdf"
+ },
+ {
+  "id": "breast",
+  "type": "weight",
+  "key": "H17",
+  "now": {
+   "abs": 2
+  },
+  "w": {
+   "abs": 2,
+   "ca": 2
+  },
+  "why": "Inflammatory cancer is commonly mistaken for mastitis, so redness and warmth must also point to cancer.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628841"
+ },
+ {
+  "id": "breast",
+  "type": "add",
+  "sec": 3,
+  "key": "Hx900",
+  "new": "Skin thick and pitted like orange peel",
+  "w": {
+   "ca": 5
+  },
+  "why": "Peau d'orange is a classic sign the patient can describe and is missing; it suggests inflammatory or locally advanced cancer.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628841"
+ },
+ {
+  "id": "breast",
+  "type": "flag",
+  "key": "H15",
+  "now": "[high-yield] One nipple, not itchy, nipple eroded (Paget's)",
+  "why": "A one-sided eroded nipple suggests Paget's disease with underlying cancer and needs urgent referral.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "groin",
+  "type": "weight",
+  "key": "H10",
+  "now": {
+   "lip": 1,
+   "node": 1
+  },
+  "w": {
+   "ing": 2,
+   "dir": 2,
+   "fem": 1,
+   "hyd": 1,
+   "lip": 1,
+   "node": 1
+  },
+  "why": "Many hernias are painless; the present weights steer a painless lump away from hernia.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582"
+ },
+ {
+  "id": "groin",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "new": "Recent catheter test or injection into the groin",
+  "w": {
+   "fa": 4
+  },
+  "why": "Femoral pseudoaneurysm follows arterial puncture or injecting, can be mistaken for an abscess and be cut into; no question finds it.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8027151"
+ },
+ {
+  "id": "groin",
+  "type": "flag",
+  "key": "Hx208",
+  "now": "Bleeding, narrow stool or new constipation",
+  "why": "Rectal bleeding or a new change in bowel habit suggests colorectal cancer whatever the hernia shows.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "prbleed",
+  "type": "weight",
+  "key": "H24",
+  "now": {
+   "ugib": 1
+  },
+  "w": {
+   "ugib": 5
+  },
+  "why": "Vomiting blood is near-diagnostic of an upper source but carries weight 1.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773912"
+ },
+ {
+  "id": "prbleed",
+  "type": "flag",
+  "key": "H24",
+  "now": "Vomiting blood",
+  "why": "Haematemesis with rectal bleeding is a life-threatening upper GI bleed until excluded.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773912"
+ },
+ {
+  "id": "prbleed",
+  "type": "flag",
+  "key": "H23",
+  "now": "Dizzy or fainted",
+  "why": "Dizziness or fainting with bleeding suggests major blood loss and needs resuscitation first.",
+  "src": "https://www.bsg.org.uk/clinical-resource/diagnosis-and-management-of-acute-lgi"
+ },
+ {
+  "id": "prbleed",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx900",
+  "new": "Liver disease, hepatitis or known varices",
+  "w": {
+   "ugib": 4
+  },
+  "why": "Variceal bleeding is a must-not-miss brisk upper source and liver disease is never asked about.",
+  "src": "https://www.nice.org.uk/guidance/cg141"
+ },
+ {
+  "id": "prbleed",
+  "type": "weight",
+  "key": "H30",
+  "now": {
+   "ang": 6
+  },
+  "w": {
+   "ang": 3
+  },
+  "why": "Only about 1 to 3% of people with aortic stenosis bleed from angiodysplasia, so weight 6 would wrongly outrank cancer.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8464459"
+ },
+ {
+  "id": "acuteabd",
+  "type": "add",
+  "sec": 11,
+  "key": "Hx900",
+  "new": "Chest pain, breathless or sweating",
+  "w": {
+   "med": 4
+  },
+  "why": "An MI can present as upper abdominal pain, and theatre before an ECG could be fatal.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8430370"
+ },
+ {
+  "id": "acuteabd",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx901",
+  "new": "Pain in the testis",
+  "w": {
+   "med": 5
+  },
+  "why": "Torsion often presents as lower abdominal pain alone and is missed when the testis is not mentioned.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7567548"
+ },
+ {
+  "id": "acuteabd",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx902",
+  "new": "Yellow eyes, dark urine or shivering attacks",
+  "w": {
+   "chol": 4,
+   "pan": 1
+  },
+  "why": "Cholangitis is on the list but jaundice and rigors, which separate it from cholecystitis, are never asked.",
+  "src": "https://bestpractice.bmj.com/topics/en-gb/503"
+ },
+ {
+  "id": "limb",
+  "type": "weight",
+  "key": "H22",
+  "now": {
+   "ali": 1
+  },
+  "w": {
+   "ali": 4
+  },
+  "why": "Weakness marks an immediately threatened leg needing revascularisation within hours; it should not equal pallor.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8572809/"
+ },
+ {
+  "id": "limb",
+  "type": "add",
+  "sec": 8,
+  "key": "Hx900",
+  "new": "Numb saddle area, or new bladder or bowel trouble",
+  "w": {
+   "neuro": 4
+  },
+  "why": "Spinal stenosis is listed but cauda equina compression, its emergency, has no question.",
+  "src": "https://www.nice.org.uk/guidance/NG234/chapter/recommendations"
+ },
+ {
+  "id": "limb",
+  "type": "flag",
+  "key": "H26",
+  "now": "One leg swollen after immobility",
+  "why": "One swollen leg after immobility is a DVT until excluded, with a risk of pulmonary embolism.",
+  "src": "https://www.nice.org.uk/guidance/ng158"
+ },
+ {
+  "id": "ulcer",
+  "type": "add",
+  "sec": 1,
+  "key": "Hx900",
+  "new": "Began as a small red bump, then a painless crusted sore",
+  "w": {
+   "leish": 5
+  },
+  "why": "This is the typical course of cutaneous leishmaniasis after a sandfly bite.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6325281"
+ },
+ {
+  "id": "ulcer",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx901",
+  "new": "Foot ulcer with fever, pus or spreading redness",
+  "w": {
+   "neu": 3,
+   "inf": 2
+  },
+  "why": "An infected diabetic foot ulcer with fever threatens limb and life and needs same-day admission; nothing here is a red flag.",
+  "src": "https://www.nice.org.uk/guidance/NG19/chapter/recommendations"
+ },
+ {
+  "id": "scrotum",
+  "type": "add",
+  "sec": 4,
+  "key": "Hx900",
+  "new": "Skin dark, blistered or redness spreading fast, very ill",
+  "w": {
+   "fg": 6
+  },
+  "why": "Spreading skin change with systemic illness is how patients describe Fournier's gangrene; diabetes raises the risk.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8605831/"
+ },
+ {
+  "id": "scrotum",
+  "type": "flag",
+  "key": "H6",
+  "now": "Painless lump in the testis",
+  "why": "A painless lump in the testis is cancer until ultrasound shows otherwise.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "scrotum",
+  "type": "weight",
+  "key": "H3",
+  "now": {
+   "trauma": 6
+  },
+  "w": {
+   "trauma": 4,
+   "tors": 2
+  },
+  "why": "Injury can trigger torsion or distract from it; weight 6 for trauma alone falsely excludes it.",
+  "src": "https://www.aafp.org/pubs/afp/issues/2006/1115/p1739.html"
+ },
+ {
+  "id": "luts",
+  "type": "weight",
+  "key": "H17",
+  "now": {
+   "neuro": 2
+  },
+  "w": {
+   "neuro": 5
+  },
+  "why": "Back pain with leg weakness is cord compression until excluded; weight 2 is outranked by simple BPH symptoms.",
+  "src": "https://www.nice.org.uk/guidance/NG234/chapter/recommendations"
+ },
+ {
+  "id": "luts",
+  "type": "weight",
+  "key": "H18",
+  "now": {
+   "neuro": 2
+  },
+  "w": {
+   "neuro": 5
+  },
+  "why": "Saddle numbness with bladder trouble is cauda equina syndrome until excluded.",
+  "src": "https://www.nice.org.uk/guidance/NG234/chapter/recommendations"
+ },
+ {
+  "id": "luts",
+  "type": "flag",
+  "key": "H11",
+  "now": "Painless, overflow dribbling",
+  "why": "Painless retention with overflow may be high-pressure retention causing silent kidney failure, or a neurological emergency.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1548028"
+ },
+ {
+  "id": "luts",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "new": "New bed-wetting at night",
+  "w": {
+   "bph": 3,
+   "neuro": 1
+  },
+  "why": "New night-time wetting in an adult man is the typical clue to high-pressure chronic retention and is not asked.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1548028"
+ },
+ {
+  "id": "loin",
+  "type": "weight",
+  "key": "H29",
+  "now": {
+   "aaa": 2
+  },
+  "w": {
+   "aaa": 4
+  },
+  "why": "Ureteric colic is the commonest wrong diagnosis in ruptured AAA; a first \"colic\" in an older smoker is AAA until excluded.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603769"
+ },
+ {
+  "id": "loin",
+  "type": "flag",
+  "key": "H29",
+  "now": "Older hypertensive smoker",
+  "why": "This patient needs immediate aortic imaging, so the answer should alert the student.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603769"
+ },
+ {
+  "id": "loin",
+  "type": "weight",
+  "key": "H18",
+  "now": {
+   "msk": 3
+  },
+  "w": {
+   "msk": 1,
+   "aaa": 1
+  },
+  "why": "Leaking AAA and many stones cause no urinary symptoms, so weight 3 for muscular pain is falsely reassuring.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603769"
+ },
+ {
+  "id": "loin",
+  "type": "weight",
+  "key": "H28",
+  "now": {
+   "pyon": 4
+  },
+  "w": {
+   "stone": 2,
+   "pyon": 1
+  },
+  "why": "A single kidney raises the danger of any obstruction (kidney failure) but does not suggest infection.",
+  "src": "https://gpnotebook.com/pages/renal-medicine/referral-criteria-from-primary-care-renal-colic"
+ },
+ {
+  "id": "loin",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx900",
+  "new": "Passing little or no urine",
+  "w": {
+   "stone": 2,
+   "pyon": 2
+  },
+  "why": "Anuria means both kidneys or a single kidney are blocked and needs emergency admission; it is not asked.",
+  "src": "https://www.rcemlearning.co.uk/modules/renal-colic-in-emergency-medicine/lessons/management-5/topic/discharging-a-patient/"
+ },
+ {
+  "id": "anal",
+  "type": "weight",
+  "key": "H9",
+  "now": {
+   "ca": 1,
+   "thromb": 1
+  },
+  "w": {
+   "ca": 3,
+   "thromb": 1
+  },
+  "why": "A persistent hard anal lump is a cancer referral criterion; it should not equal a thrombosed pile.",
+  "src": "https://www.nice.org.uk/guidance/NG12/chapter/recommended-actions-organised-by-symptom-and-findings-of-primary-care-investigations"
+ },
+ {
+  "id": "anal",
+  "type": "flag",
+  "key": "H9",
+  "now": "Hard lump that does not go back",
+  "why": "An unexplained anal mass needs urgent cancer assessment.",
+  "src": "https://www.nice.org.uk/guidance/NG12/chapter/recommended-actions-organised-by-symptom-and-findings-of-primary-care-investigations"
+ },
+ {
+  "id": "anal",
+  "type": "add",
+  "sec": 5,
+  "key": "Hx900",
+  "new": "Very ill, or redness spreading to scrotum, vulva or groin",
+  "w": {
+   "abs": 5
+  },
+  "why": "This suggests perineal necrotising infection from an anorectal abscess, a surgical emergency with no question.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447593/"
+ },
+ {
+  "id": "obstr",
+  "type": "flag",
+  "key": "H8",
+  "now": "[high-yield] No wind",
+  "why": "Passing no wind means complete obstruction; it is already a red flag in the acute abdomen and groin lists.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124851"
+ },
+ {
+  "id": "obstr",
+  "type": "flag",
+  "key": "H11",
+  "now": "[high-yield] Lump in the groin or abdominal wall",
+  "why": "A groin lump with vomiting is a strangulated hernia until excluded and needs urgent surgery.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582"
+ },
+ {
+  "id": "obstr",
+  "type": "flag",
+  "key": "H10",
+  "now": "[high-yield] Altered bowel habit, weight loss or rectal bleeding",
+  "why": "Bowel habit change, weight loss or rectal bleeding are cancer red flags.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "mass",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx900",
+  "new": "Lives with or handles dogs or sheep",
+  "w": {
+   "hyd": 4
+  },
+  "why": "Contact with dogs in sheep-farming areas is the main exposure for hydatid disease.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6199172"
+ },
+ {
+  "id": "mass",
+  "type": "weight",
+  "key": "H20",
+  "now": {
+   "hep": 2
+  },
+  "w": {
+   "hep": 2,
+   "panc": 3
+  },
+  "why": "Painless jaundice with a mass is pancreatic head cancer until excluded, but the pancreas has no weight.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "mass",
+  "type": "add",
+  "sec": 6,
+  "key": "Hx901",
+  "new": "Collapse, or sudden severe tummy or back pain",
+  "w": {
+   "aaa": 5
+  },
+  "why": "An aneurysm is listed but its rupture symptoms are not asked.",
+  "src": "https://www.nice.org.uk/guidance/ng156"
+ },
+ {
+  "id": "varicose",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "new": "New swelling or pain in one calf, or sudden breathlessness",
+  "w": {
+   "adv": 5
+  },
+  "why": "No answer captures an acute DVT or embolism.",
+  "src": "https://www.nice.org.uk/guidance/ng158"
+ },
+ {
+  "id": "varicose",
+  "type": "flag",
+  "key": "H7",
+  "now": "Bled from a vein",
+  "why": "Bleeding varicose veins need immediate vascular referral because they can bleed fatally.",
+  "src": "https://www.nice.org.uk/guidance/CG168/chapter/recommendations"
+ },
+ {
+  "id": "skinlump",
+  "type": "add",
+  "sec": 0,
+  "key": "Hx900",
+  "new": "Dark patch on the sole, palm or under a nail",
+  "w": {
+   "mel": 4
+  },
+  "why": "Acral melanoma is relatively more common in darker skin and found late because nobody asks.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816340"
+ },
+ {
+  "id": "skinlump",
+  "type": "flag",
+  "key": "H13",
+  "now": "Crusted or ulcerated",
+  "why": "A crusted or ulcerated lesion that does not heal is skin cancer until biopsied.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "skinlump",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx901",
+  "new": "Insect bite, then a slow painless crusted sore",
+  "w": {
+   "leish": 5
+  },
+  "why": "This history separates leishmaniasis from skin cancer, though biopsy is needed if in doubt.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6325281"
+ },
+ {
+  "id": "dyspep",
+  "type": "flag",
+  "key": "H12",
+  "now": "Arm or jaw",
+  "why": "Pain to the arm or jaw is an acute coronary syndrome until an ECG and troponin say otherwise.",
+  "src": "https://www.nice.org.uk/guidance/cg95"
+ },
+ {
+  "id": "dyspep",
+  "type": "weight",
+  "key": "H41",
+  "now": {
+   "panc": 2,
+   "gall": 1
+  },
+  "w": {
+   "gall": 3,
+   "panc": 2
+  },
+  "why": "Known gallstones now point more to pancreatitis than to gallstone disease itself.",
+  "src": "https://www.nice.org.uk/guidance/cg188"
+ },
+ {
+  "id": "dyspep",
+  "type": "add",
+  "sec": 9,
+  "key": "Hx900",
+  "new": "Yellow eyes, dark urine or pale stools",
+  "w": {
+   "pcan": 4,
+   "gall": 2
+  },
+  "why": "Jaundice from age 40 is an urgent pancreatic cancer referral and is never asked.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "postop",
+  "type": "weight",
+  "key": "H3",
+  "now": {
+   "vte": 5
+  },
+  "w": {
+   "vte": 3,
+   "leak": 3,
+   "wi": 2
+  },
+  "why": "Anastomotic leak is typically recognised around days 5 to 7, but days 5 to 6 point only to clots.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/17245179/"
+ },
+ {
+  "id": "postop",
+  "type": "weight",
+  "key": "H1",
+  "now": {
+   "atel": 5
+  },
+  "w": {
+   "atel": 3,
+   "mi": 1,
+   "bleed": 1
+  },
+  "why": "Evidence does not support atelectasis as the cause of early fever, so weight 5 closes the search too soon; most cardiac injury occurs in the first 48 h.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/21527508/"
+ },
+ {
+  "id": "postop",
+  "type": "add",
+  "sec": 2,
+  "key": "Hx900",
+  "new": "Central chest tightness, sweating or palpitations",
+  "w": {
+   "mi": 5
+  },
+  "why": "Only pleuritic pain is offered, so cardiac pain has nowhere to be recorded.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716711"
+ },
+ {
+  "id": "postop",
+  "type": "weight",
+  "key": "Hx501",
+  "now": {
+   "bleed": 2,
+   "hypoca": 1
+  },
+  "w": {
+   "bleed": 5,
+   "hypoca": 1
+  },
+  "why": "Noisy breathing after neck surgery is an airway-threatening haematoma until proven otherwise and may need the wound opened at the bedside.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554"
+ },
+ {
+  "id": "ulcer",
+  "type": "add",
+  "sec": 7,
+  "key": "Hx902",
+  "new": "Sandfly bites, or others at home with similar sores",
+  "w": {
+   "leish": 4,
+   "inf": 1
+  },
+  "why": "For Baghdad patients the risk is living locally, not travelling to the tropics.",
+  "src": "https://www.emro.who.int/neglected-tropical-diseases/countries/cl-iraq.html"
+ },
+ {
+  "id": "backpain",
+  "type": "weight",
+  "key": "H23",
+  "w": {
+   "cord": 4
+  },
+  "why": "Saddle numbness is far more specific than its weight of 2, which is below that of ordinary sciatica answers; H23 and H24 deserve the same rise.",
+  "src": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf"
+ },
+ {
+  "id": "backpain",
+  "type": "weight",
+  "key": "H24",
+  "w": {
+   "cord": 4
+  },
+  "why": "Saddle numbness is far more specific than its weight of 2, which is below that of ordinary sciatica answers; H23 and H24 deserve the same rise.",
+  "src": "https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf"
+ },
+ {
+  "id": "chest",
+  "type": "say",
+  "sec": 14,
+  "new": "Did it come on after bad vomiting? Do you get acid in your mouth, or trouble swallowing?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "chest",
+  "type": "say",
+  "sec": 19,
+  "new": "What medicines do you take, including any you buy yourself?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "breath",
+  "type": "say",
+  "sec": 4,
+  "new": "What brings it on? Any food, medicine or sting just before it?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "breath",
+  "type": "say",
+  "sec": 6,
+  "new": "Any chest pain, sweating, palpitations or swollen ankles?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "breath",
+  "type": "say",
+  "sec": 13,
+  "new": "Have you ever had asthma, chest or heart problems, or cancer?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "hemopt",
+  "type": "say",
+  "sec": 2,
+  "new": "What did it look like? Anything salty, or like bits of skin?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "pallor",
+  "type": "say",
+  "sec": 7,
+  "new": "Have your eyes gone yellow, or your urine dark? Was it after beans or a new medicine?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "lymph",
+  "type": "say",
+  "sec": 10,
+  "new": "Any contact with TB, animals or raw milk? Any recent travel? I ask everyone this: any chance of an infection from sex, injections or a transfusion?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "bleed",
+  "type": "say",
+  "sec": 4,
+  "new": "Any headache, confusion, fever, bone pain, weight loss or new lumps?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "bleed",
+  "type": "say",
+  "sec": 5,
+  "new": "Have you had a recent infection, vaccine or childbirth? Any fever with the rash?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "abd",
+  "type": "say",
+  "sec": 14,
+  "new": "Any fainting, chest pain, sweating or great thirst? Any pain in the testes?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "abd",
+  "type": "say",
+  "sec": 15,
+  "new": "Have you ever had an operation, a problem in your tummy, or an irregular heartbeat?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "bowel",
+  "type": "say",
+  "sec": 5,
+  "new": "Any tummy pain or bloating? Does it ease after you go? Can you still pass wind?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "bowel",
+  "type": "say",
+  "sec": 12,
+  "new": "Have you had diabetes, thyroid trouble, low iron or a bowel operation?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "hematuria",
+  "type": "say",
+  "sec": 7,
+  "new": "Any swelling of your face or legs? Any rash, joint pain or coughing blood?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "edema",
+  "type": "say",
+  "sec": 0,
+  "new": "Where is the swelling? Is it one leg or both?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "edema",
+  "type": "say",
+  "sec": 9,
+  "new": "Have you ever had heart, kidney or liver disease? Are you pregnant?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "wtloss",
+  "type": "say",
+  "sec": 3,
+  "new": "Are you very thirsty, or passing a lot of urine? Any vomiting or tummy pain with it?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "wtloss",
+  "type": "say",
+  "sec": 9,
+  "new": "How has your mood been? How do you feel about your weight? When people feel very low they sometimes think of ending their life. Have you?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "thyroid",
+  "type": "say",
+  "sec": 2,
+  "new": "Do you feel hot, shaky or nervous? Any weight loss? Any fever or confusion?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "thyroid",
+  "type": "say",
+  "sec": 3,
+  "new": "Any trouble with your eyes? Has your vision faded or blurred?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "thyroid",
+  "type": "say",
+  "sec": 6,
+  "new": "What medicines do you take? Any sore throat or fever since you started them?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "headache",
+  "type": "say",
+  "sec": 3,
+  "new": "How long does it last and when does it come? Is it different from your usual headaches? Is anyone else at home ill too?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "headache",
+  "type": "say",
+  "sec": 14,
+  "new": "Any head injury, cancer or other illness in the past? Are you pregnant, or have you just had a baby?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "dizzy",
+  "type": "say",
+  "sec": 5,
+  "new": "Any double vision, slurred speech, numb face or trouble walking? Any new headache or neck pain?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "syncope",
+  "type": "say",
+  "sec": 5,
+  "new": "Any black stool, vomiting of blood or heavy bleeding? Could you be pregnant?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "seizure",
+  "type": "say",
+  "sec": 0,
+  "new": "What was happening just before? Any strange smell or feeling? Any chest pain or racing heart?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "seizure",
+  "type": "say",
+  "sec": 7,
+  "new": "Do you drink alcohol or use drugs? Have you stopped recently? Any tramadol, or extra tablets?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "weak",
+  "type": "say",
+  "sec": 3,
+  "new": "Any trouble with speech, vision, swallowing or breathing?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "ascites",
+  "type": "say",
+  "sec": 2,
+  "new": "When was your last period? Are you passing stool and wind?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "ascites",
+  "type": "say",
+  "sec": 4,
+  "new": "Any weight loss, or change in your bowels? Do you fill up after a few bites?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "fever",
+  "type": "say",
+  "sec": 6,
+  "new": "Any rash, bleeding or joint pain?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "fever",
+  "type": "say",
+  "sec": 8,
+  "new": "Have you travelled? Any raw milk, animals or raw meat? Any TB or sick contacts?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "polyuria",
+  "type": "say",
+  "sec": 7,
+  "new": "Do you have diabetes, kidney disease, cancer or any head injury?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "joint",
+  "type": "say",
+  "sec": 7,
+  "new": "Any recent diarrhoea, burning urine, red eye or viral illness? Any raw milk, or work with animals?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "backpain",
+  "type": "say",
+  "sec": 7,
+  "new": "Any numbness around your back passage or genitals? Any trouble passing urine, or weak legs? Any change in sexual function?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "backpain",
+  "type": "say",
+  "sec": 8,
+  "new": "Any past cancer, weight loss, fever or TB? Any raw milk or farm animals?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "rash",
+  "type": "say",
+  "sec": 2,
+  "new": "What is it like? Does it itch or hurt? Does it fade when you press it?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "rash",
+  "type": "say",
+  "sec": 4,
+  "new": "Any fever, sore mouth or eyes, or peeling skin? Any swelling of the tongue, or trouble breathing?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "rash",
+  "type": "say",
+  "sec": 8,
+  "new": "Have you taken any new medicine in the last 2 months?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "aki",
+  "type": "say",
+  "sec": 4,
+  "new": "Any recent sore throat, rash or swelling? A long time lying on the floor? Any coughing of blood?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "aki",
+  "type": "say",
+  "sec": 5,
+  "new": "Any trouble passing urine, or pain in your side? Do you have both kidneys?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "uti",
+  "type": "say",
+  "sec": 6,
+  "new": "Any waves of pain from your side to the groin? Any shivering with it?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "legswell",
+  "type": "say",
+  "sec": 2,
+  "new": "Is it painful, hot or red? How bad is the pain?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "confusion",
+  "type": "say",
+  "sec": 7,
+  "new": "Any lung disease or breathlessness? Any heater or generator indoors? Is anyone else at home ill?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "vomit",
+  "type": "say",
+  "sec": 5,
+  "new": "Any diarrhoea or tummy pain? Has the pain moved? Are you passing stool and wind?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "vomit",
+  "type": "say",
+  "sec": 8,
+  "new": "When was your last period? Any lower tummy pain or bleeding?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "dysph",
+  "type": "say",
+  "sec": 3,
+  "new": "Is it hard to start the swallow? Do you choke, or does it hurt? Is anything stuck now?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "groin",
+  "type": "say",
+  "sec": 7,
+  "new": "Have you had a hernia repair or groin operation before? Any needle or tube put into the groin?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "prbleed",
+  "type": "say",
+  "sec": 8,
+  "new": "Have you had bowel or liver problems before?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "acuteabd",
+  "type": "say",
+  "sec": 2,
+  "new": "Where is the pain? Any pain in the testes?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "acuteabd",
+  "type": "say",
+  "sec": 8,
+  "new": "Any fever or shivering? Have your eyes gone yellow?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "acuteabd",
+  "type": "say",
+  "sec": 11,
+  "new": "Do you have an irregular heartbeat or bad circulation? Any chest pain or sweating?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "limb",
+  "type": "say",
+  "sec": 8,
+  "new": "Any back pain, swelling, or a lump behind the knee? Any numbness between the legs, or trouble with your bladder?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "ulcer",
+  "type": "say",
+  "sec": 1,
+  "new": "How did it begin? How long has it been there? Is it changing? Have you had one before?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "scrotum",
+  "type": "say",
+  "sec": 4,
+  "new": "Any vomiting, fever or burning urine? Has the skin changed colour?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "scrotum",
+  "type": "say",
+  "sec": 7,
+  "new": "Was a testis ever undescended? Any recent catheter? I ask everyone this: any chance of an infection from sex?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "luts",
+  "type": "say",
+  "sec": 2,
+  "new": "Can you pass urine now? Do you ever wet the bed at night?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "loin",
+  "type": "say",
+  "sec": 6,
+  "new": "Any blood or burning when you pass urine? Are you passing less than usual?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "anal",
+  "type": "say",
+  "sec": 5,
+  "new": "Any fever, weight loss or change in your bowels? Is the redness spreading?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "mass",
+  "type": "say",
+  "sec": 6,
+  "new": "Any back pain or hip pain? Any collapse, or sudden severe pain?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "mass",
+  "type": "say",
+  "sec": 7,
+  "new": "Have you had liver, pancreas or bowel disease before? Do you keep dogs or sheep?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "varicose",
+  "type": "say",
+  "sec": 2,
+  "new": "Any sudden painful red cord along a vein? Any new swelling or pain in the calf?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "skinlump",
+  "type": "say",
+  "sec": 0,
+  "new": "Where is the lump? Any dark patch on a palm, sole or nail?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "skinlump",
+  "type": "say",
+  "sec": 7,
+  "new": "Did anything cause it? An injury, an insect bite or an infection?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "dyspep",
+  "type": "say",
+  "sec": 9,
+  "new": "Any trouble swallowing, weight loss, vomiting or black stool? Have your eyes gone yellow?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "postop",
+  "type": "say",
+  "sec": 2,
+  "new": "Any cough, breathlessness or chest pain? Can you take a deep breath?",
+  "why": "The spoken words now cover the answers under them."
+ },
+ {
+  "id": "chest",
+  "type": "inv",
+  "now": "12-lead ECG within 10 min; hs-troponin (0/1 h or 0/3 h); CXR; FBC, U&E, glucose, lipids; D-dimer only if Wells says PE unlikely; echo; CT aortogram if dissection suspected",
+  "new": "12-lead ECG within 10 min; hs-troponin (0/1 h or 0/2 h; 0/3 h if not available); CXR; FBC, U&E, glucose, lipids; Wells score for PE: CTPA if likely, D-dimer if unlikely; echo; urgent CT aortogram if dissection suspected; suspected tension pneumothorax: treat, do not wait for imaging",
+  "why": "CTPA is missing although PE is a must-not-miss diagnosis; ESC 2023 names 0/1 h or 0/2 h troponin sampling; tension pneumothorax must not wait for a film.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+ },
+ {
+  "id": "cough",
+  "type": "inv",
+  "now": "CXR; sputum culture and AFB x3 (GeneXpert if TB suspected); FBC, CRP; spirometry; CT chest; bronchoscopy if mass or haemoptysis; trial off ACE inhibitor",
+  "new": "CXR; sputum GeneXpert (rapid molecular test) first if TB suspected, plus smear and culture; FBC, CRP; spirometry; CT chest; bronchoscopy if mass or haemoptysis; trial off ACE inhibitor",
+  "why": "WHO recommends a rapid molecular test as the initial TB test in place of smear microscopy; the present wording puts AFB x3 first.",
+  "src": "https://www.who.int/news/item/30-06-2020-who-urges-countries-to-expand-access-to-rapid-molecular-tests-for-the-detection-of-tb-and-drug-resistant-tb"
+ },
+ {
+  "id": "pallor",
+  "type": "inv",
+  "now": "FBC with film, reticulocytes, MCV; ferritin, B12, folate; LDH, bilirubin, haptoglobin, DAT; U&E; haemoglobin electrophoresis; OGD and colonoscopy if iron deficient (men, postmenopausal women); bone marrow if cytopenias",
+  "new": "FBC with film, reticulocytes, MCV; group and save or crossmatch if bleeding or severe; ferritin, B12, folate; coeliac serology and urinalysis if iron deficient; LDH, bilirubin, haptoglobin, DAT, G6PD assay (repeat after recovery); U&E; haemoglobin electrophoresis; OGD and colonoscopy if iron deficient (men, postmenopausal women); bone marrow if cytopenias",
+  "why": "BSG advises coeliac screening and urinalysis in every iron-deficiency anaemia; blood grouping and G6PD testing are also missing.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+ },
+ {
+  "id": "jaundice",
+  "type": "inv",
+  "now": "LFTs (conjugated vs unconjugated bilirubin, ALP, GGT, ALT), FBC with film, reticulocytes, INR; hepatitis serology; USS abdomen; MRCP or CT; ERCP; CA19-9 if pancreatic; autoimmune screen, ferritin, caeruloplasmin",
+  "new": "LFTs (conjugated vs unconjugated bilirubin, ALP, GGT, ALT), INR, glucose, FBC with film, reticulocytes, U&E; paracetamol level; blood cultures if fever; pregnancy test; hepatitis serology including hepatitis E; G6PD if haemolysis; USS abdomen; MRCP or CT; ERCP; CA19-9 if pancreatic; autoimmune screen, ferritin, caeruloplasmin",
+  "why": "Paracetamol level, blood cultures for cholangitis and hepatitis E serology are omitted, though overdose and cholangitis are both in the content.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543341"
+ },
+ {
+  "id": "chest",
+  "type": "inv",
+  "new": "12-lead ECG within 10 min; hs-troponin (0/1 h or 0/2 h, or 0/3 h); CXR; FBC, U&E, glucose, lipids; Wells score for PE: CTPA if likely, D-dimer if unlikely; echo; urgent CT aortogram if dissection suspected; suspected tension pneumothorax: treat, do not wait for imaging",
+  "why": "CTPA is missing although PE is a must-not-miss diagnosis; ESC 2023 names 0/1 h or 0/2 h troponin sampling; tension pneumothorax must not wait for a film.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+ },
+ {
+  "id": "abd",
+  "type": "inv",
+  "new": "Bedside: pregnancy test, urine dip, glucose and ketones; FBC, CRP, U&E, LFT, amylase or lipase, lactate, group and save; erect CXR (free gas); AXR; USS (biliary, pelvic); CT abdomen and pelvis; ECG; troponin if upper abdominal pain; aortic ultrasound if AAA possible; CT angiogram at once if ruptured AAA or mesenteric ischaemia suspected; urgent surgical review for testicular torsion",
+  "why": "AAA and inferior MI are must-not-miss here, but aortic ultrasound, CT angiography and troponin are not listed.",
+  "src": "https://www.nice.org.uk/guidance/ng156/chapter/Recommendations"
+ },
+ {
+  "id": "headache",
+  "type": "inv",
+  "new": "Neurological exam and fundoscopy first; if red flags: urgent CT head; SAH: a clear CT within 6 h makes it unlikely, a clear CT after 6 h needs lumbar puncture at least 12 h from onset; meningitis: cultures and antibiotics without delay; ESR/CRP if over 50, but do not delay steroids if giant cell arteritis is likely; carboxyhaemoglobin if carbon monoxide possible; BP; blood glucose; FBC, U&E; MRI/MRV if raised ICP features; sinus imaging only if indicated",
+  "why": "The blanket \"LP if CT is clear\" rule is out of date for SAH (NICE NG228), and timing, venography and carboxyhaemoglobin are missing.",
+  "src": "https://www.nice.org.uk/guidance/ng228/chapter/recommendations"
+ },
+ {
+  "id": "headache",
+  "type": "inv",
+  "new": "Neurological exam and fundoscopy first; if red flags: urgent CT head; SAH: a clear CT within 6 h makes it unlikely, a clear CT after 6 h needs lumbar puncture at least 12 h from onset; meningitis: cultures and antibiotics without delay; ESR/CRP if over 50, but do not delay steroids if giant cell arteritis is likely; carboxyhaemoglobin if carbon monoxide possible; BP; blood glucose; FBC, U&E; MRI with venography if raised pressure, pregnant or just delivered; sinus imaging only if indicated",
+  "why": "The blanket \"LP if CT is clear\" rule is out of date for SAH (NICE NG228), and timing, venography and carboxyhaemoglobin are missing.",
+  "src": "https://www.nice.org.uk/guidance/ng228/chapter/recommendations"
+ },
+ {
+  "id": "breath",
+  "type": "inv",
+  "new": "SpO2 and ABG; CXR; ECG; troponin if ACS possible; FBC, U&E, BNP; peak flow and spirometry; D-dimer or CTPA guided by Wells; echo; sputum culture",
+  "why": "MI can present as breathlessness, but central chest pain here scores only heart failure and troponin is not listed.",
+  "src": "https://www.pcrs-uk.org/sites/pcrs-uk.org/files/WW%20-%20Breathlessness%20PROOF%202.pdf"
+ },
+ {
+  "id": "bowel",
+  "type": "inv",
+  "new": "FBC, CRP, U&E, TFT, ferritin, coeliac serology; stool culture, faecal calprotectin, FIT; stool ova and parasites; colonoscopy or flexible sigmoidoscopy; CT colonography; C. difficile toxin after recent antibiotics",
+  "why": "Recent antibiotics are the main risk for C. difficile, so infection should lead; also add a C. difficile toxin test to the stool tests.",
+  "src": "https://www.nice.org.uk/guidance/ng199/chapter/recommendations"
+ },
+ {
+  "id": "hematuria",
+  "type": "inv",
+  "new": "Urine dipstick, MSU culture and microscopy (RBC casts, dysmorphic RBCs); U&E, creatinine, eGFR, FBC, coagulation; urine cytology; USS KUB; CT urogram; cystoscopy; PSA after counselling; urine ACR/PCR; complement, ANA, ASOT; ANCA and anti-GBM if kidney function is falling or blood is coughed up",
+  "why": "Suggests vasculitis or anti-GBM disease with rapidly progressive kidney failure; no question asks. ANCA and anti-GBM should be sent.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9973488/"
+ },
+ {
+  "id": "bleed",
+  "type": "inv",
+  "new": "FBC and film, PT/INR, aPTT, fibrinogen, D-dimer; LFTs; U&E; PFA-100; von Willebrand antigen and activity; factor VIII and IX; blood group; bone marrow if cytopenias; if TTP possible: blood film for fragments, LDH, and no platelets before haematology advice",
+  "why": "TTP is a fatal emergency that looks like ITP, and platelet transfusion can harm; it is not listed.",
+  "src": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-thrombotic-thrombocytopenic-purpura-and-thrombotic-microangiopathies"
+ },
+ {
+  "id": "palp",
+  "type": "inv",
+  "new": "12-lead ECG (during an episode if possible); Holter or event recorder; TFT; FBC; U&E, Mg, Ca; echo; troponin if chest pain; QTc on the ECG",
+  "why": "Drug-induced long QT can cause torsades and sudden death; the drug list omits these medicines.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8347245"
+ },
+ {
+  "id": "edema",
+  "type": "inv",
+  "new": "FBC; U&E, creatinine; urinalysis; urine PCR or 24 h protein; albumin, LFT, INR; lipids; TFT; ECG, BNP, echo; CXR; renal USS; leg Doppler; leg ultrasound if one leg; BP and urine protein if pregnant",
+  "why": "Gives new one-sided swelling a route to DVT; it needs a Wells score the same day.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+ },
+ {
+  "id": "syncope",
+  "type": "inv",
+  "new": "ECG in all; lying and standing BP; glucose; FBC; troponin if chest pain; echo; 24 h Holter or event recorder; tilt-table test if vasovagal unclear; CTPA if PE suspected; EEG/CT head only if seizure or injury suspected; pregnancy test in any woman who could be pregnant",
+  "why": "A pregnancy test is needed to pick up ectopic pregnancy in a woman of child-bearing age who collapses.",
+  "src": "https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment"
+ },
+ {
+  "id": "weak",
+  "type": "inv",
+  "new": "Blood glucose and ABC first; urgent CT or MRI brain; ECG and telemetry; FBC, U&E, glucose, lipids, ESR; carotid imaging; echo; thrombolysis or thrombectomy window decided by stroke team; MRI spine and lumbar puncture, nerve conduction studies as indicated for non-stroke causes; repeated vital capacity if Guillain-Barre or myasthenia suspected",
+  "why": "Respiratory failure in Guillain-Barre syndrome can develop without breathlessness, so vital capacity must be measured repeatedly.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821638"
+ },
+ {
+  "id": "ascites",
+  "type": "inv",
+  "new": "Ascitic tap: cell count and neutrophils (over 250 = SBP), albumin (SAAG), protein, culture, cytology; LFT, albumin, INR, FBC, U&E; urine protein; USS with Doppler; CT abdomen; AFP; echo if cardiac; upper endoscopy for varices; pregnancy test; CA125 in women; urgent CT if obstruction suspected",
+  "why": "Pregnancy, ovarian cancer and obstruction are all on the list but have no first-line test.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "fever",
+  "type": "inv",
+  "new": "Blood cultures before antibiotics if unwell; FBC, CRP, U&E, LFT, lactate; urine dip and culture; CXR; malaria film if travel; Widal, Brucella serology, typhoid culture in endemic areas; echo if murmur; sputum AFB; CT if abscess or malignancy suspected; HIV test; if bleeding, or livestock or tick contact: isolate, wear full protection before taking blood, then CCHF PCR and clotting",
+  "why": "Taking blood without precautions from a patient with haemorrhagic fever puts staff at risk.",
+  "src": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON386"
+ },
+ {
+  "id": "legswell",
+  "type": "inv",
+  "new": "Wells DVT score; score 2 or more: leg ultrasound within 4 h, or anticoagulate while waiting; score 1 or less: D-dimer first; pregnant: ultrasound, not Wells or D-dimer; look for cancer only if symptoms or signs suggest it; cellulitis: bloods and skin swab; Baker's cyst: USS",
+  "why": "A likely Wells score goes straight to ultrasound, the score and D-dimer are unreliable in pregnancy, and routine cancer CT is no longer advised.",
+  "src": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+ },
+ {
+  "id": "confusion",
+  "type": "inv",
+  "new": "ABC, glucose first; GCS and observations; FBC, U&E, Ca, LFT, ammonia, glucose, blood ketones, osmolality, ABG, CRP, TFT, B12; blood and urine cultures; urine dip; ECG; CXR; CT head; lumbar puncture if infection suspected; toxicology; 4AT or MMSE/MOCA for cognition; low sugar: give glucose at once, with thiamine alongside or straight after if alcohol-dependent; carboxyhaemoglobin if carbon monoxide possible",
+  "why": "Thiamine must not hold up glucose in hypoglycaemia; the present wording could cause a harmful delay. Carbon monoxide also needs its own test.",
+  "src": "https://pubmed.ncbi.nlm.nih.gov/22104258/"
+ },
+ {
+  "id": "joint",
+  "type": "inv",
+  "new": "FBC, ESR/CRP; uric acid; RF and anti-CCP; ANA; HLA-B27 if spondyloarthropathy suspected; X-ray; joint aspiration with Gram stain, culture and crystal microscopy if a hot swollen joint; urgent orthopaedic or rheumatology review if septic arthritis is possible; Brucella serology and blood cultures if raw milk or animal contact",
+  "why": "Brucellosis is endemic in Iraq and joint disease is its commonest complication, but it is absent here.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6355028"
+ },
+ {
+  "id": "vomit",
+  "type": "inv",
+  "new": "Pregnancy test; glucose, ketones, U&E, Ca, LFT, amylase or lipase; FBC, CRP; urine dip; ECG if epigastric pain; AXR or CT if obstruction; OGD if upper GI alarm features; stop likely drugs; rehydrate; CT or ultrasound if appendicitis possible; pelvic ultrasound if ectopic pregnancy possible",
+  "why": "Appendicitis is a common surgical cause of vomiting and is missing.",
+  "src": "https://www.aafp.org/pubs/afp/issues/2018/0701/p25.html"
+ },
+ {
+  "id": "dysph",
+  "type": "inv",
+  "new": "Urgent OGD (within 2 weeks) for oesophageal or unexplained dysphagia, with biopsies even if it looks normal; barium swallow (achalasia: bird's beak); manometry; CT chest and abdomen for staging; endoscopic ultrasound; videofluoroscopy and speech therapy review; FBC, ferritin",
+  "why": "Dysphagia is itself the alarm feature, so waiting for others delays cancer diagnosis; biopsies also find eosinophilic disease.",
+  "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+ },
+ {
+  "id": "breast",
+  "type": "inv",
+  "new": "Triple assessment: clinical examination, imaging (ultrasound at any age, plus mammography from 40) and core biopsy (FNAC is less reliable), also for \"mastitis\" that does not settle: inflammatory cancer, granulomatous mastitis or TB; if malignant: CXR, LFT, bone scan, CT staging; BRCA counselling when indicated",
+  "why": "Granulomatous mastitis is well reported in Iraq, mimics both abscess and cancer, and TB must be excluded before steroids.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9014359"
+ },
+ {
+  "id": "groin",
+  "type": "inv",
+  "new": "Usually a clinical diagnosis; USS groin if unclear; CT for complex cases; Doppler if vascular; if strangulation suspected: FBC, U&E, lactate, group and save, early theatre; FNAC or biopsy of nodes only after duplex excludes an aneurysm; prompt repair of a femoral hernia even without symptoms",
+  "why": "Needling a pulsatile lump can bleed badly, and femoral hernias strangulate often, so watchful waiting is not suitable.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582"
+ },
+ {
+  "id": "acuteabd",
+  "type": "inv",
+  "new": "Resuscitate first; bedside lactate, ABG, glucose; FBC, U&E, CRP, amylase or lipase, LFT, coagulation, group and save or crossmatch; urine and beta-hCG; ECG; erect CXR; contrast CT abdomen and pelvis; mesenteric ischaemia or ruptured AAA: CT angiogram and surgeon at once; ketones if glucose is high; early senior surgical review",
+  "why": "Waiting for stability or renal results costs bowel in mesenteric ischaemia and lives in ruptured AAA.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
+ },
+ {
+  "id": "limb",
+  "type": "inv",
+  "new": "ABPI and toe pressures (a normal or high ABPI does not exclude arterial disease in diabetes); arterial duplex; CT or MR angiography; glucose, lipids, FBC, U&E; ECG and echo for embolic source; acute ischaemia: heparin and urgent vascular review, do not delay for imaging; risk-factor control: statin, antiplatelet, stop smoking, supervised exercise",
+  "why": "Calcified arteries falsely raise the ABPI in diabetes and give false reassurance.",
+  "src": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-05-PAD-Guideline.pdf"
+ },
+ {
+  "id": "ulcer",
+  "type": "inv",
+  "new": "ABPI before any compression; wound swab only if infected; slit-skin smear or biopsy if leishmaniasis possible; measurement and photograph; arterial and venous duplex; biopsy if suspicious; glucose and HbA1c; FBC, ESR; foot X-ray for osteomyelitis; treatment follows the cause: compression (venous), revascularisation (arterial), offloading (neuropathic)",
+  "why": "Routine swabs grow colonisers and lead to needless antibiotics, and they do not detect leishmaniasis.",
+  "src": "https://www.nice.org.uk/guidance/NG152/chapter/recommendations"
+ },
+ {
+  "id": "luts",
+  "type": "inv",
+  "new": "Urine dip and MSU; U&E and creatinine; PSA after counselling, about 6 weeks after any urine infection or retention; emergency spinal MRI if leg weakness or saddle numbness; bladder scan and post-void residual; catheterise for acute retention and record residual volume; renal and bladder USS; urodynamics; cystoscopy; flow rate; frequency-volume chart",
+  "why": "Infection and retention falsely raise PSA, and the list has no MRI for its must-not-miss diagnosis of cord compression.",
+  "src": "https://www.nice.org.uk/guidance/NG234/chapter/recommendations"
+ },
+ {
+  "id": "anal",
+  "type": "inv",
+  "new": "Inspect, then gentle PR; proctoscopy or examination under anaesthetic if too painful; FBC, CRP; MRI pelvis for complex fistula; colonoscopy if bleeding or bowel change; incision and drainage for abscess (emergency if sepsis, diabetes or low immunity); glucose; biopsy of any unexplained anal lump or ulcer; stool softener and topical GTN or diltiazem for fissure; haemorrhoid banding or surgery by grade",
+  "why": "Timing of drainage depends on sepsis, and no biopsy is listed for the must-not-miss cancer.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447593/"
+ },
+ {
+  "id": "obstr",
+  "type": "inv",
+  "new": "Resuscitate: nil by mouth, IV fluids, NG tube if vomiting, catheter for fluid balance; U&E, lactate, FBC, CRP, amylase, group and save; erect CXR and AXR; contrast CT abdomen and pelvis; adhesions without strangulation: water-soluble contrast, then a film within 24 h; early surgical review; urgent theatre if strangulation or peritonism",
+  "why": "The contrast test predicts who will settle without surgery and shortens stay.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4124851"
+ },
+ {
+  "id": "mass",
+  "type": "inv",
+  "new": "FBC, CRP, U&E, LFT; tumour markers as guided (CEA, CA19-9, CA-125, AFP, beta-hCG); USS abdomen and pelvis; contrast CT chest, abdomen and pelvis; colonoscopy for lower GI mass; OGD for epigastric mass; biopsy under imaging guidance, but never needle a cystic liver mass before hydatid serology; urgent referral if cancer suspected",
+  "why": "Puncturing an unrecognised hydatid cyst can cause anaphylaxis and spread.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3114754"
+ },
+ {
+  "id": "varicose",
+  "type": "inv",
+  "new": "Duplex ultrasound of the leg to map reflux (saphenofemoral and saphenopopliteal junctions); ABPI before compression; consider thrombophilia screen only in young or unprovoked DVT; treatment order: endothermal ablation, then foam, then surgery; compression only if these do not suit; thrombophlebitis: duplex, and anticoagulate if long or near the groin junction",
+  "why": "NICE does not advise compression first, and thrombophlebitis needs a scan for DVT.",
+  "src": "https://www.nice.org.uk/guidance/CG168/chapter/recommendations"
+ },
+ {
+  "id": "skinlump",
+  "type": "inv",
+  "new": "Examine all lumps for site, size, shape, surface, edge, consistency, fluctuance, transillumination, pulsatility, mobility, skin and nodes; excision biopsy for suspected melanoma (2 mm margins) with urgent referral; USS or MRI for deep or large soft tissue lump over 5 cm (sarcoma); FNAC for lymph nodes; core biopsy, not FNAC, for suspected sarcoma; swab for abscess; incision and drainage",
+  "why": "FNAC is inadequate for sarcoma and a badly placed biopsy can compromise limb-saving surgery.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11724041"
+ },
+ {
+  "id": "dyspep",
+  "type": "inv",
+  "new": "Test and treat for H. pylori (2 weeks off PPI, 4 weeks off antibiotics); urgent OGD for dysphagia at any age, or at 55 and over with weight loss plus pain, reflux or dyspepsia; same-day admission for vomiting blood or black stool; FBC, ferritin, LFT, amylase or lipase; ECG if chest pain; USS biliary; trial of PPI; stop NSAIDs",
+  "why": "Testing on a PPI gives false negatives, the age rule needs weight loss as well, and active bleeding cannot wait for an outpatient test.",
+  "src": "https://www.nice.org.uk/guidance/QS96/chapter/quality-statement-3-testing-conditions-for-helicobacter-pylori"
+ },
+ {
+  "id": "postop",
+  "type": "inv",
+  "new": "Check the operation note and post-operative day (POD); full vitals, NEWS2, urine output and fluid balance chart; wound inspection and swab; drain output and character; FBC, CRP, U&E, calcium after neck surgery, lactate, blood, urine and wound cultures; CXR; urine dip; Doppler leg (DVT) or CTPA (PE); CT abdomen and pelvis for collection or leak; early senior review; ECG and troponin if chest pain, breathless or unwell; airway swelling after neck surgery: open the wound at once",
+  "why": "A leading cause of death after surgery, mostly within 48 h and often silent, is missing.",
+  "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716711"
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H16",
+  "w": {
+   "pe": 2,
+   "pneu": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H21",
+  "w": {
+   "pe": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H22",
+  "w": {
+   "pe": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H26",
+  "w": {
+   "vas": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H27",
+  "w": {
+   "vas": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "hemopt",
+  "type": "weight",
+  "key": "H28",
+  "w": {
+   "vas": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H19",
+  "w": {
+   "bm": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H20",
+  "w": {
+   "bm": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H21",
+  "w": {
+   "bm": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "pallor",
+  "type": "weight",
+  "key": "H14",
+  "w": {
+   "bm": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "wtloss",
+  "type": "weight",
+  "key": "H26",
+  "w": {
+   "tb": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "wtloss",
+  "type": "weight",
+  "key": "H27",
+  "w": {
+   "tb": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "wtloss",
+  "type": "weight",
+  "key": "H37",
+  "w": {
+   "tb": 3
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "wtloss",
+  "type": "weight",
+  "key": "H24",
+  "w": {
+   "ca": 2,
+   "tb": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ },
+ {
+  "id": "wtloss",
+  "type": "weight",
+  "key": "H39",
+  "w": {
+   "tb": 2
+  },
+  "why": "Every must-not-miss diagnosis needs a history answer that clearly points to it; this one had only weak links (app review, December 2026)."
+ }
+]

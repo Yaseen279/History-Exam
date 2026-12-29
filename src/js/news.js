@@ -1,0 +1,13 @@
+/* What's new: shown once, with small moving pictures built from the real parts of the app. */
+import {h, icon} from './dom.js';
+export const NEWS = 4;
+const item = (t, demo, p) => h`<section class="nwi"><h3>${t}</h3><div class="demo" aria-hidden="true">${demo}</div><p>${p}</p></section>`;
+const finger = (x, y) => h`<i class="fg" style="left:${x}%;top:${y}px"></i>`;
+export const newsBody = () => h`
+${item('The words to say', h`<h1 class="say">Where is the pain? Can you point to it with one finger?</h1><div class="chips"><span class="chip d1">Central</span><span class="chip">One spot</span><span class="chip flag"><i class="fl">!</i>Between the shoulder blades</span></div>${finger(14, 92)}`, h`Every screen gives you the question to say out loud. The buttons are what the patient answers.`)}
+${item('Short or Full', h`<div class="len"><span class="on"><b>Short</b><small>About 10 minutes</small></span><span><b>Full</b><small>A complete case sheet</small></span></div>`, h`Choose before you start. Short keeps the red flags and the questions that matter most. You can switch at any time and keep your answers.`)}
+${item('The next question, right there', h`<div class="chips"><span class="chip yes">Only on exertion</span></div><div class="then d2"><p><b>Then ask</b> What makes it better?<strong>Rest within minutes</strong></p><span><span class="yn">Yes</span><span class="yn">No</span></span></div>`, h`After a yes, the natural follow-up appears under it. Answer it on the spot.`)}
+${item('Hold to understand', h`<div class="bub d3"><b>Character: tearing or ripping</b><p><span class="y">Yes</span> strongly points to <em>Aortic dissection</em>.</p></div><div class="chips"><span class="chip flag"><i class="fl">!</i>Tearing or ripping</span></div>${finger(24, 104)}`, h`Keep your finger on any answer to see what a yes or a no means.`)}
+${item('A note you can hand in', h`<div class="paper mini"><p class="d4">A 58-year-old man presents with chest pain for 2 days. It is central and is described as heavy, tight or squeezing. It spreads to the left arm.</p></div>`, h`Your answers become proper sentences. Copy it, save it as a PDF, or switch to <b>Present it</b> for the one-minute version.`)}
+${item('Your phone’s Back button works', h`<div class="bk"><span>${icon('back')}</span><span>Question 4</span><span class="d5">Question 3</span></div>`, h`It goes back one question. Before, it closed the app.`)}
+<h3 class="was">Also new</h3><ul class="also"><li>Systems review and background fit on far fewer screens.</li><li>One search in Study finds memory aids, scores, calculators, normal values and mnemonics.</li><li>Works fully offline, and loads its own easy-to-read typeface.</li><li>The examination is still being rebuilt.</li></ul>`;

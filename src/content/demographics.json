@@ -1,0 +1,1252 @@
+{
+ "AGE": {
+  "OLD": [
+   [
+    30,
+    0.15
+   ],
+   [
+    40,
+    0.4
+   ],
+   [
+    50,
+    0.8
+   ],
+   [
+    65,
+    1.2
+   ],
+   [
+    999,
+    1.6
+   ]
+  ],
+  "CA": [
+   [
+    30,
+    0.2
+   ],
+   [
+    40,
+    0.4
+   ],
+   [
+    50,
+    0.8
+   ],
+   [
+    65,
+    1.3
+   ],
+   [
+    999,
+    1.6
+   ]
+  ],
+  "YOUNG": [
+   [
+    40,
+    1.4
+   ],
+   [
+    60,
+    0.9
+   ],
+   [
+    999,
+    0.5
+   ]
+  ],
+  "VOLD": [
+   [
+    50,
+    0.03
+   ],
+   [
+    65,
+    0.4
+   ],
+   [
+    75,
+    1
+   ],
+   [
+    999,
+    2
+   ]
+  ],
+  "REPRO": [
+   [
+    12,
+    0.02
+   ],
+   [
+    50,
+    1
+   ],
+   [
+    999,
+    0.02
+   ]
+  ],
+  "GCA": [
+   [
+    50,
+    0.02
+   ],
+   [
+    60,
+    0.5
+   ],
+   [
+    70,
+    1.2
+   ],
+   [
+    999,
+    2
+   ]
+  ],
+  "DEGEN": [
+   [
+    40,
+    0.2
+   ],
+   [
+    55,
+    0.8
+   ],
+   [
+    999,
+    1.6
+   ]
+  ],
+  "PROST": [
+   [
+    40,
+    0.1
+   ],
+   [
+    50,
+    0.6
+   ],
+   [
+    65,
+    1.3
+   ],
+   [
+    999,
+    1.6
+   ]
+  ]
+ },
+ "DEMO": {
+  "chest.acs": {
+   "a": "OLD",
+   "sx": {
+    "M": 1.3,
+    "F": 0.8
+   }
+  },
+  "chest.ang": {
+   "a": "OLD",
+   "sx": {
+    "M": 1.3,
+    "F": 0.8
+   }
+  },
+  "chest.dis": {
+   "a": "OLD",
+   "sx": {
+    "M": 1.5,
+    "F": 0.6
+   }
+  },
+  "palp.af": {
+   "a": "OLD"
+  },
+  "palp.vt": {
+   "a": "OLD"
+  },
+  "palp.brady": {
+   "a": "OLD"
+  },
+  "breath.hf": {
+   "a": "OLD"
+  },
+  "breath.copd": {
+   "a": "OLD"
+  },
+  "cough.copd": {
+   "a": "OLD"
+  },
+  "cough.hf": {
+   "a": "OLD"
+  },
+  "abd.aaa": {
+   "a": [
+    [
+     50,
+     0.05
+    ],
+    [
+     60,
+     0.5
+    ],
+    [
+     70,
+     1.4
+    ],
+    [
+     999,
+     2
+    ]
+   ],
+   "sx": {
+    "M": 2,
+    "F": 0.3
+   }
+  },
+  "abd.mi": {
+   "a": "OLD"
+  },
+  "acuteabd.aaa": {
+   "a": [
+    [
+     50,
+     0.05
+    ],
+    [
+     60,
+     0.5
+    ],
+    [
+     70,
+     1.4
+    ],
+    [
+     999,
+     2
+    ]
+   ],
+   "sx": {
+    "M": 2,
+    "F": 0.3
+   }
+  },
+  "acuteabd.mes": {
+   "a": "OLD"
+  },
+  "prbleed.isch": {
+   "a": "OLD"
+  },
+  "prbleed.ang": {
+   "a": "OLD"
+  },
+  "prbleed.div": {
+   "a": "OLD"
+  },
+  "abd.div": {
+   "a": "OLD"
+  },
+  "bowel.div": {
+   "a": "OLD"
+  },
+  "acuteabd.div": {
+   "a": "OLD"
+  },
+  "dizzy.post": {
+   "a": "OLD"
+  },
+  "dizzy.orth": {
+   "a": "OLD"
+  },
+  "syncope.orth": {
+   "a": "OLD"
+  },
+  "syncope.arr": {
+   "a": "OLD"
+  },
+  "syncope.as": {
+   "a": "OLD"
+  },
+  "weak.strk": {
+   "a": "OLD"
+  },
+  "weak.tia": {
+   "a": "OLD"
+  },
+  "confusion.strk": {
+   "a": "OLD"
+  },
+  "limb.claud": {
+   "a": "OLD"
+  },
+  "limb.clti": {
+   "a": "OLD"
+  },
+  "limb.ali": {
+   "a": "OLD"
+  },
+  "limb.popl": {
+   "a": "OLD"
+  },
+  "ulcer.art": {
+   "a": "OLD"
+  },
+  "ulcer.mix": {
+   "a": "OLD"
+  },
+  "backpain.aaa": {
+   "a": [
+    [
+     50,
+     0.05
+    ],
+    [
+     60,
+     0.5
+    ],
+    [
+     70,
+     1.4
+    ],
+    [
+     999,
+     2
+    ]
+   ],
+   "sx": {
+    "M": 2,
+    "F": 0.3
+   }
+  },
+  "loin.aaa": {
+   "a": [
+    [
+     50,
+     0.05
+    ],
+    [
+     60,
+     0.5
+    ],
+    [
+     70,
+     1.4
+    ],
+    [
+     999,
+     2
+    ]
+   ],
+   "sx": {
+    "M": 2,
+    "F": 0.3
+   }
+  },
+  "mass.aaa": {
+   "a": [
+    [
+     50,
+     0.05
+    ],
+    [
+     60,
+     0.5
+    ],
+    [
+     70,
+     1.4
+    ],
+    [
+     999,
+     2
+    ]
+   ],
+   "sx": {
+    "M": 2,
+    "F": 0.3
+   }
+  },
+  "vomit.mi": {
+   "a": "OLD"
+  },
+  "dyspep.mi": {
+   "a": "OLD"
+  },
+  "edema.hf": {
+   "a": "OLD"
+  },
+  "ascites.hf": {
+   "a": "OLD"
+  },
+  "haem.ang": {
+   "a": "OLD"
+  },
+  "htn.rav": {
+   "a": "OLD"
+  },
+  "acuteabd.vol": {
+   "a": "OLD"
+  },
+  "obstr.vol": {
+   "a": "OLD"
+  },
+  "obstr.div": {
+   "a": "OLD"
+  },
+  "backpain.stenosis": {
+   "a": "OLD"
+  },
+  "limb.neuro": {
+   "a": "OLD"
+  },
+  "seizure.strk": {
+   "a": "OLD"
+  },
+  "weak.mnd": {
+   "a": "OLD"
+  },
+  "hemopt.mitral": {
+   "a": "OLD"
+  },
+  "cough.ca": {
+   "a": "CA"
+  },
+  "hemopt.ca": {
+   "a": "CA"
+  },
+  "breath.mal": {
+   "a": "CA"
+  },
+  "bowel.ca": {
+   "a": "CA"
+  },
+  "prbleed.ca": {
+   "a": "CA"
+  },
+  "wtloss.ca": {
+   "a": "CA"
+  },
+  "jaundice.panc": {
+   "a": "CA"
+  },
+  "jaundice.mal": {
+   "a": "CA"
+  },
+  "dysph.ca": {
+   "a": "CA"
+  },
+  "haem.ca": {
+   "a": "CA"
+  },
+  "dyspep.ca": {
+   "a": "CA"
+  },
+  "hematuria.bca": {
+   "a": "CA"
+  },
+  "hematuria.rca": {
+   "a": "CA"
+  },
+  "uti.ca": {
+   "a": "CA"
+  },
+  "luts.bca": {
+   "a": "CA"
+  },
+  "backpain.mets": {
+   "a": "CA"
+  },
+  "mass.ca": {
+   "a": "CA"
+  },
+  "mass.panc": {
+   "a": "CA"
+  },
+  "obstr.ca": {
+   "a": "CA"
+  },
+  "lymph.met": {
+   "a": "CA"
+  },
+  "neck.met": {
+   "a": "CA"
+  },
+  "anal.ca": {
+   "a": "CA"
+  },
+  "ascites.mal": {
+   "a": "CA"
+  },
+  "skinlump.bcc": {
+   "a": "CA"
+  },
+  "skinlump.scc": {
+   "a": "CA"
+  },
+  "ulcer.scc": {
+   "a": "CA"
+  },
+  "thyroid.ca": {
+   "a": "CA"
+  },
+  "weak.mass": {
+   "a": "CA"
+  },
+  "headache.mass": {
+   "a": "CA"
+  },
+  "dizzy.mass": {
+   "a": "CA"
+  },
+  "chest.anx": {
+   "a": "YOUNG",
+   "sx": {
+    "F": 1.3
+   }
+  },
+  "chest.msk": {
+   "a": "YOUNG"
+  },
+  "chest.peri": {
+   "a": "YOUNG"
+  },
+  "palp.svt": {
+   "a": "YOUNG"
+  },
+  "palp.anx": {
+   "a": "YOUNG",
+   "sx": {
+    "F": 1.3
+   }
+  },
+  "palp.drug": {
+   "a": "YOUNG"
+  },
+  "breath.ast": {
+   "a": "YOUNG"
+  },
+  "breath.anx": {
+   "a": "YOUNG"
+  },
+  "cough.ast": {
+   "a": "YOUNG"
+  },
+  "cough.urti": {
+   "a": "YOUNG"
+  },
+  "bowel.ibs": {
+   "a": "YOUNG",
+   "sx": {
+    "F": 1.3
+   }
+  },
+  "bowel.ibd": {
+   "a": "YOUNG"
+  },
+  "bowel.coel": {
+   "a": "YOUNG"
+  },
+  "bowel.inf": {
+   "a": "YOUNG"
+  },
+  "abd.ibd": {
+   "a": "YOUNG"
+  },
+  "abd.gast": {
+   "a": "YOUNG"
+  },
+  "abd.dka": {
+   "a": "YOUNG"
+  },
+  "prbleed.ibd": {
+   "a": "YOUNG"
+  },
+  "prbleed.fiss": {
+   "a": "YOUNG"
+  },
+  "prbleed.inf": {
+   "a": "YOUNG"
+  },
+  "headache.tth": {
+   "a": "YOUNG"
+  },
+  "headache.clus": {
+   "a": "YOUNG",
+   "sx": {
+    "M": 2,
+    "F": 0.4
+   }
+  },
+  "syncope.sz": {
+   "a": "YOUNG"
+  },
+  "dizzy.anx": {
+   "a": "YOUNG"
+  },
+  "joint.react": {
+   "a": "YOUNG",
+   "sx": {
+    "M": 1.3
+   }
+  },
+  "joint.sle": {
+   "a": "YOUNG",
+   "sx": {
+    "F": 2,
+    "M": 0.2
+   }
+  },
+  "joint.viral": {
+   "a": "YOUNG"
+  },
+  "jaundice.gil": {
+   "a": "YOUNG"
+  },
+  "jaundice.hep": {
+   "a": "YOUNG"
+  },
+  "thyroid.anx": {
+   "a": "YOUNG"
+  },
+  "seizure.pnes": {
+   "a": "YOUNG"
+  },
+  "uti.urethr": {
+   "a": "YOUNG"
+  },
+  "wtloss.dep": {
+   "a": "YOUNG",
+   "sx": {
+    "F": 1.3
+   }
+  },
+  "dysph.eosi": {
+   "a": "YOUNG"
+  },
+  "hemopt.bronch": {
+   "a": "YOUNG"
+  },
+  "fever.vir": {
+   "a": "YOUNG"
+  },
+  "confusion.dem": {
+   "a": "VOLD"
+  },
+  "syncope.carot": {
+   "a": "VOLD"
+  },
+  "headache.gca": {
+   "a": "GCA",
+   "sx": {
+    "F": 1.4,
+    "M": 0.8
+   }
+  },
+  "joint.oa": {
+   "a": "DEGEN"
+  },
+  "backpain.osteop": {
+   "a": "DEGEN",
+   "sx": {
+    "F": 1.6,
+    "M": 0.5
+   }
+  },
+  "haem.var": {
+   "a": "DEGEN"
+  },
+  "luts.bph": {
+   "a": "PROST",
+   "sex": "M"
+  },
+  "hematuria.bph": {
+   "a": "PROST",
+   "sex": "M"
+  },
+  "luts.pca": {
+   "a": "CA",
+   "sex": "M"
+  },
+  "confusion.del": {
+   "a": [
+    [
+     40,
+     0.5
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     999,
+     1.6
+    ]
+   ]
+  },
+  "chest.ptx": {
+   "a": [
+    [
+     40,
+     1.5
+    ],
+    [
+     60,
+     0.8
+    ],
+    [
+     999,
+     0.6
+    ]
+   ],
+   "sx": {
+    "M": 1.5,
+    "F": 0.6
+   }
+  },
+  "abd.app": {
+   "a": [
+    [
+     40,
+     1.3
+    ],
+    [
+     65,
+     0.8
+    ],
+    [
+     999,
+     0.6
+    ]
+   ]
+  },
+  "acuteabd.app": {
+   "a": [
+    [
+     40,
+     1.3
+    ],
+    [
+     65,
+     0.8
+    ],
+    [
+     999,
+     0.6
+    ]
+   ]
+  },
+  "headache.mig": {
+   "a": [
+    [
+     50,
+     1.2
+    ],
+    [
+     60,
+     0.6
+    ],
+    [
+     999,
+     0.3
+    ]
+   ],
+   "sx": {
+    "F": 1.5,
+    "M": 0.6
+   }
+  },
+  "syncope.vv": {
+   "a": [
+    [
+     35,
+     1.5
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     999,
+     0.6
+    ]
+   ]
+  },
+  "weak.ms": {
+   "a": [
+    [
+     20,
+     0.6
+    ],
+    [
+     45,
+     1.5
+    ],
+    [
+     60,
+     0.6
+    ],
+    [
+     999,
+     0.2
+    ]
+   ],
+   "sx": {
+    "F": 1.5,
+    "M": 0.6
+   }
+  },
+  "backpain.ank": {
+   "a": [
+    [
+     40,
+     1.6
+    ],
+    [
+     50,
+     0.6
+    ],
+    [
+     999,
+     0.2
+    ]
+   ],
+   "sx": {
+    "M": 1.5,
+    "F": 0.6
+   }
+  },
+  "backpain.disc": {
+   "a": [
+    [
+     25,
+     0.6
+    ],
+    [
+     55,
+     1.2
+    ],
+    [
+     999,
+     0.8
+    ]
+   ]
+  },
+  "breast.fib": {
+   "a": [
+    [
+     35,
+     1.6
+    ],
+    [
+     50,
+     0.8
+    ],
+    [
+     999,
+     0.2
+    ]
+   ],
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "breast.ca": {
+   "a": [
+    [
+     30,
+     0.1
+    ],
+    [
+     40,
+     0.5
+    ],
+    [
+     50,
+     1
+    ],
+    [
+     999,
+     1.5
+    ]
+   ],
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "scrotum.tors": {
+   "a": [
+    [
+     25,
+     2
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     999,
+     0.3
+    ]
+   ],
+   "sex": "M"
+  },
+  "scrotum.ca": {
+   "a": [
+    [
+     15,
+     0.3
+    ],
+    [
+     40,
+     1.6
+    ],
+    [
+     999,
+     0.5
+    ]
+   ],
+   "sex": "M"
+  },
+  "htn.ess": {
+   "a": [
+    [
+     30,
+     0.4
+    ],
+    [
+     45,
+     0.9
+    ],
+    [
+     999,
+     1.2
+    ]
+   ]
+  },
+  "htn.coarct": {
+   "a": [
+    [
+     30,
+     1.6
+    ],
+    [
+     999,
+     1
+    ]
+   ]
+  },
+  "htn.ren": {
+   "a": [
+    [
+     30,
+     1.6
+    ],
+    [
+     999,
+     1
+    ]
+   ]
+  },
+  "breath.ild": {
+   "a": [
+    [
+     40,
+     0.3
+    ],
+    [
+     999,
+     1.2
+    ]
+   ]
+  },
+  "headache.glau": {
+   "a": [
+    [
+     40,
+     0.2
+    ],
+    [
+     999,
+     1.3
+    ]
+   ]
+  },
+  "abd.ect": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "acuteabd.ect": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "htn.preg": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "edema.preg": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "seizure.eclamp": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "uti.vag": {
+   "sex": "F"
+  },
+  "ascites.ovar": {
+   "sex": "F"
+  },
+  "mass.ovar": {
+   "sex": "F"
+  },
+  "vomit.preg": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "uti.pros": {
+   "sex": "M"
+  },
+  "groin.und": {
+   "sex": "M"
+  },
+  "groin.var": {
+   "sex": "M"
+  },
+  "groin.hyd": {
+   "sex": "M"
+  },
+  "scrotum.epid": {
+   "sex": "M"
+  },
+  "scrotum.hyd": {
+   "sex": "M"
+  },
+  "scrotum.var": {
+   "sex": "M"
+  },
+  "scrotum.spc": {
+   "sex": "M"
+  },
+  "scrotum.hern": {
+   "sex": "M"
+  },
+  "scrotum.trauma": {
+   "sex": "M"
+  },
+  "scrotum.tort": {
+   "sex": "M"
+  },
+  "breast.cyst": {
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "breast.fcc": {
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "breast.phyll": {
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "breast.duct": {
+   "sx": {
+    "M": 0.05
+   }
+  },
+  "uti.cys": {
+   "sx": {
+    "M": 0.4,
+    "F": 1.3
+   }
+  },
+  "hematuria.uti": {
+   "sx": {
+    "M": 0.4,
+    "F": 1.3
+   }
+  },
+  "uti.pyelo": {
+   "sx": {
+    "M": 0.6,
+    "F": 1.2
+   }
+  },
+  "joint.gout": {
+   "sx": {
+    "M": 2,
+    "F": 0.4
+   },
+   "fy": 0.2
+  },
+  "thyroid.graves": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "thyroid.hash": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "thyroid.thyt": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "thyroid.mng": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "palp.thy": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "wtloss.thy": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "bowel.thy": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "bowel.hypo": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "edema.hypo": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.5
+   }
+  },
+  "joint.ra": {
+   "sx": {
+    "F": 1.5,
+    "M": 0.6
+   }
+  },
+  "joint.ps": {
+   "sx": {
+    "M": 1.3
+   }
+  },
+  "weak.mg": {
+   "sx": {
+    "F": 1.3
+   }
+  },
+  "jaundice.gall": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.7
+   }
+  },
+  "abd.chol": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.7
+   }
+  },
+  "acuteabd.chol": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.7
+   }
+  },
+  "dyspep.gall": {
+   "sx": {
+    "F": 1.4,
+    "M": 0.7
+   }
+  },
+  "jaundice.aih": {
+   "sx": {
+    "F": 1.6,
+    "M": 0.5
+   }
+  },
+  "bleed.hem": {
+   "sx": {
+    "M": 1.8,
+    "F": 0.05
+   },
+   "sm": {
+    "F": 0.25
+   }
+  },
+  "mass.preg": {
+   "sex": "F",
+   "a": "REPRO"
+  },
+  "abd.tor": {
+   "a": [
+    [
+     25,
+     2
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     999,
+     0.3
+    ]
+   ],
+   "sex": "M"
+  },
+  "abd.mes": {
+   "a": "OLD"
+  },
+  "breath.acs": {
+   "a": "OLD"
+  },
+  "scrotum.fg": {
+   "sex": "M",
+   "a": "OLD"
+  },
+  "dyspep.pcan": {
+   "a": "CA"
+  },
+  "postop.mi": {
+   "a": "OLD"
+  },
+  "vomit.app": {
+   "a": [
+    [
+     40,
+     1.3
+    ],
+    [
+     65,
+     0.8
+    ],
+    [
+     999,
+     0.6
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "hooks": {
+  "chest": [
+   "Heart · Aorta · Lungs · Clot · Gut · Chest wall · Mind"
+  ],
+  "palp": [
+   "Rhythm · Thyroid · Blood · Drugs · Mind"
+  ],
+  "htn": [
+   "Essential (most) · Kidney · Hormones · Aorta · Drugs · Sleep apnoea · Pregnancy"
+  ],
+  "syncope": [
+   "Reflex faint · Standing BP · Heart · Mimics (fit, sugar, bleed)"
+  ],
+  "breath": [
+   "Heart · Lungs and pleura · Clot · Nerve and muscle · Anaemia · Mind",
+   "hb"
+  ],
+  "cough": [
+   "Infection · Airways · Cancer · Nose and gut · Heart · Drugs"
+  ],
+  "hemopt": [
+   "Infection (TB) · Cancer · Airways · Clot · Heart valve · Vasculitis · Bleeding tendency · Trauma"
+  ],
+  "pallor": [
+   "Lose · Make · Break (blood loss, low production, destruction)"
+  ],
+  "lymph": [
+   "Infection · Cancer · Inflammation (immune) · Drugs",
+   "hb"
+  ],
+  "bleed": [
+   "Vessels · Platelets · Clotting factors",
+   "hb"
+  ],
+  "abd": [
+   "Gut · Bile and pancreas · Kidney · Pelvis · Vessels · Outside the abdomen"
+  ],
+  "bowel": [
+   "Function and diet · Infection and inflammation · Tumour · Malabsorption · Thyroid and diabetes · Diverticula · Drugs"
+  ],
+  "jaundice": [
+   "Before the liver · In the liver · After the liver",
+   "hb"
+  ],
+  "hematuria": [
+   "Kidney disease · Tumour · Infection (UTI, TB, schisto) · Stones · Cysts · Clotting problem · Hard exercise",
+   "hb"
+  ],
+  "edema": [
+   "Heart · Liver · Kidney · Gut and protein loss · Thyroid · Drugs · Veins and lymph",
+   "hb"
+  ],
+  "wtloss": [
+   "Eat less · Absorb less · Burn more · Lose in urine (sugar)"
+  ],
+  "thyroid": [
+   "Overactive · Underactive · Lump · Drugs"
+  ],
+  "dysph": [
+   "The gullet itself · Pressing from outside · Muscle (motility) · Nerves"
+  ],
+  "neck": [
+   "Nodes · Thyroid · Glands · Cysts · Vessels"
+  ],
+  "breast": [
+   "Benign lumps · Cancer · Infection and inflammation · Nipple and ducts"
+  ],
+  "groin": [
+   "Hernia · Nodes · Vessels · Cord and testis · Psoas"
+  ],
+  "prbleed": [
+   "Anus · Colon · Upper gut"
+  ],
+  "acuteabd": [
+   "Perforation · Inflammation · Obstruction · Bleeding and pelvis · Ischaemia"
+  ],
+  "limb": [
+   "Acute: Pain · Pallor · Pulseless · Paraesthesia · Paralysis · Perishing cold (6 Ps)",
+   "std"
+  ],
+  "ulcer": [
+   "Arterial · Venous · Neuropathic · Cancer · Other"
+  ],
+  "trauma": [
+   "A · B · C · D · E: Airway · Breathing · Circulation · Disability · Exposure",
+   "std"
+  ],
+  "headache": [
+   "Primary (migraine, tension, cluster) · Danger: bleed, infection, pressure, arteritis, eye"
+  ],
+  "dizzy": [
+   "Ear · Brain · Heart and BP · Blood and sugar · Drugs · Mind"
+  ],
+  "seizure": [
+   "Epilepsy · Faint · Metabolic · Drugs and alcohol · Brain lesion or infection · Non-epileptic"
+  ],
+  "weak": [
+   "Brain · Cord · Nerve · Junction · Muscle"
+  ],
+  "haem": [
+   "Ulcer and erosions · Varices · Tear · Cancer · Clotting and vessel lesions"
+  ],
+  "ascites": [
+   "Liver · Heart · Kidney · Cancer · Infection (TB)"
+  ],
+  "fever": [
+   "Infection · Cancer · Inflammation · Drugs"
+  ],
+  "polyuria": [
+   "Sugar · Calcium · Kidney · Water hormone · Drugs"
+  ],
+  "joint": [
+   "Wear · Immune · Crystal · Infection · Injury"
+  ],
+  "backpain": [
+   "Mechanical · Nerve · Red flags: cancer, infection, fracture, cauda equina"
+  ],
+  "rash": [
+   "Allergy · Infection · Immune · Drug · Vessel (purpura)"
+  ],
+  "aki": [
+   "Before the kidney · In the kidney · After the kidney",
+   "std"
+  ],
+  "uti": [
+   "Urethra · Bladder · Prostate · Kidney (and STI)"
+  ],
+  "legswell": [
+   "Clot · Infection · Muscle and cyst · Veins and lymph · Pelvis"
+  ],
+  "confusion": [
+   "AEIOU TIPS: Alcohol · Epilepsy · Insulin · Overdose · Uraemia · Trauma · Infection · Psychiatric · Stroke",
+   "std"
+  ],
+  "vomit": [
+   "Gut · Brain · Metabolic · Pregnancy · Drugs · Heart"
+  ],
+  "scrotum": [
+   "Torsion first · Infection · Fluid · Tumour · Hernia"
+  ],
+  "luts": [
+   "Prostate · Urethra · Bladder · Nerves · Drugs and infection"
+  ],
+  "loin": [
+   "Stone · Infection · Muscle and bone · Vessel · Referred"
+  ],
+  "anal": [
+   "Piles · Fissure · Abscess and fistula · Cancer"
+  ],
+  "obstr": [
+   "Pain · Vomiting · Distension · Constipation. Cause: in the lumen · in the wall · outside the wall"
+  ],
+  "mass": [
+   "Organ in that region: liver · spleen · kidney · bowel · aorta · pelvis"
+  ],
+  "varicose": [
+   "Primary · Secondary (after clot) · Complications"
+  ],
+  "skinlump": [
+   "Layer by layer: Skin · Fat · Infection · Tendon sheath · Node · Deep tissue"
+  ],
+  "dyspep": [
+   "Acid · Gallbladder · Pancreas · Cancer · Heart"
+  ],
+  "postop": [
+   "5 Ws: Wind · Water · Wound · Walking · Wonder drugs. Also: bleeding and leak",
+   "std"
+  ],
+  "drain": [
+   "Type · Site · Output (amount, colour) · Complications · Plan to remove"
+  ],
+  "genhx": [
+   "Complaint · History of it · Past · Drugs and allergy · Family · Social · Systems",
+   "std"
+  ]
+ },
+ "syn": {
+  "chest": "chest pain angina heart attack myocardial infarction tight chest pressure retrosternal pleuritic",
+  "palp": "palpitations racing heart skipped beats irregular heartbeat fluttering arrhythmia",
+  "breath": "breathlessness shortness of breath dyspnoea dyspnea sob orthopnoea wheeze can not breathe",
+  "cough": "cough sputum phlegm productive chronic cough bronchitis",
+  "hemopt": "haemoptysis hemoptysis coughing blood blood in sputum",
+  "pallor": "pallor pale anaemia anemia tired fatigue weakness",
+  "lymph": "lymph nodes swollen glands lymphadenopathy lump in neck armpit groin",
+  "bleed": "bleeding bruising easy bruising nosebleed epistaxis petechiae bleeding tendency",
+  "abd": "abdominal pain stomach pain belly pain tummy ache epigastric colic",
+  "bowel": "change in bowel habit diarrhoea diarrhea constipation loose stool altered bowel",
+  "jaundice": "jaundice yellow eyes yellow skin icterus dark urine pale stool",
+  "hematuria": "haematuria hematuria blood in urine red urine",
+  "edema": "oedema edema swelling ankles swollen legs generalised swelling anasarca puffy face",
+  "wtloss": "weight loss losing weight cachexia loss of appetite anorexia",
+  "thyroid": "thyroid goitre goiter hyperthyroid hypothyroid heat intolerance cold intolerance neck swelling",
+  "dysph": "dysphagia difficulty swallowing food sticking odynophagia",
+  "neck": "neck lump neck swelling cervical mass",
+  "breast": "breast lump breast pain nipple discharge mastalgia",
+  "groin": "groin lump hernia inguinal femoral bulge",
+  "prbleed": "rectal bleeding blood per rectum haemorrhoids piles fresh blood stool",
+  "acuteabd": "acute abdomen peritonitis severe abdominal pain appendicitis perforation rigid abdomen",
+  "limb": "leg ischaemia claudication calf pain walking cold leg rest pain",
+  "ulcer": "leg ulcer ulcer wound not healing venous ulcer",
+  "trauma": "trauma injury accident road traffic fall primary survey",
+  "headache": "headache migraine head pain meningitis",
+  "dizzy": "dizziness vertigo spinning lightheaded giddy",
+  "syncope": "syncope collapse blackout faint fainting loss of consciousness",
+  "seizure": "seizure fit convulsion epilepsy",
+  "weak": "limb weakness stroke hemiparesis paralysis facial droop slurred speech",
+  "haem": "haematemesis hematemesis melaena melena vomiting blood black stool upper gi bleed",
+  "ascites": "ascites abdominal distension swollen abdomen bloating",
+  "fever": "fever pyrexia temperature high temperature rigors sweats chills infection",
+  "polyuria": "polyuria polydipsia thirst passing a lot of urine diabetes",
+  "htn": "hypertension high blood pressure",
+  "joint": "joint pain swollen joint arthritis arthralgia stiffness gout",
+  "backpain": "back pain low back pain sciatica lumbar",
+  "rash": "rash skin itching eruption urticaria",
+  "aki": "oliguria anuria reduced urine acute kidney injury renal failure",
+  "uti": "dysuria burning urine urinary tract infection cystitis frequency",
+  "legswell": "unilateral leg swelling dvt deep vein thrombosis calf swelling",
+  "confusion": "confusion altered consciousness delirium drowsy coma",
+  "vomit": "vomiting nausea emesis sick",
+  "scrotum": "scrotal swelling testicular pain testis torsion hydrocele",
+  "luts": "lower urinary tract symptoms retention hesitancy poor stream prostate nocturia",
+  "loin": "loin pain renal colic kidney stone flank",
+  "anal": "anal pain anal lump fissure fistula abscess perianal",
+  "obstr": "bowel obstruction vomiting distension constipation absolute colicky",
+  "mass": "abdominal mass lump in abdomen",
+  "varicose": "varicose veins venous disease leg veins",
+  "skinlump": "skin lump soft tissue lump lipoma sebaceous cyst swelling",
+  "dyspep": "dyspepsia indigestion heartburn epigastric pain reflux peptic ulcer",
+  "postop": "post operative complication wound infection after surgery",
+  "drain": "surgical drain output",
+  "genhx": "general history full history record complete history taking",
+  "other": "other unsure not sure general"
+ },
+ "verified": {
+  "chest": 1,
+  "palp": 1,
+  "breath": 1,
+  "cough": 1,
+  "hemopt": 1,
+  "pallor": 1,
+  "lymph": 1,
+  "bleed": 1,
+  "abd": 1,
+  "bowel": 1,
+  "jaundice": 1,
+  "hematuria": 1,
+  "edema": 1,
+  "wtloss": 1,
+  "thyroid": 1,
+  "dysph": 1,
+  "neck": 1,
+  "breast": 1,
+  "groin": 1,
+  "acuteabd": 1,
+  "haem": 1,
+  "ascites": 1,
+  "vomit": 1,
+  "obstr": 1,
+  "mass": 1,
+  "skinlump": 1,
+  "dyspep": 1,
+  "postop": 1,
+  "drain": 1,
+  "genhx": 1
+ }
+}

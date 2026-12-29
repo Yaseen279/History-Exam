@@ -1,0 +1,44 @@
+{
+ "open": "What has brought you in today?",
+ "chz": {
+  "onset": "How did it start?",
+  "dur": "How long has it been going on?",
+  "course": "Is it getting better, worse, or staying the same?",
+  "pat": "Is it there all the time, or does it come and go?",
+  "agg": "What brings it on or makes it worse?",
+  "rel": "What makes it better?",
+  "sev": "How bad is it, out of 10?",
+  "imp": "How does it affect your day?",
+  "prev": "Have you had this before?",
+  "trt": "Have you tried any treatment? Did it help?"
+ },
+ "bg": {
+  "pmh": "What illnesses have you had?",
+  "psh": "Have you had any operations or procedures?",
+  "dh": "What medicines do you take, with or without a prescription?",
+  "all": "Are you allergic to anything? What happened?",
+  "fh": "Are there any illnesses in your family?",
+  "sh": "Tell me about home. Do you smoke or drink?",
+  "occ": "What work do you do?"
+ },
+ "ros": {
+  "gen": "How are your appetite, weight, sleep and energy?",
+  "cvs": "Any chest pain, breathlessness, palpitations or ankle swelling?",
+  "res": "Any cough, wheeze, phlegm or breast lumps?",
+  "git": "Any trouble with swallowing, your stomach or your bowels?",
+  "gu": "Any trouble passing urine, or with your private parts?",
+  "cns": "Any headaches, fits, faints, weakness or numbness?",
+  "msk": "Any pain or stiffness in your joints, muscles or back?",
+  "men": "Tell me about your periods and pregnancies.",
+  "end": "Do you feel the heat or cold more than others? Any great thirst?",
+  "hae": "Do you bruise or bleed easily?",
+  "muc": "Any change in your skin, hair or nails?"
+ },
+ "steps": {
+  "pc": ["The story", ""],
+  "cz": ["Other symptoms", "Now I'd like to ask about some other symptoms."],
+  "bg": ["Background", "Now some questions about your health in general."],
+  "ros": ["Head to toe", "I'll run quickly through the rest of the body. Just say yes or no."],
+  "sum": ["Wrap up", "Let me repeat that back to you, to check I have it right."]
+ }
+}

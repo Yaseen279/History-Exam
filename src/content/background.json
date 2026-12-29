@@ -1,0 +1,536 @@
+{
+ "BGS": [
+  {
+   "k": "pmh",
+   "n": "Past medical history",
+   "nil": "No significant past medical history",
+   "i": [
+    "Similar condition before",
+    "Diabetes",
+    "Hypertension",
+    "Angina or myocardial infarction",
+    "Jaundice",
+    "TB",
+    "Rheumatic fever",
+    "Epilepsy",
+    "Asthma",
+    "Stroke",
+    "Previous hospital admission",
+    "Clinic attendance for another condition"
+   ],
+   "ph": "What illnesses have you seen a doctor about? When diagnosed, control, complications, admissions"
+  },
+  {
+   "k": "psh",
+   "n": "Past surgical history",
+   "nil": "No previous operations or procedures",
+   "i": [
+    "Previous operation (general or local anaesthesia)",
+    "Other procedure (e.g. angioplasty, endoscopy)",
+    "Post-operative complications",
+    "Blood transfusion"
+   ],
+   "ph": "Which operation, when, where, and any complication"
+  },
+  {
+   "k": "dh",
+   "n": "Drug history",
+   "nil": "No regular or over-the-counter medication",
+   "i": [
+    "Regular prescribed medication",
+    "Over-the-counter medication",
+    "Herbs or other alternative therapy",
+    "Inhalers or topical medicines (creams, eye drops)",
+    "Vitamins or supplements",
+    "Recreational drugs",
+    "Not taking medicines as prescribed"
+   ],
+   "ph": "Generic name, dose, how often, how long, why started, side effects; anticoagulants, steroids, NSAIDs"
+  },
+  {
+   "k": "all",
+   "n": "Allergies",
+   "nil": "No known allergies",
+   "none": "No known allergies",
+   "i": [
+    "Drug or vaccine allergy",
+    "Other allergy (latex, food, pollen)",
+    "Problems with anaesthetics",
+    "Intolerance only (e.g. nausea), not true allergy"
+   ],
+   "ph": "What, and the reaction: rash or swelling of rapid onset (true allergy) or nausea and GI upset (intolerance)"
+  },
+  {
+   "k": "fh",
+   "n": "Family history",
+   "nil": "No relevant family history",
+   "i": [
+    "Similar illness in the family",
+    "Hypertension",
+    "Diabetes",
+    "Ischaemic heart disease",
+    "TB",
+    "Serious illness or early death in a first-degree relative",
+    "Illness in others in the household"
+   ],
+   "ph": "Parents, siblings and children: age, health, cause of death"
+  },
+  {
+   "k": "sh",
+   "n": "Personal and social history",
+   "nil": "",
+   "i": [
+    "Smoking",
+    "Alcohol",
+    "Living alone",
+    "Needing help at home or with mobility",
+    "Poor or special diet",
+    "Unsafe water supply",
+    "Recent travel abroad",
+    "Relevant hobbies",
+    "Animals in the house",
+    "Relevant sexual history (only if relevant; ask permission)",
+    "Caring for someone else",
+    "Recent bereavement",
+    "Housing unsuitable (e.g. stairs)",
+    "Passive smoking"
+   ],
+   "ph": "Pack-years (cigarettes a day × years ÷ 20), alcohol units a week, who is at home, housing, travel (where, when, prophylaxis)"
+  },
+  {
+   "k": "occ",
+   "n": "Occupational history",
+   "nil": "No relevant occupational exposure",
+   "i": [
+    "Relevant exposure at work (asbestos, silica or stone dust, mouldy hay, flour, chemicals, noise, vibrating tools, needlestick, pigeons)",
+    "Off work because of this illness",
+    "Unemployed"
+   ],
+   "ph": "What they did, for how long, exposure and protection used, effect of the illness on the job"
+  }
+ ],
+ "ROS": [
+  {
+   "k": "gen",
+   "n": "General",
+   "i": [
+    "Change in appetite",
+    "Weight loss",
+    "Weight gain",
+    "Fever",
+    "Sweating",
+    "Rigors",
+    "Disturbed night sleep",
+    "Low mood",
+    "Reduced daily activity",
+    "Tiredness or low energy",
+    "Feeling generally unwell"
+   ]
+  },
+  {
+   "k": "cvs",
+   "n": "Cardiovascular",
+   "i": [
+    "Chest pain on exertion",
+    "Breathlessness",
+    "Breathless lying flat (orthopnoea)",
+    "Waking at night breathless (PND)",
+    "Palpitations",
+    "Ankle swelling (oedema)",
+    "Calf pain on walking"
+   ]
+  },
+  {
+   "k": "res",
+   "n": "Respiratory and breasts",
+   "i": [
+    "Cough",
+    "Breathlessness on exertion",
+    "Chest pain on breathing in or coughing",
+    "Wheeze",
+    "Sputum",
+    "Coughing blood",
+    "Breast lump",
+    "Change in breast shape",
+    "Nipple discharge"
+   ]
+  },
+  {
+   "k": "git",
+   "n": "Gastrointestinal",
+   "i": [
+    "Difficulty swallowing",
+    "Indigestion or heartburn",
+    "Excessive belching",
+    "Nausea",
+    "Vomiting",
+    "Abdominal pain",
+    "Diarrhoea",
+    "Constipation",
+    "Vomiting blood",
+    "Black stool",
+    "Blood per rectum",
+    "Faecal incontinence",
+    "Jaundice",
+    "Mouth ulcers or dental problems",
+    "Pain on swallowing (odynophagia)",
+    "Pale stools",
+    "Change in bowel habit"
+   ]
+  },
+  {
+   "k": "gu",
+   "n": "Genitourinary",
+   "i": [
+    "Pain on passing urine",
+    "Frequency",
+    "Blood in urine",
+    "Change in urine volume or colour",
+    "Urgency",
+    "Getting up at night to pass urine",
+    "Hesitancy",
+    "Dribbling",
+    "Urinary incontinence (stress or urge)",
+    "Genital rash",
+    "Genital lump",
+    "Vaginal pain or discharge",
+    "Hot flushes",
+    "Urethral discharge",
+    "Poor stream",
+    "Erectile difficulties",
+    "Unprotected sex or new partner (if relevant)"
+   ]
+  },
+  {
+   "k": "cns",
+   "n": "Nervous system",
+   "i": [
+    "Headache",
+    "Fits",
+    "Blackouts or loss of consciousness",
+    "Faints",
+    "Dizziness (vertigo or light-headedness)",
+    "Limb weakness",
+    "Numbness or tingling",
+    "Unsteadiness",
+    "Tremor",
+    "Poor concentration",
+    "Memory loss",
+    "Blurred vision",
+    "Double vision",
+    "Hearing loss",
+    "Tinnitus",
+    "Difficulty with speech"
+   ]
+  },
+  {
+   "k": "msk",
+   "n": "Musculoskeletal",
+   "i": [
+    "Joint pain",
+    "Stiffness",
+    "Joint swelling",
+    "Difficulty moving or walking",
+    "Dry mouth",
+    "Sore eyes",
+    "Back or neck pain",
+    "Muscle pain",
+    "Frequent fractures",
+    "Falls"
+   ]
+  },
+  {
+   "k": "men",
+   "n": "Menstrual and obstetric",
+   "i": [
+    "Irregular periods",
+    "Heavy periods",
+    "Menopause reached",
+    "Bleeding after menopause",
+    "Previous pregnancies",
+    "Abortions or stillbirths",
+    "Uses contraception",
+    "Period late or could be pregnant (ask the LMP)",
+    "Long periods",
+    "Bleeding between periods or after sex",
+    "Pain during intercourse"
+   ]
+  },
+  {
+   "k": "end",
+   "n": "Endocrine",
+   "i": [
+    "Heat intolerance",
+    "Cold intolerance",
+    "Fatigue",
+    "Neck swelling",
+    "Excessive thirst",
+    "Passing excessive urine",
+    "Fine tremor",
+    "Loss of sexual drive",
+    "Change in sweating"
+   ]
+  },
+  {
+   "k": "hae",
+   "n": "Haematological",
+   "i": [
+    "Easy bruising",
+    "Bleeding excessively",
+    "Bleeding spots on the skin",
+    "Lumps in axilla, neck or groin",
+    "Frequent or unusual infections"
+   ]
+  },
+  {
+   "k": "muc",
+   "n": "Mucocutaneous",
+   "i": [
+    "Hair loss",
+    "Skin rash",
+    "Itching",
+    "Skin ulcers",
+    "Pigmentation change",
+    "Hair or nail change",
+    "Skin lumps",
+    "Mouth ulcers",
+    "Nosebleeds"
+   ]
+  }
+ ],
+ "CHZ": [
+  [
+   "onset",
+   "Onset",
+   0,
+   [
+    "Sudden",
+    "Over hours",
+    "Gradual"
+   ]
+  ],
+  [
+   "dur",
+   "Duration",
+   0,
+   [
+    "Hours",
+    "Days",
+    "Weeks",
+    "Months",
+    "Years"
+   ]
+  ],
+  [
+   "course",
+   "Course since it started",
+   0,
+   [
+    "Getting worse",
+    "Getting better",
+    "Fluctuating",
+    "Unchanged"
+   ]
+  ],
+  [
+   "pat",
+   "Pattern",
+   1,
+   [
+    "Constant",
+    "Comes and goes",
+    "Worse at night",
+    "Worse in the morning",
+    "Episodes (note how long and how often)"
+   ]
+  ],
+  [
+   "agg",
+   "Brought on or made worse by",
+   1,
+   [
+    "Exertion",
+    "Food",
+    "Position or movement",
+    "Stress",
+    "Cold or heat",
+    "Nothing obvious"
+   ]
+  ],
+  [
+   "rel",
+   "Relieved by",
+   1,
+   [
+    "Rest",
+    "Medication",
+    "Change of position",
+    "Food",
+    "Nothing helps",
+    "Herbal or other remedies"
+   ]
+  ],
+  [
+   "sev",
+   "Severity (ask for a score out of 10)",
+   0,
+   [
+    "Mild",
+    "Moderate",
+    "Severe"
+   ]
+  ],
+  [
+   "imp",
+   "Effect on daily life",
+   0,
+   [
+    "None",
+    "Limits some activities",
+    "Stops daily activities",
+    "Off work or bed-bound"
+   ]
+  ],
+  [
+   "prev",
+   "Previous episodes",
+   1,
+   [
+    "First time",
+    "Similar episodes before",
+    "Investigated or treated before"
+   ]
+  ],
+  [
+   "trt",
+   "Treatment so far",
+   0,
+   [
+    "None",
+    "Helped",
+    "Partly helped",
+    "Did not help"
+   ]
+  ]
+ ],
+ "PAIN": [
+  [
+   "site",
+   "Site",
+   1,
+   [
+    "Head",
+    "Face",
+    "Neck",
+    "Central chest",
+    "Side of chest",
+    "Upper back",
+    "Lower back",
+    "Epigastrium",
+    "Right upper abdomen",
+    "Left upper abdomen",
+    "Around the umbilicus",
+    "Right iliac fossa",
+    "Left iliac fossa",
+    "Suprapubic",
+    "Loin",
+    "Groin",
+    "Shoulder",
+    "Arm",
+    "Hip",
+    "Leg",
+    "Joints",
+    "All over"
+   ]
+  ],
+  [
+   "onset",
+   "Onset",
+   0,
+   [
+    "Sudden (seconds to minutes)",
+    "Over hours",
+    "Gradual (days to weeks)"
+   ]
+  ],
+  [
+   "char",
+   "Character",
+   1,
+   [
+    "Sharp or stabbing",
+    "Dull or aching",
+    "Burning",
+    "Tight or pressing",
+    "Colicky (comes in waves)",
+    "Throbbing",
+    "Tearing"
+   ]
+  ],
+  [
+   "rad",
+   "Radiation",
+   1,
+   [
+    "Does not spread",
+    "Arm",
+    "Neck or jaw",
+    "Back",
+    "Shoulder tip",
+    "Groin",
+    "Down the leg",
+    "Around the side"
+   ]
+  ],
+  [
+   "time",
+   "Timing",
+   1,
+   [
+    "Constant",
+    "Comes and goes",
+    "Lasts minutes",
+    "Lasts hours",
+    "Worse at night",
+    "Worse in the morning"
+   ]
+  ],
+  [
+   "agg",
+   "Exacerbating factors",
+   1,
+   [
+    "Movement",
+    "Breathing in or coughing",
+    "Exertion",
+    "Eating",
+    "Lying flat",
+    "Pressing on it",
+    "Passing urine or stool"
+   ]
+  ],
+  [
+   "rel",
+   "Relieving factors",
+   1,
+   [
+    "Rest",
+    "Painkillers",
+    "Sitting forward",
+    "Antacids",
+    "Lying still",
+    "Nothing helps"
+   ]
+  ],
+  [
+   "sev",
+   "Severity",
+   0,
+   [
+    "Mild (1 to 3 of 10)",
+    "Moderate (4 to 6 of 10)",
+    "Severe (7 to 10 of 10)"
+   ]
+  ]
+ ]
+}
