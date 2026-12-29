@@ -14,7 +14,7 @@ const {launch, serve, reporter, oldApp, ROOT} = require('./lib'), path = require
     const {engine: E, vitals: V, store: S, calc: K, legacy: L} = NEW;
     // The medicine has been corrected since the previous app (sources.json). To compare the thinking alone, give the new engine the old weights for this part.
     const undo = [], swap = (o, k, v) => { const was = o[k]; undo.push(() => { o[k] = was; }); o[k] = v; };
-    for (const c of E.C.P) { const p = OLD.getP(c.id), old = {}; p.S.forEach(x => x.items.forEach(i => { old[i.k] = i; })); swap(c, 'dd', c.dd.filter(d => p.dmap[d.k])); c.S.forEach(x => { swap(x, 'items', x.items.filter(i => old[i.k])); x.items.forEach(i => { swap(i, 'w', old[i.k].w); swap(i, 'f', old[i.k].f); }); }); }
+    for (const c of E.C.P) { const p = OLD.getP(c.id), old = {}; p.sections.forEach(x => x.items.forEach(i => { old[i.k] = i; })); swap(c, 'dd', c.dd.filter(d => p.dmap[d.k])); c.S.forEach(x => { swap(x, 'items', x.items.filter(i => old[i.k])); x.items.forEach(i => { swap(i, 'w', old[i.k].w); swap(i, 'f', old[i.k].flag ? 1 : 0); }); }); }
     // 1. rankings: 12 random patients for each complaint
     for (const c of E.C.P) for (let k = 0; k < 12; k++) {
       const pt = {sex: ['', 'M', 'F'][Math.floor(rnd() * 3)], age: rnd() < .25 ? '' : String(Math.floor(rnd() * 95))}, f = {};
