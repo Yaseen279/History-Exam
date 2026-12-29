@@ -12,6 +12,9 @@ const {launch, serve, reporter, oldApp, ROOT} = require('./lib'), path = require
   const r = await pg.evaluate(T => {
     let seed = 11; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280, out = {rank: [], news: [], mig: [], calc: [], n: 0};
     const {engine: E, vitals: V, store: S, calc: K, legacy: L} = NEW;
+    // The medicine has been corrected since the previous app (sources.json). To compare the thinking alone, give the new engine the old weights for this part.
+    const undo = [], swap = (o, k, v) => { const was = o[k]; undo.push(() => { o[k] = was; }); o[k] = v; };
+    for (const c of E.C.P) { const p = OLD.getP(c.id), old = {}; p.S.forEach(x => x.items.forEach(i => { old[i.k] = i; })); swap(c, 'dd', c.dd.filter(d => p.dmap[d.k])); c.S.forEach(x => { swap(x, 'items', x.items.filter(i => old[i.k])); x.items.forEach(i => { swap(i, 'w', old[i.k].w); swap(i, 'f', old[i.k].f); }); }); }
     // 1. rankings: 12 random patients for each complaint
     for (const c of E.C.P) for (let k = 0; k < 12; k++) {
       const pt = {sex: ['', 'M', 'F'][Math.floor(rnd() * 3)], age: rnd() < .25 ? '' : String(Math.floor(rnd() * 95))}, f = {};
@@ -20,6 +23,7 @@ const {launch, serve, reporter, oldApp, ROOT} = require('./lib'), path = require
       const a = OLD.ddxScores(o), d = E.rank(n), A = a.res.map(x => x.d.k + ':' + x.s.toFixed(4)).join(), D = d.list.map(x => x.d.k + ':' + x.s.toFixed(4)).join();
       out.n++; if (A !== D || a.nF !== d.asked) out.rank.push(c.id);
     }
+    undo.reverse().forEach(f => f());
     // 2. NEWS2 across every threshold
     for (let k = 0; k < 4000; k++) { const p = (lo, hi, d = 0) => (rnd() < .1 ? '' : (lo + rnd() * (hi - lo)).toFixed(d)), v = {rr: p(5, 32), spo2: p(85, 100), sbp: p(70, 230), hr: p(30, 145), temp: p(34, 40.5, 1), o2: rnd() < .3, avpu: 'ACVPU'[Math.floor(rnd() * 5)]}, a = OLD.news2(v), d = V.news2(v); if (a.tot !== d.total || a.miss.length !== d.miss.length) out.news.push(JSON.stringify(v)); }
     // 3. calculators
