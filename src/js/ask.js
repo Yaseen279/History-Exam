@@ -1,5 +1,5 @@
 /* The interview: one screen at a time. The large text is what the student says; the buttons are what the patient answers. */
-import {C, byId, key, answer, setAnswer, cycle, rank, redFlags, nextQuestion, meaning, fullText, rosAllowed} from './engine.js';
+import {C, byId, key, answer, setAnswer, cycle, rank, redFlags, nextQuestion, meaning, fullText, rosAllowed, suits, wordsFor} from './engine.js';
 import {h, icon, sheet, put, $, toast} from './dom.js';
 import {db, touch, save} from './store.js';
 import {packYears} from './vitals.js';
@@ -12,7 +12,8 @@ const bid = b => (b.s != null ? 's' + b.s : b.c ? 'c' + b.c : b.b ? 'b' + b.b : 
 
 export function pagesOf(e) {
   const c = byId[e.pid];
-  return (e.mode === 'full' ? c.full : c.short).filter(p => !p.b.every(b => b.r && !rosAllowed(e, b.r)));
+  const fits = b => (b.r ? rosAllowed(e, b.r) : b.s == null || c.S[b.s].items.some(it => suits(e, it.x) || answer(e, c, it)));
+  return (e.mode === 'full' ? c.full : c.short).map(p => (p.b.every(fits) ? p : {...p, b: p.b.filter(fits)})).filter(p => p.b.length);
 }
 export const pageIndex = (e, i) => Math.max(0, Math.min(pagesOf(e).length - 1, i | 0));
 
@@ -21,7 +22,7 @@ function block(e, b) {
   const c = byId[e.pid];
   if (b.s != null) {
     const s = c.S[b.s];
-    return {id: bid(b), label: s.t, say: s.say, one: s.mode === 'one', sec: s, only: b.only, opts: s.items.map(it => ({id: it.k, text: it.c, flag: it.f, star: it.h, st: answer(e, c, it), it}))};
+    return {id: bid(b), label: s.t, say: wordsFor(e, s.say), one: s.mode === 'one', sec: s, only: b.only, opts: s.items.filter(it => suits(e, it.x) || answer(e, c, it)).map(it => ({id: it.k, text: it.c, flag: it.f, star: it.h, st: answer(e, c, it), it}))};
   }
   if (b.c) {
     const d = C.CHZ.find(x => x[0] === b.c), v = e.chz[b.c];
@@ -45,8 +46,8 @@ function after(e, q, onPage) {
   const c = byId[e.pid], last = [...e.seq].reverse().map(k => k.slice(c.id.length + 1)).find(k => q.sec.items.some(it => it.k === k && answer(e, c, it) === 1));
   if (!last) return '';
   const it = c.item[last], to = c.up[last] && c.item[c.up[last]], t = to && c.of[to.k], o = [];
-  if (to && !answer(e, c, to) && !onPage.includes(t.ix) && !(t.mode === 'one' && t.items.some(x => answer(e, c, x) === 1)))
-    o.push(h`<div class="then"><p><b>Then ask</b> ${to.c}?</p><span><button type="button" class="yn" data-a="then" data-k="${to.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${to.k}" data-v="-1">No</button></span></div>`);
+  if (to && !answer(e, c, to) && suits(e, to.x) && !onPage.includes(t.ix) && !(t.mode === 'one' && t.items.some(x => answer(e, c, x) === 1)))
+    o.push(h`<div class="then"><p><b>Then ask</b> ${wordsFor(e, t.say).split('~')[0].trim() || t.t}<strong>${to.c}</strong></p><span><button type="button" class="yn" data-a="then" data-k="${to.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${to.k}" data-v="-1">No</button></span></div>`);
   if (it.d != null) { const n = Object.values(e.pd[key(c, it)] || {}).some(v => (Array.isArray(v) ? v.length : v)) || (e.pdt[c.id] || {})[it.k]; o.push(h`<button type="button" class="desc" data-a="describe" data-k="${it.k}">${n ? icon('check') : '+'} ${n ? 'Described' : 'Describe'}: ${it.c.replace(/ \(.*/, '').toLowerCase()}</button>`); }
   return o;
 }
@@ -83,7 +84,7 @@ function sumHTML(e) {
   return h`<section class="q"><h1 class="say">${C.SAY.steps.sum[1]}</h1>
     ${story ? h`<blockquote>${story[1]}</blockquote>` : h`<p class="hint">Nothing recorded yet.</p>`}
     ${rf.length > 0 && h`<p class="red"><b>Red flags:</b> ${rf.map(i => i.c.replace(/ \(.*/, '')).join(', ')}</p>`}
-    <h1 class="say">Is there anything else you would like to tell me, or ask me?</h1>
+    <h1 class="say">What worries you most about this? Is there anything else you would like to tell me?</h1>
     ${left.length > 0 && h`<h3>Not asked yet</h3><div class="rows">${left.slice(0, 8).map(([p, i]) => h`<button type="button" data-a="page" data-i="${i}"><span>${pageTitle(e, p)}</span>${icon('next')}</button>`)}</div>${left.length > 8 && h`<p class="hint">and ${left.length - 8} more in “All parts”.</p>`}`}
   </section>`;
 }
@@ -106,7 +107,7 @@ function smart(e, p) {
   if (!db.prefs.ddx || p.st !== 'cz') return '';
   const c = byId[e.pid], n = nextQuestion(e, skipped[e.id]);
   if (!n || p.b.some(b => b.s === n.s.ix)) return '';
-  return h`<aside class="best"><header><b>Best next question</b><button type="button" class="lk" data-a="skipq" data-k="${n.it.k}">Skip</button></header><p>${fullText(n.s, n.it)}?</p><small>A yes favours ${n.up[0].n} over ${n.up[1].n}.</small><span><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="-1">No</button></span></aside>`;
+  return h`<aside class="best"><header><b>Best next question</b><button type="button" class="lk" data-a="skipq" data-k="${n.it.k}">Skip</button></header><p>${wordsFor(e, n.s.say).split('~')[0].trim()} <q>${n.it.c}</q></p><small>A yes favours ${n.up[0].n} over ${n.up[1].n}.</small><span><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="-1">No</button></span></aside>`;
 }
 
 export function progress(e, i) {

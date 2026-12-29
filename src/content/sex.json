@@ -1,0 +1,5 @@
+{
+ "F": {"chest": ["H58"], "palp": ["H25"], "breath": ["H34"], "pallor": ["H9"], "bleed": ["H4"], "abd": ["H51", "H52", "Hx300"], "edema": ["H10"], "wtloss": ["H16"], "thyroid": ["H16", "H28"], "breast": ["Hx305", "H9", "H24", "H25", "H26", "H27", "H28", "H34", "H36"], "groin": ["H0", "Hx206"], "acuteabd": ["H28", "Hx502"], "syncope": ["H25"], "ascites": ["H9"], "polyuria": ["H23"], "uti": ["H9"], "legswell": ["H22"], "mass": ["H25"], "varicose": ["H16"]},
+ "P": {"pallor": ["H37"], "bleed": ["H30"], "abd": ["H50"], "jaundice": ["H36"], "edema": ["H35"], "thyroid": ["H4"], "breast": ["H29"], "acuteabd": ["H27"], "trauma": ["H9"], "headache": ["H51"], "seizure": ["H22", "Hx29"], "ascites": ["H19", "H26"], "htn": ["H18", "H19", "H20", "H30"], "uti": ["H18"], "legswell": ["H21"], "vomit": ["H20"], "loin": ["H24"], "anal": ["H22"], "mass": ["Hx501"]},
+ "M": {"wtloss": ["H30"], "groin": ["H1", "H6", "H25"], "uti": ["H15", "H16", "Hx21"], "luts": ["Hx22", "H29"], "loin": ["H23"]}
+}

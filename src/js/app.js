@@ -53,7 +53,7 @@ function render(keep) {
     put(foot, h`<nav class="tabs3" aria-label="Main">${[['/', 'ask', 'History'], ['/log', 'log', 'Patients'], ['/study', 'study', 'Study']].map(([u, i, n]) => h`<button type="button" data-a="tab" data-v="${u}" ${path() === u || (u === '/' && name === 'home') ? h`aria-current="page"` : ''}>${icon(i)}<span>${n}</span></button>`)}</nav>`);
     put($('#side'), '');
   }
-  if (!same) { view.scrollTop = 0; if (name === 'case') { view.classList.remove('in'); void view.offsetWidth; view.classList.add('in'); } } else view.scrollTop = sc;
+  if (!same) { view.scrollTop = 0; if (name === 'case') { view.classList.remove('in'); void view.offsetWidth; view.classList.add('in'); } } else { view.classList.remove('in'); view.scrollTop = sc; }
   $$('textarea.grow', view).forEach(grow); arabic(view);
   count.screen(name === 'case' ? 'case-' + {h: 'hist', v: 'vit', x: 'exam', d: 'ddx', n: 'note'}[st] : name);
 }

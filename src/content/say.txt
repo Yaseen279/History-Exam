@@ -87,7 +87,7 @@
 @pallor
 0|How long have you been like this?
 1|How does it affect you? Tired, breathless, dizzy?
-2|Have you lost blood from anywhere? Heavy periods, black stool?
+2|Have you lost blood from anywhere? Black stool? Heavy periods?
 3|What do you usually eat? Any long-lasting diarrhoea?
 4|Any tingling in your feet, or trouble walking?
 5|Any fever, infections, bone pain or bruising?
@@ -171,7 +171,7 @@
 10|What did you take before it started, including herbs and paracetamol?
 11|Has anyone in the family been yellow or had liver disease?
 @hematuria
-0|Could it be from your period, or from beetroot or a medicine?
+0|Could the colour be from beetroot or a medicine? Or from your period?
 1|Is there any pain with it?
 2|Is the blood at the start, all the way through, or at the end?
 3|Are there clots? What colour is it?
@@ -505,7 +505,7 @@
 4|Any confusion or dizziness?
 5|Any pain behind the scrotum, or a weak stream?
 6|Any waves of pain from your side to the groin?
-7|Have you had this before? Are you pregnant or diabetic?
+7|Have you had this before? Do you have diabetes? Are you pregnant?
 @legswell
 0|When did the swelling start?
 1|How much of the leg is swollen?
@@ -573,7 +573,7 @@
 6|Any blood or burning when you pass urine?
 7|Any fever or shivering?
 8|Any vomiting?
-9|Did you collapse? Any pain in the testis, or a missed period?
+9|Did you collapse? Any pain in the testis? Have you missed a period?
 10|Have you had kidney stones before? Do you have two kidneys?
 11|How much do you drink in a day?
 12|Does anyone in the family get kidney stones?

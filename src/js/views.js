@@ -1,5 +1,5 @@
 /* Every screen that is not the interview: home, vitals, exam notice, differential, note, log, study, settings. */
-import {C, byId, rank, fit, mustExclude, redFlags, answer, nextQuestion} from './engine.js';
+import {C, byId, rank, fit, mustExclude, redFlags, answer, nextQuestion, wordsFor} from './engine.js';
 import {h, icon, sheet, raw} from './dom.js';
 import {db, recent, day, status, PREVIEW} from './store.js';
 import {news2, vitalFlags, bmi, map, scoreTotal, scoreText} from './vitals.js';
@@ -82,7 +82,7 @@ export function dxView(e, ui) {
   const n = nextQuestion(e), me = mustExclude(e), left = me.filter(d => !e.x[d.k]);
   return h`<div class="seg wide" role="group" aria-label="View"><button type="button" data-a="dv" data-v="list" aria-pressed="${ui.dv !== 'web'}">Ranked</button><button type="button" data-a="dv" data-v="web" aria-pressed="${ui.dv === 'web'}">Reasoning web</button></div>
   ${ui.dv === 'web' ? web(e, ui.sel) : h`
-  ${n && h`<aside class="best"><header><b>To separate the top two, ask</b></header><p>${n.s.say.split('~')[0]} <q>${n.it.c}</q></p><small>A yes favours ${n.up[0].n} over ${n.up[1].n}.</small><span><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="-1">No</button></span></aside>`}
+  ${n && h`<aside class="best"><header><b>To separate the top two, ask</b></header><p>${wordsFor(e, n.s.say).split('~')[0]} <q>${n.it.c}</q></p><small>A yes favours ${n.up[0].n} over ${n.up[1].n}.</small><span><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="1">Yes</button><button type="button" class="yn" data-a="then" data-k="${n.it.k}" data-v="-1">No</button></span></aside>`}
   <ol class="dx">${r.list.map((x, i) => h`<li class="${x.d.m ? 'm' : ''}"><details ${i === 0 ? raw('open') : ''}><summary><b>${x.d.n}</b><small>${fit(x, top, i)}</small><i><u style="width:${Math.max(2, x.s / top * 100).toFixed(0)}%"></u></i></summary>${x.yes.length > 0 && h`<p><span class="y">For</span> ${x.yes.map(t => t.c.replace(/ \(.*/, '')).join('; ')}</p>`}${x.no.length > 0 && h`<p><span class="n">Against</span> no ${x.no.map(t => t.c.replace(/ \(.*/, '').toLowerCase()).join('; ')}</p>`}${!x.yes.length && !x.no.length && h`<p>Nothing recorded for or against it yet.</p>`}</details></li>`)}</ol>
   ${me.length > 0 && h`<h3>Must not miss</h3><p class="hint">${left.length ? 'Tick each one when you can say how you excluded it.' : 'All excluded.'}</p><div class="ticks">${me.map(d => h`<button type="button" data-a="excl" data-k="${d.k}" aria-pressed="${!!e.x[d.k]}">${icon('check')}<span>${d.n}</span></button>`)}</div>`}
   <h3>First investigations</h3><p class="inv">${c.inv}</p>`}

@@ -71,7 +71,7 @@ export function nextQuestion(e, skip = {}) {
     if (s.kind !== 'H') continue;
     if (s.mode === 'one' && s.items.some(it => answer(e, c, it) === 1)) continue;
     for (const it of s.items) {
-      if (answer(e, c, it) || skip[it.k]) continue;
+      if (answer(e, c, it) || skip[it.k] || !suits(e, it.x)) continue;
       const lead = it.w[top[0].d.k] || 0;
       let score = it.f ? .75 : 0, rival = null, gap = 0;
       for (const o of top.slice(1)) { const g = Math.abs(lead - (it.w[o.d.k] || 0)) * (o.s / top[0].s); score += g; if (g > gap) { gap = g; rival = o; } }
@@ -98,6 +98,19 @@ export function setAnswer(e, c, it, v) {
 }
 /* yes, then no, then clear */
 export const cycle = (s, a) => (s.mode === 'one' ? (a === 1 ? 0 : 1) : a === 0 ? 1 : a === 1 ? -1 : 0);
+
+/* questions that only make sense for some patients: x is F (women), P (could be pregnant), M (men). Not knowing the sex hides nothing. */
+export function suits(e, x) {
+  const s = e.pt.sex, a = parseFloat(e.pt.age);
+  if (!x || !s) return true;
+  return x === 'M' ? s === 'M' : s === 'F' && (x === 'F' || !isFinite(a) || (a >= 10 && a <= 58));
+}
+/* the spoken words, without the sentence that does not fit this patient */
+export function wordsFor(e, t) {
+  if (!e.pt.sex) return t;
+  const o = (t.match(/[^.?!]+[.?!]*/g) || [t]).filter(x => (/period|pregnan|had a baby/i.test(x) ? suits(e, 'P') : /testis|testes/i.test(x) && !/undescended/.test(x) ? suits(e, 'M') : true)).join('').trim();
+  return o || t;
+}
 
 export function rosAllowed(e, k, i) {
   const x = e.pt.sex;

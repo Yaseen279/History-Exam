@@ -157,7 +157,7 @@ function plan(c, der, base, short) {
 export function compile() {
   const P = parseComplaints(text('complaints.txt')), say = parseSay(text('say.txt')), der = json('derived.json');
   const base = {...json('background.json'), SAY: json('say-shared.json')}, meta = json('meta.json');
-  const ups = json('followups.json'), pats = json('patients.json'), demo = json('demographics.json'), errs = [];
+  const ups = json('followups.json'), pats = json('patients.json'), demo = json('demographics.json'), sex = json('sex.json'), errs = [];
   const bad = (...m) => errs.push(m.join(' '));
 
   for (const c of P) {
@@ -179,6 +179,7 @@ export function compile() {
     }
     c.cz.forEach(z => { z.eg = pats[c.id]?.[z.n]; if (!z.eg) bad(c.id, 'cause', z.n, 'has no typical patient'); });
     for (const n in pats[c.id] || {}) if (!c.cz.some(z => z.n === n)) bad(c.id, 'typical patient for unknown cause', n);
+    for (const g in sex) for (const k of sex[g][c.id] || []) { const it = keys[k]?.items.find(i => i.k === k); if (it) it.x = g; else bad(c.id, 'sex.json names unknown question', k); }
     const d = der.by[c.id];
     if (!d) { bad(c.id, 'is missing from derived.json'); continue; }
     for (const ix in d.describe) for (const s of [c.S[ix]]) s.items.forEach(it => { if (d.describe[ix][it.k] != null) it.d = d.describe[ix][it.k]; });
