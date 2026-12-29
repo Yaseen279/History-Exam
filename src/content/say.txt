@@ -1,0 +1,670 @@
+# What the student says out loud, one line per question group.  <complaint>.<section index>|<words>
+# A line starting with ~ is something to do or check, not something to say.
+@chest
+0|Where is the pain? Can you point to it with one finger?
+1|How did it start? Did it come on suddenly?
+2|What does the pain feel like?
+3|Does it go anywhere else?
+4|How long does it last, and when does it come?
+5|Has it changed lately? Is it coming more often or more easily?
+6|What brings it on or makes it worse?
+7|What makes it better?
+8|How bad is it, out of 10?
+9|How far can you walk before it stops you?
+10|When you get the pain, do you notice anything else?
+11|Any weakness, or a cold painful arm or leg, with the pain? Has anyone told you about a problem with your aorta?
+12|Have you had a fever or a cough?
+13|Have you coughed blood, had a swollen leg, or been in bed for a while recently?
+14|Do you get acid in your mouth, or trouble swallowing?
+15|Have you hurt your chest or lifted anything heavy?
+16|Do you ever get sudden panic, or tingling in your fingers?
+17|Do you smoke? Do you have high blood pressure, diabetes or high cholesterol?
+18|Have you ever had heart trouble before?
+19|What medicines do you take?
+@palp
+0|Can you tap out the beat on the table for me?
+1|Does it start and stop suddenly, or slowly?
+2|How long does each attack last?
+3|What sets it off?
+4|What makes it stop?
+5|What else happens during an attack? Have you ever fainted?
+6|Do you feel the heat more than others? Any weight loss?
+7|Have you been tired or pale? Are your periods heavy?
+8|Do you feel panic when it happens?
+9|Have you ever had heart trouble, or been told your heart beats irregularly?
+10|How much coffee, tea or energy drink do you have? Any medicines?
+11|Has anyone young in the family died suddenly, or had a heart rhythm problem?
+@breath
+0|When did the breathlessness start? Was it sudden?
+1|Have you had this before? Are you normal in between?
+2|What can you no longer do because of your breathing?
+3|Can you lie flat? Do you wake up at night short of breath?
+4|What brings it on?
+5|What helps it?
+6|Any swollen ankles, chest pain or palpitations?
+7|Do you wheeze or cough?
+8|Any fever, phlegm, blood, or pain when you breathe in?
+9|Any swollen leg, recent operation or long journey?
+10|Any weakness, droopy eyelids or trouble swallowing?
+11|Are you more tired or pale? Do you have diabetes or kidney trouble?
+12|Does it come with panic, or tingling in your fingers?
+13|Have you ever had asthma, chest or heart problems?
+14|Do you smoke? What work have you done? Any birds or pets?
+15|What medicines or inhalers do you use?
+16|Does anyone in the family have asthma, TB or heart disease?
+@cough
+0|How long have you had the cough?
+1|Is it dry, or do you bring anything up?
+2|When is it worst?
+3|Has the cough changed? What was happening when it began?
+4|What colour is the phlegm? Any blood?
+5|How much do you bring up in a day? Does it smell?
+6|Is it thin, thick or frothy?
+7|Have you had fever, shivering, or pain when you breathe in?
+8|Do you wheeze or get short of breath?
+9|Any night sweats, weight loss or change in your voice?
+10|Is your nose blocked or runny? Do you get heartburn?
+11|Is it worse lying flat? Are your ankles swollen?
+12|Have you had chest problems before?
+13|Do you smoke? Has anyone around you had TB?
+14|What medicines do you take? Any new tablet for blood pressure?
+15|Does anyone in the family have TB, asthma or allergies?
+@hemopt
+0|Was the blood coughed up, or could it have come from your nose, gums or stomach?
+1|How much blood was there? A streak, a teaspoon, a cup?
+2|What did it look like?
+3|Has it happened once, or does it keep coming back?
+4|Do you usually cough up phlegm every day?
+5|Did you injure your chest, or choke on anything?
+6|Any fever or night sweats?
+7|Have you lost weight, or has your voice changed?
+8|Any pain when you breathe in, or a swollen leg?
+9|Do you get breathless, especially lying flat?
+10|Do you bleed or bruise anywhere else?
+11|Have you ever had TB or another chest disease?
+12|Do you smoke? Any contact with TB, or with dogs or sheep?
+13|Do you take anything that thins the blood?
+@pallor
+0|How long have you been like this?
+1|How does it affect you? Tired, breathless, dizzy?
+2|Have you lost blood from anywhere? Heavy periods, black stool?
+3|What do you usually eat? Any long-lasting diarrhoea?
+4|Any tingling in your feet, or trouble walking?
+5|Any fever, infections, bone pain or bruising?
+6|Any weight loss, night sweats or poor appetite?
+7|Have your eyes gone yellow, or your urine dark?
+8|Do you have any long-term illness? Any stomach operation or transfusion?
+9|What medicines do you take?
+10|Does anyone in the family have anaemia or need transfusions?
+@lymph
+0|Where are the lumps? Are there any others?
+1|How long have they been there?
+2|Are they painful?
+3|Have they changed?
+4|Any sore throat, tooth problem or skin infection nearby?
+5|Any fever, drenching night sweats, weight loss or itching?
+6|Any bruising, bleeding or infections?
+7|Any trouble swallowing, hoarse voice, or change in your bowels?
+8|Any cough or breathlessness?
+9|Any rash, joint pain or mouth ulcers?
+10|Any contact with TB, animals or raw milk? Any recent travel?
+11|What medicines do you take?
+12|Do you smoke or drink? Any long-term illness?
+@bleed
+0|Where do you bleed or bruise?
+1|Has this happened since you were a child, or only recently?
+2|What sets it off? Have you had a tooth out or an operation?
+3|~Note who the patient is
+4|Any fever, bone pain, weight loss or new lumps?
+5|Have you had a recent infection, vaccine or childbirth?
+6|Any raised purple rash, tummy pain or joint pain?
+7|Have your eyes gone yellow, or your tummy swollen?
+8|Have you ever had liver disease or cancer?
+9|Do you take any blood thinners, aspirin or new medicines?
+10|Does anyone in the family bleed easily?
+@abd
+0|Where is the pain? Can you show me with one finger?
+1|How did it start?
+2|What is it like? Does it come in waves?
+3|Is it there all the time, or does it come and go?
+4|How bad is it, out of 10?
+5|Has it moved, or does it go anywhere else?
+6|What makes it worse?
+7|What makes it better?
+8|Any fever or shivering?
+9|Any sickness or vomiting? What came up?
+10|When did you last open your bowels or pass wind? Any blood?
+11|Have your eyes gone yellow, or your urine dark?
+12|Any burning, frequency or blood when you pass urine?
+13|When was your last period? Any bleeding or discharge?
+14|Any fainting, chest pain, sweating or great thirst?
+15|Have you ever had an operation or a problem in your tummy?
+16|Do you take painkillers or any other medicines? Do you drink or smoke?
+17|Is anyone else ill? Any travel or bowel disease in the family?
+@bowel
+0|What has changed about your bowels?
+1|When did it change? Was it sudden?
+2|How often do you go? Do you wake at night to go?
+3|What does the stool look like?
+4|Have you seen any blood or mucus?
+5|Any tummy pain or bloating? Does it ease after you go?
+6|Have you lost weight or your appetite?
+7|Do you feel the heat or the cold more than others?
+8|Do you get dizzy when you stand up?
+9|Any mouth ulcers, joint pain, red eye or rash?
+10|Is anyone else ill? Have you travelled?
+11|What do you eat and drink in a day? How active are you?
+12|Have you had diabetes, thyroid trouble or a bowel operation?
+13|What medicines do you take? Any recent antibiotics?
+14|Does anyone in the family have bowel disease or bowel cancer?
+@jaundice
+0|When did you first notice the yellow colour?
+1|Is it getting deeper, or does it come and go?
+2|Any pain with it?
+3|What colour are your urine and stool? Do you itch?
+4|Have you been tired or breathless?
+5|Did you feel unwell or lose your appetite before it?
+6|Any vomiting of blood, black stool, confusion or swelling of the tummy?
+7|Any fever with shivering, weight loss or back pain?
+8|Have you had gallstones, hepatitis or a blood transfusion?
+9|Do you drink alcohol? Any contact with jaundice, injections or tattoos?
+10|What did you take before it started, including herbs and paracetamol?
+11|Has anyone in the family been yellow or had liver disease?
+@hematuria
+0|Could it be from your period, or from beetroot or a medicine?
+1|Is there any pain with it?
+2|Is the blood at the start, all the way through, or at the end?
+3|Are there clots? What colour is it?
+4|Has it happened before? Was there a sore throat or hard exercise first?
+5|Any trouble passing urine?
+6|Any fever, weight loss or lump in your side?
+7|Any swelling of your face or legs?
+8|Do you bleed or bruise anywhere else?
+9|Do you smoke? What work have you done?
+10|Have you had kidney stones or kidney disease?
+11|Do you take any blood thinners?
+12|Does anyone in the family have kidney disease?
+@edema
+0|Where is the swelling?
+1|How quickly did it come?
+2|When is it worst?
+3|Do you get breathless, walking or lying flat?
+4|Have your eyes gone yellow? Any long-lasting diarrhoea?
+5|Is your urine frothy or bloody, or less than usual?
+6|Do you feel the cold? Any weight gain or constipation?
+7|Do you snore, or feel sleepy in the day?
+8|Any swelling after a food or medicine? How is your diet? How much do you move about?
+9|Have you ever had heart, kidney or liver disease?
+10|What medicines do you take?
+11|Do you drink alcohol or smoke?
+12|Does anyone in the family have diabetes, heart or thyroid disease?
+@wtloss
+0|How is your appetite?
+1|How much weight have you lost? Were you trying to?
+2|Over how long?
+3|Are you very thirsty, or passing a lot of urine?
+4|Do you feel hot, shaky or notice your heart racing?
+5|Any trouble swallowing, tummy pain or change in your bowels?
+6|Any cough or blood?
+7|Any fever or night sweats?
+8|Have you found any lumps?
+9|How has your mood been? How do you feel about your weight?
+10|Any dizziness on standing, darker skin or swelling?
+11|Tell me about your diabetes. How well is it controlled?
+12|Have you ever had cancer or any long-term illness?
+13|Any contact with TB, or recent travel?
+14|Do you smoke, drink or use any drugs?
+15|What medicines do you take?
+@thyroid
+0|How long has the lump been there? Is it growing or painful?
+1|Does it affect your swallowing, breathing or voice?
+2|Do you feel hot, shaky or nervous? Any weight loss?
+3|Any trouble with your eyes?
+4|Do you feel cold, tired or slowed down? Any weight gain?
+5|Have you ever had thyroid treatment, or radiation to the neck?
+6|What medicines do you take?
+7|Does anyone in the family have thyroid disease?
+8|Where did you grow up? Do you use iodised salt?
+@dysph
+0|Where does the food stick?
+1|Is it solids, liquids or both? Which came first?
+2|Is it getting worse, or does it come and go?
+3|Is it hard to start the swallow? Do you choke, or does it hurt?
+4|Does food come back up, even hours later?
+5|Have you lost weight? Any black stool or vomiting of blood?
+6|Has your voice changed? Any cough?
+7|Any weakness, double vision or slurred speech?
+8|Do your fingers go white in the cold? Has your skin become tight?
+9|Do you smoke or drink?
+10|Have you had reflux, a stroke, or ever swallowed something harmful?
+11|What medicines do you take?
+@neck
+0|Where exactly is the lump?
+1|~Watch it move: ask them to swallow, then to put out their tongue
+2|When did you first notice it?
+3|Has it changed? Is it painful?
+4|Have you found any other lumps?
+5|Any recent sore throat or tooth problem?
+6|Any change in your voice, trouble swallowing or a mouth ulcer that won't heal?
+7|Any fever, night sweats, weight loss or cough?
+8|Do you feel the heat or cold more than others?
+9|Does it swell up when you eat?
+10|Does it gurgle, or does food come back up?
+11|Do you smoke or drink? Any contact with TB?
+12|Have you ever had cancer, TB or radiation to the neck?
+@breast
+0|~Note the age band
+1|Tell me about the lump. How did you find it, and has it changed?
+2|Is it painful? Does it change with your periods?
+3|Any discharge from the nipple, or change in the nipple or skin?
+4|Any lump in your armpit, bone pain or breathlessness?
+5|When did your periods start? Any children? Do you take hormones?
+6|Have you had a breast lump, biopsy or operation before?
+7|Has anyone in the family had breast or ovarian cancer? At what age?
+8|Do you drink alcohol?
+@groin
+0|~Note who the patient is
+1|Does the lump come and go? What makes it appear?
+2|Is it painful?
+3|Any vomiting, tummy pain or swelling? Are you passing stool and wind?
+4|Do you cough, strain or lift heavy things?
+5|Any sore on your leg or genitals? Any fever or weight loss?
+6|Have both testes always been in the scrotum?
+7|Have you had a hernia repair or groin operation before?
+@prbleed
+0|What colour is the blood?
+1|Is it on the paper, on the stool, or mixed in?
+2|How much blood is there?
+3|Is it painful?
+4|Does anything come down or itch? Do you strain?
+5|Have your bowels changed?
+6|Any weight loss, tiredness, fever or dizziness?
+7|Any vomiting of blood or pain in the upper tummy?
+8|Have you had bowel problems before?
+9|What medicines do you take? Any blood thinners or painkillers?
+10|Does anyone in the family have bowel cancer or polyps?
+11|Is anyone else ill? Any travel?
+@acuteabd
+0|~First: is the patient stable? ABCDE, IV access, fluids, analgesia, nil by mouth
+1|How did the pain start? Was it sudden?
+2|Where is the pain?
+3|Is it there all the time, or does it come in waves?
+4|Has it moved, or does it go anywhere?
+5|What makes it better or worse? Does it hurt to move or cough?
+6|How bad is it, out of 10?
+7|Have you vomited blood or passed black stool?
+8|Any fever?
+9|Any vomiting? When did you last pass stool or wind?
+10|Did you faint? When was your last period?
+11|Do you have an irregular heartbeat or bad circulation?
+12|Have you had any operation, hernia, ulcer or gallstones?
+13|What medicines do you take? When did you last eat or drink?
+@limb
+0|Where in the leg is the pain?
+1|Did it come on suddenly or slowly?
+2|What does it feel like?
+3|When does it come? Does it wake you at night?
+4|What makes it go away?
+5|How far can you walk before it stops you?
+6|Is the leg cold, pale, numb or weak?
+7|Any sores or black patches on your toes?
+8|Any back pain, swelling, or a lump behind the knee?
+9|Do you smoke? Do you have diabetes, high blood pressure or high cholesterol?
+10|Do you have an irregular heartbeat? Any recent heart attack?
+11|Have you had heart, stroke or leg circulation problems before?
+@ulcer
+0|Where is the ulcer?
+1|How long has it been there? Is it changing? Have you had one before?
+2|Is it painful? Does raising the leg help or make it worse?
+3|Do you have varicose veins? Does the leg swell by evening?
+4|Do you get leg pain on walking or at night?
+5|Are your feet numb?
+6|Any fever, joint pain or rash?
+7|Have you had a clot, diabetes or other long-term illness?
+8|Do you smoke?
+@trauma
+0|What happened?
+1|~AMPLE: allergies, medicines, past illness, last meal
+2|Did you pass out? Where does it hurt? Can you feel and move everything?
+@headache
+0|Where is the headache?
+1|How did it start? Was it the worst ever, all at once?
+2|What does it feel like?
+3|How long does it last and when does it come? Is it different from your usual headaches?
+4|What makes it worse?
+5|What makes it better?
+6|How bad is it, out of 10?
+7|Do you see zigzags or lights before it? Does light bother you?
+8|Any fever, stiff neck, rash or drowsiness?
+9|Any vomiting, weakness, fits or change in behaviour?
+10|Is your scalp sore? Does your jaw hurt when you chew? Any loss of vision?
+11|Any red, painful or watering eye?
+12|Is your nose blocked or your face sore?
+13|How many days a month do you take painkillers?
+14|Any head injury, cancer or other illness in the past?
+15|What medicines do you take?
+16|Does anyone in the family have migraine or a brain bleed?
+@dizzy
+0|What do you mean by dizzy? Does the room spin, or do you feel faint?
+1|Did it start suddenly?
+2|How long does each attack last?
+3|What brings it on? Turning in bed? Standing up?
+4|Any ringing, fullness or loss of hearing?
+5|Any double vision, slurred speech, numb face or trouble walking?
+6|Have you vomited?
+7|Any palpitations, chest pain or blackouts?
+8|Are you tired or pale? Is it better after sugar?
+9|Does it come with panic or fast breathing?
+10|Do you have high blood pressure, diabetes or an irregular heartbeat?
+11|Any head injury, ear infection, stroke or falls?
+12|What medicines do you take? Anything new?
+@syncope
+0|What were you doing just before it happened?
+1|Did anything set it off?
+2|Did you have any warning?
+3|Did anyone see it? What did they see?
+4|How did you feel when you woke up?
+5|Any black stool, vomiting of blood or heavy bleeding?
+6|Any swollen leg or recent operation?
+7|Have you fainted before? Any heart trouble, fits or diabetes?
+8|What medicines do you take? Anything new?
+9|Has anyone young in the family died suddenly?
+10|Any great thirst, severe headache, weakness or neck injury before it?
+@seizure
+0|What was happening just before? Any strange smell or feeling?
+1|Did anyone see it? What did they see?
+2|What were you like afterwards?
+3|Any fever, stiff neck or recent illness?
+4|Any worsening headache, cancer or head injury?
+5|Could you be pregnant, or have you just had a baby?
+6|Have you had fits before? Have you missed any tablets?
+7|Do you drink alcohol or use drugs? Have you stopped recently?
+8|Any diabetes, stroke or other illness?
+9|Does anyone in the family have epilepsy?
+@weak
+0|How quickly did the weakness come on?
+1|Which parts are weak?
+2|Has it got better, or does it come and go?
+3|Any trouble with speech, vision or swallowing?
+4|Any numbness or tingling?
+5|Any back pain, or trouble with your bladder or bowels?
+6|Any muscle pain, wasting or twitching?
+7|Any recent diarrhoea or infection? Any headaches or fits?
+8|Do you have high blood pressure, diabetes, an irregular heartbeat, or smoke?
+9|Any other illness in the past?
+10|What medicines do you take?
+@haem
+0|What did the vomit look like? How much blood?
+1|Have you passed black or bloody stool?
+2|What happened before the bleeding?
+3|Did you feel faint when you stood up?
+4|Have your eyes gone yellow, or your tummy swollen?
+5|Any weight loss or trouble swallowing?
+6|Have you had an ulcer or liver disease before?
+7|Do you take painkillers, aspirin or blood thinners?
+8|How much alcohol do you drink?
+@ascites
+0|When did the swelling start? Was it sudden?
+1|How has it changed?
+2|When was your last period? Any constipation or wind?
+3|Have your eyes gone yellow? Any vomiting of blood or black stool?
+4|Any weight loss, or change in your bowels?
+5|Do you get breathless lying flat? Are your ankles swollen?
+6|Is your urine frothy? Are your eyes puffy in the morning?
+7|Any fever or night sweats? Any contact with TB?
+8|Any tummy pain with fever, or confusion?
+9|Have you ever had liver disease, hepatitis or cancer?
+10|How much alcohol do you drink? What medicines do you take?
+@fever
+0|How long have you had the fever?
+1|Does it follow a pattern? Any shivering or night sweats?
+2|Any sore throat, headache or stiff neck?
+3|Any cough or pain when you breathe in?
+4|Any tummy pain or change in your bowels?
+5|Any burning when you pass urine, or pain in your side?
+6|Any rash or joint pain?
+7|Any weight loss, lumps or confusion?
+8|Have you travelled? Any raw milk, animals, TB or sick contacts?
+9|Any heart valve problem, recent operation or long-term illness?
+10|Have you started any new medicine?
+@polyuria
+0|How much urine do you pass each time?
+1|Do you get up at night? Did it start suddenly?
+2|How thirsty are you? What do you drink?
+3|Have you lost weight? Any tiredness or blurred vision?
+4|Any vomiting, tummy pain or drowsiness?
+5|Any bone pain, constipation or kidney stones?
+6|Any burning, or trouble starting to pass urine?
+7|Do you have diabetes, kidney disease or any head injury?
+8|What medicines do you take?
+9|Does anyone in the family have diabetes?
+@htn
+0|How was the high blood pressure found?
+1|Any bad headache, chest pain, breathlessness or loss of vision?
+2|Any blood or froth in your urine?
+3|Any attacks of headache and sweating? Any weakness or weight gain?
+4|Do you snore, or feel sleepy in the day?
+5|Do your legs hurt when you walk?
+6|Could you be pregnant? Any swelling or flashing lights?
+7|Does it run in the family? How much salt do you eat? Do you smoke?
+8|What medicines do you take? Do you ever miss them?
+9|Have you ever had heart trouble or a stroke?
+@joint
+0|Which joints are affected?
+1|How did it start?
+2|Are the joints red, hot or swollen? Do they lock?
+3|When is it worst? How long are you stiff in the morning?
+4|What brings it on?
+5|Can you move it, or put weight on it?
+6|Any fever? Any recent injection or operation on the joint?
+7|Any recent diarrhoea, burning urine, red eye or viral illness?
+8|Any skin rash, nail changes or mouth ulcers?
+9|Any tiredness or weight loss?
+10|Have you had joint problems or an injury before?
+11|What medicines do you take?
+12|Does anyone in the family have arthritis, gout or psoriasis?
+13|Do you eat a lot of red meat or seafood?
+@backpain
+0|Where in your back is the pain?
+1|How did it start?
+2|What does it feel like?
+3|Does it go down your leg or around the front?
+4|When is it worst? Does it wake you at night?
+5|What makes it better or worse?
+6|How bad is it, out of 10?
+7|Any numbness around your back passage? Any trouble passing urine, or weak legs?
+8|Any past cancer, weight loss, fever or TB?
+9|Any blood in your urine, or tummy pain?
+10|Any weak bones, steroids or other illness?
+11|What is your job? Do you lift heavy things?
+@rash
+0|Where did the rash start?
+1|How quickly did it come?
+2|What is it like? Does it itch or hurt?
+3|Did anything happen before it? Any new medicine or food?
+4|Any fever, sore mouth or eyes, or peeling skin?
+5|Any joint pain, tummy pain or blood in your urine?
+6|Is anyone else at home itchy or ill?
+7|Have you had skin problems, asthma or hay fever before?
+8|Have you taken any new medicine in the last 3 weeks?
+9|Any new soap, cream or something at work?
+@aki
+0|How much urine have you passed?
+1|What does the urine look like?
+2|Have you been vomiting, bleeding, or not drinking?
+3|Any fever or shivering? ~Check for low blood pressure
+4|Any recent sore throat, rash, swelling or a long time lying on the floor?
+5|Any trouble passing urine, or pain in your side?
+6|What medicines do you take? Any recent scan with dye?
+7|Have you had kidney, heart or liver disease before?
+@uti
+0|Where do you feel the burning?
+1|How often are you going? Any blood or smell?
+2|Any discharge?
+3|Any fever, shivering or pain in your side?
+4|Any confusion or dizziness?
+5|Any pain behind the scrotum, or a weak stream?
+6|Any waves of pain from your side to the groin?
+7|Have you had this before? Are you pregnant or diabetic?
+@legswell
+0|When did the swelling start?
+1|How much of the leg is swollen?
+2|Is it painful, hot or red?
+3|Any fever or break in the skin?
+4|Any breathlessness, chest pain or blood when you cough?
+5|Any weight loss or bowel symptoms?
+6|Any recent operation, long journey or time in bed? Ever had a clot?
+7|Any vein, knee or skin problem before?
+@confusion
+0|~Ask a relative: when did it start?
+1|~Ask a relative: does it come and go? Are they drowsy?
+2|~Ask a relative: what are they normally like?
+3|Any fever, cough or burning urine?
+4|Any new medicine, constipation or recent operation?
+5|Any weakness, headache, fit or fall?
+6|Do they have diabetes? Any missed meal or insulin?
+7|Any lung disease or breathlessness?
+8|Any liver or kidney disease?
+9|How has their mood been? Do they hear or see things?
+10|How much do they drink? Have they stopped recently?
+11|Are they thirsty or constipated? Do they take water tablets?
+12|What other illnesses do they have?
+13|What medicines do they take?
+@vomit
+0|When did the vomiting start?
+1|What comes up? What colour is it?
+2|When does it happen?
+3|Does vomiting ease the pain?
+4|Any fever? Is anyone else ill?
+5|Any diarrhoea or tummy pain? Are you passing stool and wind?
+6|Any headache, stiff neck or spinning?
+7|Are you very thirsty, or passing a lot of urine?
+8|When was your last period?
+9|Any chest pain or sweating?
+10|Have you had an operation, diabetes, ulcer or gallstones?
+11|What medicines do you take? Do you drink alcohol?
+@scrotum
+0|When did it start? Was it sudden?
+1|What did you notice first: pain or a lump?
+2|Which side?
+3|Did it wake you? Has it happened before?
+4|Any vomiting, fever or burning urine?
+5|Any back pain, cough or weight loss?
+6|~Note the age
+7|Was a testis ever undescended? Any new partner or recent catheter?
+@luts
+0|What happens when you try to pass urine? Is the stream weak?
+1|How often do you go? Do you get up at night?
+2|Can you pass urine now?
+3|Any burning or fever?
+4|Any blood, weight loss or bone pain?
+5|Any back pain, weak legs or numbness around your back passage?
+6|Are you constipated?
+7|Have you had a catheter, prostate treatment, diabetes or a nerve problem?
+8|What medicines do you take?
+9|Has anyone in the family had prostate cancer?
+@loin
+0|Where is the pain?
+1|How did it start?
+2|What is it like? Does it come in waves?
+3|Does it go anywhere else?
+4|Can you lie still? What makes it worse?
+5|How bad is it, out of 10?
+6|Any blood or burning when you pass urine?
+7|Any fever or shivering?
+8|Any vomiting?
+9|Did you collapse? Any pain in the testis, or a missed period?
+10|Have you had kidney stones before? Do you have two kidneys?
+11|How much do you drink in a day?
+12|Does anyone in the family get kidney stones?
+@anal
+0|How did it start?
+1|What does the pain feel like?
+2|When does it hurt? How long does it last?
+3|Does anything come down when you strain? Does it go back?
+4|Any bleeding, discharge or itching?
+5|Any fever, weight loss or change in your bowels?
+6|Have you had an abscess, bowel disease or constipation before?
+@obstr
+0|What is the pain like?
+1|When did the vomiting start? What colour is it?
+2|Is your tummy swollen?
+3|When did you last pass stool or wind?
+4|What was happening before this? Any lump in the groin?
+5|Any fever?
+6|Have you had any operation or hernia?
+7|What medicines do you take?
+8|~Check the blood results and for sepsis
+@mass
+0|Where is the lump?
+1|How did you find it? Has it changed?
+2|Any weight loss, poor appetite or change in your bowels?
+3|Have your eyes gone yellow? Any fever, sweats or other lumps?
+4|Any blood in your urine or pain in your side?
+5|When was your last period? Any pain or bloating?
+6|Any back pain or hip pain?
+7|Have you had liver, pancreas or bowel disease before?
+8|Does anyone in the family have bowel cancer or kidney disease?
+@varicose
+0|Where are the veins?
+1|How do they bother you?
+2|Any sudden painful red cord along a vein?
+3|Any skin colour change, eczema, ulcer or swelling?
+4|Does your leg hurt when you walk, or at night?
+5|Do they run in the family? Do you stand all day? Ever had a clot?
+@skinlump
+0|Where is the lump?
+1|When did you first notice it?
+2|How did you find it?
+3|How does it bother you?
+4|Has it changed in size or colour?
+5|Does it ever go away?
+6|Have you had any others?
+7|Did anything cause it? An injury or infection?
+8|Are you in the sun a lot? Has anyone in the family had skin cancer?
+@dyspep
+0|Where is the pain?
+1|How did it start?
+2|What does it feel like?
+3|Does it go anywhere else?
+4|When does it come? Before or after food?
+5|What makes it worse?
+6|What makes it better?
+7|Do you get acid in your mouth?
+8|Do you feel full quickly, or bloated?
+9|Any trouble swallowing, weight loss, vomiting or black stool?
+10|Do you sweat with the pain?
+11|Do you take painkillers or aspirin? Do you smoke or drink?
+12|Have you had an ulcer or gallstones before?
+13|Has anyone in the family had stomach cancer or ulcers?
+14|~Ask about water and housing
+@postop
+0|~How many days since the operation?
+1|~What operation was it?
+2|Any cough or breathlessness? Can you take a deep breath?
+3|Are you passing urine? Does it burn?
+4|Any pain or swelling in your calf?
+5|How is the wound? Any pain, discharge or bleeding?
+6|Any rash or tingling? Is the drip site sore?
+7|Is your tummy swollen or more painful? Are you passing wind?
+8|~Note what slows healing or raises the clot risk
+@drain
+0|~Before you look: operation, date, purpose, number of drains
+1|Any pain or leaking around the drain? Any fever?
+@other
+0|When and how did it start?
+1|Has it changed since? Does it come and go?
+2|How does it affect your day?
+3|What do you think it is? What worries you most?
+4|Any weight loss, fever, bleeding, chest pain, collapse or weakness?
+@genhx
+0|What is your full name, and what would you like me to call you?
+1|What brought you to hospital, in your own words?
+2|When were you last completely well? Tell me what happened from there.
+3|What illnesses have you had?
+4|Have you had any operations or procedures?
+5|What medicines do you take, with or without a prescription?
+6|Are you allergic to anything? What happened?
+7|Are your parents, brothers and sisters well? Any illness that runs in the family?
+8|Tell me about home. Do you smoke or drink?
+9|What work do you do, or did you do?
