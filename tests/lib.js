@@ -8,7 +8,7 @@ let old; const oldApp = () => (old ||= execFileSync('git', ['show', OLD_COMMIT +
 function playwright() { for (const p of ['playwright', '/opt/node22/lib/node_modules/playwright']) { try { return require(p); } catch { /* next */ } } throw new Error('playwright not found'); }
 function chrome() { if (process.env.CHROME) return process.env.CHROME; const b = '/opt/pw-browsers'; try { for (const d of fs.readdirSync(b).sort().reverse()) for (const s of ['chrome-linux64/chrome', 'chrome-linux/chrome']) { const f = path.join(b, d, s); if (fs.existsSync(f)) return f; } } catch { /* use the default */ } }
 /* files: extra or replaced paths, as {'/x.html': 'text' | () => 'text' | null for 404} */
-function serve(files = {}, dir = 'next') {
+function serve(files = {}, dir = process.env.DIR || 'next') {
   const type = {'.html': 'text/html', '.js': 'application/javascript', '.json': 'application/json', '.png': 'image/png', '.webmanifest': 'application/manifest+json'};
   const srv = http.createServer((q, r) => {
     let u = decodeURIComponent(q.url.split('?')[0]); if (u.endsWith('/')) u += 'index.html';
