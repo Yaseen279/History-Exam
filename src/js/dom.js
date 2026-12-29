@@ -5,7 +5,7 @@ class Raw { constructor(s) { this.s = s; } toString() { return this.s; } }
 export const raw = s => new Raw(String(s));
 const out = v => (v == null || v === false || v === true ? '' : Array.isArray(v) ? v.map(out).join('') : v instanceof Raw ? v.s : esc(v));
 /* every value placed in a template is escaped unless it is itself a template */
-export const h = (s, ...v) => new Raw(s.reduce((a, x, i) => a + x + (i < v.length ? out(v[i]) : ''), ''));
+export const h = (s, ...v) => new Raw(s.reduce((a, x, i) => a + x + (i < v.length ? (typeof v[i] === 'boolean' && x.endsWith('="') ? v[i] : out(v[i])) : ''), ''));
 export const $ = (q, el = document) => el.querySelector(q);
 export const $$ = (q, el = document) => [...el.querySelectorAll(q)];
 export const put = (el, t) => { el.innerHTML = String(t); };
