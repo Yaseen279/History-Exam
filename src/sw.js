@@ -2,7 +2,9 @@
    The page is fetched fresh when there is internet and falls back to the saved copy after 3 seconds or when offline. */
 const V = 'bhe-__HASH__', CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './legacy.json'];
 const scope = new URL(self.registration.scope).pathname;
-self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CORE.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())));
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(CORE.map(u => new Request(u, {cache: 'reload'}))))); });
+/* browsers sometimes lose that first request to take over, so the page repeats it while this version is still waiting */
+self.addEventListener('message', e => { if (e.data === 'take over') e.waitUntil(self.skipWaiting()); });
 self.addEventListener('activate', e => e.waitUntil((async () => {
   /* only this app's own old caches: the preview (bhe-next-…) and the live app (bhe-…) live side by side */
   const mine = k => k.startsWith('bhe-') && k.startsWith('bhe-next-') === V.startsWith('bhe-next-');

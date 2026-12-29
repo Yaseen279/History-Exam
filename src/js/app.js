@@ -191,7 +191,9 @@ async function worker() {
   try {
     const had = !!navigator.serviceWorker.controller, r = await navigator.serviceWorker.register('./sw.js');
     r.addEventListener('updatefound', () => { const w = r.installing; w?.addEventListener('statechange', () => { if (w.state === 'activated' && had) toast('A new version is ready', 'Reload', () => { S.flush(); location.reload(); }); }); });
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); });
+    const nudge = () => r.waiting?.postMessage('take over');
+    nudge(); setInterval(nudge, 2000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) { nudge(); r.update().catch(() => {}); } });
   } catch { /* private mode */ }
 }
 

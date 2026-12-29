@@ -99,18 +99,14 @@
    "interp": [
     [
      0,
-     "Low probability (under 2). Consider PERC or D-dimer."
+     "PE unlikely (4 or less). D-dimer first, and scan only if it is raised."
     ],
     [
-     2,
-     "Moderate probability (2 to 6). D-dimer or CTPA."
-    ],
-    [
-     7,
-     "High probability (over 6). CTPA, and treat while awaiting if delay."
+     4.5,
+     "PE likely (over 4). CTPA, and treat while waiting if there is any delay."
     ]
    ],
-   "note": "Two-tier version: 4 or less = PE unlikely, over 4 = PE likely."
+   "note": "Three-level version: under 2 low, 2 to 6 moderate, over 6 high. Do not rely on it in pregnancy."
   },
   {
    "id": "curb",
@@ -416,7 +412,8 @@
      2,
      "2 or more: anticoagulation usually recommended (in a woman, a score of 2 from sex plus one other factor is borderline: consider it). Check bleeding risk (HAS-BLED)."
     ]
-   ]
+   ],
+   "note": "The 2024 European guideline leaves out sex (CHA₂DS₂-VA): 1 consider, 2 or more give an anticoagulant."
   },
   {
    "id": "gcs",
@@ -1032,7 +1029,7 @@
      "Parkland",
      "Fluid for burns",
      "4 mL x weight (kg) x percent burned. Give half in the first 8 hours from the time of the burn, and half over the next 16.",
-     "Crystalloid. Adjust to urine output."
+     "Crystalloid. Adjust to urine output. ATLS now starts adults at 2 mL, so follow your unit."
     ]
    ]
   ],
@@ -1518,7 +1515,7 @@
      "Wernicke’s triad",
      "Thiamine deficiency",
      "Confusion, ataxia, ophthalmoplegia.",
-     "Give thiamine before glucose in an alcohol-dependent patient."
+     "Give thiamine at once. If the sugar is low, give glucose straight away and do not wait for the thiamine."
     ],
     [
      "Whipple’s triad",

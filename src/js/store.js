@@ -38,7 +38,8 @@ export async function load() {
     try {
       const o = JSON.parse(raw), b = blank();
       Object.assign(db, b, o, {prefs: {...b.prefs, ...o.prefs}, seen: {...b.seen, ...o.seen}});
-      db.encs = (Array.isArray(o.encs) ? o.encs : []).filter(e => e && e.id).map(tidy);
+      db.encs = (await adopt((Array.isArray(o.encs) ? o.encs : []).filter(e => e && e.id).map(e => ({...e, f: e.f || {}})), o.cv || 6));
+      if (o.cv !== CONTENT_VERSION) { db.cv = CONTENT_VERSION; saveNow(); }
       return;
     } catch { try { localStorage.setItem(KEY + '.damaged', raw); } catch { /* full */ } status.problem = 'Your saved data could not be read. A copy was kept.'; }
   }

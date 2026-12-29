@@ -15,7 +15,8 @@
   "Urine": "A young woman with burning on passing urine and frequency, then fever with rigors and loin pain.",
   "Skin and joints": "A young woman with weeks of low fever, painful joints, mouth ulcers and a rash on the face after sun.",
   "Sepsis": "An older patient with diabetes: fever with rigors, now confused and dizzy on standing, with a fast pulse.",
-  "Not infection": "Weeks of fever, night sweats, weight loss, itch and painless lumps in the neck. Or a fever that began 1 to 2 weeks after a new drug."
+  "Not infection": "Weeks of fever, night sweats, weight loss, itch and painless lumps in the neck. Or a fever that began 1 to 2 weeks after a new drug.",
+  "Bleeding fever (Crimean-Congo)": "A butcher with sudden high fever and muscle pain, then bruises and bleeding gums on day 4."
  },
  "palp": {
   "Rhythm": "A 72-year-old with high blood pressure: a few days of an irregular, fast heartbeat, breathless on the stairs, no clear trigger. Or a 25-year-old woman: a fast, regular racing that starts and stops like a switch and goes off when she holds her breath and strains.",
@@ -165,7 +166,8 @@
   "Inflammation": "A 20-year-old with central abdominal pain that moved to the right iliac fossa over a day, off food, slight fever (appendicitis). Or a 45-year-old overweight woman with constant right upper quadrant pain after a fatty meal, fever and pain to the right shoulder (cholecystitis). Or a heavy drinker with severe epigastric pain going through to the back, better leaning forward, and vomiting (pancreatitis).",
   "Obstruction": "A 70-year-old who had a hysterectomy years ago: colicky central pain, vomiting, swollen abdomen and no stool or wind for two days. Or an elderly constipated nursing-home resident with a hugely distended abdomen (sigmoid volvulus).",
   "Bleeding and pelvis": "A 72-year-old hypertensive smoker who suddenly gets severe back and abdominal pain and collapses (leaking aortic aneurysm). Or a 28-year-old woman with a missed period, one-sided lower abdominal pain, slight vaginal bleeding and fainting (ruptured ectopic pregnancy).",
-  "Ischaemia": "A 75-year-old with atrial fibrillation and vascular disease: sudden severe central abdominal pain far worse than the soft, barely tender abdomen suggests."
+  "Ischaemia": "A 75-year-old with atrial fibrillation and vascular disease: sudden severe central abdominal pain far worse than the soft, barely tender abdomen suggests.",
+  "Outside the abdomen": "A 62-year-old man with diabetes: upper abdominal pain and sweating, but a soft abdomen. The ECG shows an inferior heart attack."
  },
  "limb": {
   "Arteries": "A 65-year-old smoker with diabetes: cramping calf pain after walking 100 metres, gone after standing still for a few minutes (claudication); later pain in the toes at night eased by hanging the foot over the bed. Or a 78-year-old with atrial fibrillation whose leg suddenly becomes pale, cold, numb and painful (acute embolus).",
@@ -178,7 +180,8 @@
   "Arteries": "A 75-year-old smoker with claudication: a small, punched-out, very painful ulcer on the toes or shin, worse at night and when the leg is raised, on a cold, hairless foot.",
   "Nerves and pressure": "A 60-year-old with long-standing diabetes and numb feet: a painless deep ulcer under the ball of the foot over a callus. Or a bed-bound patient after a stroke with a sore over the sacrum or heel.",
   "Cancer": "A 75-year-old with a venous ulcer present for over 20 years that has started to grow, with a raised, rolled edge and bleeding (Marjolin's ulcer).",
-  "Systemic": "A 35-year-old with ulcerative colitis or rheumatoid arthritis: a small pustule on the shin that broke down quickly into a very painful ulcer with a purple, undermined edge (pyoderma gangrenosum). Or a young person with sickle cell disease and a painful ankle ulcer."
+  "Systemic": "A 35-year-old with ulcerative colitis or rheumatoid arthritis: a small pustule on the shin that broke down quickly into a very painful ulcer with a purple, undermined edge (pyoderma gangrenosum). Or a young person with sickle cell disease and a painful ankle ulcer.",
+  "Infection (leishmaniasis)": "A painless crusted sore on the forearm for three months that began as a small red bump. A brother at home has one too."
  },
  "trauma": {
   "A: Airway": "A man rescued from a house fire with soot around the mouth, singed nostril hairs and a hoarse voice. Or a motorcyclist with a smashed face, gurgling and snoring breathing.",
@@ -192,7 +195,8 @@
   "Infection": "A 19-year-old student with a day of fever, headache, neck stiffness and dislike of light, now drowsy with a rash that does not fade under a glass.",
   "Pressure": "A 60-year-old with past breast cancer: a headache over weeks, worse on waking and with coughing or lying flat, with early morning vomiting and new weakness or personality change.",
   "Arteries": "A 72-year-old woman with a new headache over the temples, a tender scalp when combing her hair, pain in the jaw on chewing, aching shoulders, and a recent episode of blurred vision.",
-  "Eye and sinus": "A long-sighted 65-year-old woman with a sudden painful red eye, blurred vision, halos around lights and vomiting after going into a dark room (acute glaucoma). Or someone after a cold with facial pain and pressure over the forehead, worse bending forward, with thick nasal discharge (sinusitis)."
+  "Eye and sinus": "A long-sighted 65-year-old woman with a sudden painful red eye, blurred vision, halos around lights and vomiting after going into a dark room (acute glaucoma). Or someone after a cold with facial pain and pressure over the forehead, worse bending forward, with thick nasal discharge (sinusitis).",
+  "Poisoning (carbon monoxide)": "Three people in one house wake with headache and nausea after a cold night with a kerosene heater and the windows shut."
  },
  "dizzy": {
   "Ear": "A 60-year-old woman whose room spins for 20 seconds whenever she turns over in bed or looks up (BPPV). Or a 40-year-old a week after a cold with constant spinning and vomiting for days but normal hearing (vestibular neuritis). Or a 45-year-old with attacks of spinning for hours with ringing, fullness and fluctuating hearing loss in one ear (Meniere's).",
@@ -237,7 +241,8 @@
   "Heart": "A 75-year-old with known heart failure who is breathless lying flat, with swollen ankles and a swollen abdomen.",
   "Kidney": "A 20-year-old with puffy eyes in the morning, frothy urine and swelling of the legs and abdomen (nephrotic syndrome).",
   "TB": "A young person in contact with a TB patient, with weeks of fever, night sweats, weight loss and a swollen, slightly tender abdomen.",
-  "The other F's": "A young woman with a missed period and a swelling abdomen (pregnancy). Or a 40-year-old with bloating, wind and constipation that comes and goes. Or a woman with a slowly enlarging, painless swelling arising from the pelvis (ovarian cyst or fibroid)."
+  "The other F's": "A young woman with a missed period and a swelling abdomen (pregnancy). Or a 40-year-old with bloating, wind and constipation that comes and goes. Or a woman with a slowly enlarging, painless swelling arising from the pelvis (ovarian cyst or fibroid).",
+  "Blocked bowel": "A swollen, cramping abdomen with vomiting and no stool or wind for two days, in someone with an old operation scar."
  },
  "polyuria": {
   "Sugar": "An overweight 50-year-old with a family history of diabetes: months of thirst, passing a lot of urine, tiredness, blurred vision and recurrent thrush. Or a slim 15-year-old with weeks of thirst and weight loss, now vomiting, with abdominal pain and deep, fast breathing (DKA).",
@@ -316,7 +321,8 @@
   "Metabolic": "A 17-year-old who has been thirsty and passing a lot of urine for a week, now vomiting with abdominal pain and deep, sighing breathing (diabetic ketoacidosis).",
   "Pregnancy": "A 27-year-old with a missed period, tender breasts and nausea worst in the mornings, starting around six weeks.",
   "Drugs and alcohol": "A 65-year-old with persistent nausea after starting chemotherapy or morphine. Or an elderly woman on digoxin with nausea, poor appetite and yellow-tinged vision (digoxin toxicity).",
-  "Heart": "A 68-year-old diabetic smoker with sudden nausea and vomiting, sweating and a heavy discomfort in the lower chest or upper abdomen (inferior heart attack)."
+  "Heart": "A 68-year-old diabetic smoker with sudden nausea and vomiting, sweating and a heavy discomfort in the lower chest or upper abdomen (inferior heart attack).",
+  "Appendix": "A 19-year-old whose pain began around the navel, moved to the lower right side by evening, then vomited twice."
  },
  "scrotum": {
   "Twist": "A 14-year-old boy woken from sleep by sudden severe pain in one testis, with vomiting; a brief similar episode settled a month ago (testicular torsion). Or a 10-year-old with milder pain at the top of the testis and a small blue dot visible through the skin (torsion of the appendix testis).",
@@ -397,6 +403,7 @@
   "Walking (clots)": "A 58-year-old with cancer, immobile after bowel surgery and without heparin injections: a swollen, painful calf on day 5, then sudden breathlessness and pleuritic chest pain.",
   "Wound and bleeding": "An obese diabetic on day 6 after emergency bowel surgery with a red, hot, swollen wound discharging pus. Or a patient who becomes dizzy and pale a few hours after surgery as the drain fills with blood (reactionary haemorrhage).",
   "Wonder drugs and lines": "A patient who develops a rash, fever and wheeze during a blood transfusion. Or a woman the day after a total thyroidectomy with tingling around the mouth and cramps in her hands (low calcium).",
-  "Inside the abdomen": "A 60-year-old on day 5 after bowel surgery with an anastomosis: worsening abdominal pain, fever, a fast pulse and rigors (anastomotic leak). Or a patient after bowel surgery with distension, vomiting and no wind but little pain (paralytic ileus)."
+  "Inside the abdomen": "A 60-year-old on day 5 after bowel surgery with an anastomosis: worsening abdominal pain, fever, a fast pulse and rigors (anastomotic leak). Or a patient after bowel surgery with distension, vomiting and no wind but little pain (paralytic ileus).",
+  "Heart": "A 70-year-old the day after a hip operation: chest tightness and sweating, or only breathless and unwell with no pain at all."
  }
 }

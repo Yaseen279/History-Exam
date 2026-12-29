@@ -1,5 +1,7 @@
 /* Answers saved by older versions of the content are re-keyed here. The tables are large and rarely needed, so they load on demand. */
-export const CONTENT_VERSION = 6;
+export const CONTENT_VERSION = 7;
+/* these answers now cover more than they did: an old yes is still true, an old no may not be, so it goes back to not asked */
+const WIDER = ['htn.H1', 'htn.H18', 'joint.H14', 'rash.H32', 'headache.H6'];
 
 export function migrate(list, from, T) {
   const each = (f, fn) => { const o = {}; for (const k in f) fn(o, k, f[k]); return o; };
@@ -46,6 +48,7 @@ export function migrate(list, from, T) {
       const to = {5: 7, 6: 8, 7: 9, 8: 5, 9: 6};
       e.ot = each(e.ot, (o, k, v) => { const m = k.match(/^genhx_H(\d+)$/); o[m && to[m[1]] != null ? 'genhx_H' + to[m[1]] : k] = v; });
     }
+    if (from < 7) for (const k of WIDER) if (f[k] === -1) delete f[k];
     e.f = f;
   }
   return list;

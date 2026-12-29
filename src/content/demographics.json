@@ -1198,6 +1198,55 @@
   "mass.preg": {
    "sex": "F",
    "a": "REPRO"
+  },
+  "abd.tor": {
+   "a": [
+    [
+     25,
+     2
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     999,
+     0.3
+    ]
+   ],
+   "sex": "M"
+  },
+  "abd.mes": {
+   "a": "OLD"
+  },
+  "breath.acs": {
+   "a": "OLD"
+  },
+  "scrotum.fg": {
+   "sex": "M",
+   "a": "OLD"
+  },
+  "dyspep.pcan": {
+   "a": "CA"
+  },
+  "postop.mi": {
+   "a": "OLD"
+  },
+  "vomit.app": {
+   "a": [
+    [
+     40,
+     1.3
+    ],
+    [
+     65,
+     0.8
+    ],
+    [
+     999,
+     0.6
+    ]
+   ]
   }
  }
 }

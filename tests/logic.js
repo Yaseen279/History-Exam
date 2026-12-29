@@ -36,9 +36,11 @@ const {launch, serve, reporter, oldApp, ROOT} = require('./lib'), path = require
       for (const g of ['gen', 'cvs', 'res', 'git', 'gu', 'cns', 'msk', 'men', 'end', 'hae', 'muc']) for (let i = 0; i < 17; i++) if (rnd() < .3) f['ros.' + g + i] = rnd() < .5 ? 1 : -1;
       for (let i = 0; i < 10; i++) if (rnd() < .5) ot[c.id + '_H' + i] = 't' + i;
       const mk = () => ({id: 'q', pid: c.id, f: {...f}, ot: {...ot}, seq: Object.keys(f).filter(k => f[k] === 1), pt: {}, tx: {hpc: 'said', exn: ''}});
-      const a = mk(), d = mk(); OLD.migEncs([a], from); L.migrate([d], from, T);
+      const a = mk(), d = mk(); OLD.migEncs([a], from); L.migrate([d], from, T); ['htn.H1', 'htn.H18', 'joint.H14', 'rash.H32', 'headache.H6'].forEach(k => a.f[k] === -1 && delete a.f[k]);
       const sort = o => JSON.stringify(Object.entries(o).sort()); if (sort(a.f) !== sort(d.f) || sort(a.ot) !== sort(d.ot) || JSON.stringify(a.seq) !== JSON.stringify(d.seq) || (a.tx.hpc || '').trim() !== d.tx.hpc.trim() || (a.tx.exn || '').trim() !== d.tx.exn.trim()) out.mig.push(from + ':' + c.id);
     }
+    // an answer whose meaning was widened later keeps its yes and loses its no
+    { const e = v => [{id: 'w', pid: 'joint', f: {'joint.H14': v, 'joint.H10': -1}, pt: {}, tx: {}}]; if (L.migrate(e(-1), 6, T)[0].f['joint.H14'] !== undefined || L.migrate(e(1), 6, T)[0].f['joint.H14'] !== 1 || L.migrate(e(-1), 6, T)[0].f['joint.H10'] !== -1 || L.migrate(e(-1), 7, T)[0].f['joint.H14'] !== -1) out.mig.push('widened answers'); }
     // 5. scores
     out.score = OLD.SCORES.filter(x => !x.special).filter(x => { const n = E.C.ref.SCORES.find(y => y.id === x.id); for (let k = 0; k < 40; k++) { const v = {}; x.items.forEach((it, i) => v[i] = Math.floor(rnd() * it[1].length)); if (OLD.scoreTotal(x, v) !== V.scoreTotal(n, v)) return true; } return false; }).map(x => x.id);
     // 6. every note for every complaint is readable: no leftovers

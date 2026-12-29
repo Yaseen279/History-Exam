@@ -180,6 +180,8 @@ export function compile() {
     c.cz.forEach(z => { z.eg = pats[c.id]?.[z.n]; if (!z.eg) bad(c.id, 'cause', z.n, 'has no typical patient'); });
     for (const n in pats[c.id] || {}) if (!c.cz.some(z => z.n === n)) bad(c.id, 'typical patient for unknown cause', n);
     for (const g in sex) for (const k of sex[g][c.id] || []) { const it = keys[k]?.items.find(i => i.k === k); if (it) it.x = g; else bad(c.id, 'sex.json names unknown question', k); }
+    /* a dangerous diagnosis must be reachable by asking alone. Trauma is left out: its primary survey is an examination. */
+    if (c.id !== 'trauma') for (const x of c.dd) if (x.m && !c.S.some(s => s.kind === 'H' && s.items.some(i => i.w[x.k] >= 2))) bad(c.id, x.n, 'must not be missed, but no question clearly points to it');
     const d = der.by[c.id];
     if (!d) { bad(c.id, 'is missing from derived.json'); continue; }
     for (const ix in d.describe) for (const s of [c.S[ix]]) s.items.forEach(it => { if (d.describe[ix][it.k] != null) it.d = d.describe[ix][it.k]; });

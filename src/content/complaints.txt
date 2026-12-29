@@ -1,6 +1,6 @@
 @chest|Chest pain|Cardiovascular|Medicine
 SC heart,wells
-I 12-lead ECG within 10 min; hs-troponin (0/1 h or 0/3 h); CXR; FBC, U&E, glucose, lipids; D-dimer only if Wells says PE unlikely; echo; CT aortogram if dissection suspected
+I 12-lead ECG within 10 min; hs-troponin (0/1 h or 0/2 h, or 0/3 h); CXR; FBC, U&E, glucose, lipids; Wells score for PE: CTPA if likely, D-dimer if unlikely; echo; urgent CT aortogram if dissection suspected; suspected tension pneumothorax: treat, do not wait for imaging
 D acs|ACS (unstable angina / MI)|!|1.5
 D ang|Stable angina||1
 D pe|Pulmonary embolism|!|0.8
@@ -11,11 +11,12 @@ D pneu|Pneumonia / pleurisy||0.8
 D gerd|GORD / oesophageal spasm||1.2
 D msk|Musculoskeletal / costochondritis||1.2
 D anx|Anxiety / panic||0.6
+D boer|Oesophageal rupture (Boerhaave)|!|0.05
 Y Heart|acs,ang,peri|Heart
 Y Aorta|dis|Aorta
 Y Lungs|pneu,ptx|Lungs
 Y Clot|pe|Clot (PE)
-Y Gut|gerd|Gut
+Y Gut|gerd,boer|Gut
 Y Chest wall|msk|Chest wall
 Y Mind|anx|Mind
 R Hands -> Pulses -> Blood pressure (both arms) -> Face and eyes -> Neck (JVP, carotids) -> Precordium (look, feel, listen from the apex) -> Back (lung bases, sacrum) -> Abdomen (liver) -> Legs -> Finish (fundi, temperature, urine dip)
@@ -29,7 +30,7 @@ N Ask the patient to point with one finger.
 - Epigastric {gerd:2} @4
 ! Between the shoulder blades (interscapular) {dis:3} @5
 H Onset|one|Onset:
-* Sudden, worst at the start {dis:3,ptx:2,pe:2} @6
+! Sudden, worst at the start {dis:3,ptx:2,pe:2} @6
 - Built up over minutes {acs:2,ang:1} @7
 - Gradual over hours or days {pneu:1,peri:1,msk:1} @8
 H Character|pick|Character:
@@ -125,6 +126,7 @@ H Gut|pick
 N Reflux and oesophageal spasm. Meals and antacids are asked above.
 * Acid taste or regurgitation {gerd:2} @60
 - Difficulty swallowing {gerd:1} @61
+! Forceful vomiting just before the pain {boer:5} @x900
 H Chest wall|pick
 N Musculoskeletal pain: tender spot, worse on moving or pressing (asked above).
 * Recent injury, strain or heavy lifting {msk:3} @x301
@@ -164,6 +166,7 @@ H Drugs|pick|Takes:
 - NSAIDs {gerd:1} @87
 - Steroids, salbutamol, theophylline or thyroxine {ang:1} @x304
 - Over-the-counter, herbal or alternative remedies @x820
+* Sildenafil or tadalafil in 48 h (no nitrates) @x901
 G Examination
 E Bed space and appearance|pick
 M If unstable: ABCDE first|Breathless, distressed, cyanosed or drowsy: assess and treat with ABCDE and leave the detailed exam for later (Macleod p50).
@@ -279,7 +282,7 @@ M Fundi, temperature, urine|Fundi (hypertension, diabetes, Roth's spots) · temp
 - Urine dip: glucose (diabetes) {acs:1,ang:1} @x832
 @palp|Palpitations|Cardiovascular|Medicine
 SC chads
-I 12-lead ECG (during an episode if possible); Holter or event recorder; TFT; FBC; U&E, Mg, Ca; echo; troponin if chest pain
+I 12-lead ECG (during an episode if possible); Holter or event recorder; TFT; FBC; U&E, Mg, Ca; echo; troponin if chest pain; QTc on the ECG
 D af|Atrial fibrillation||1.2
 D svt|SVT (AVNRT / AVRT)||1
 D vt|Ventricular tachycardia|!|0.4
@@ -312,7 +315,7 @@ N Also ask how often the episodes come (Macleod p47).
 - Minutes {svt:1,anx:1} @7
 - Hours or continuous {af:2,thy:1} @8
 H Brought on by|pick|Brought on by:
-* Exercise {vt:1,af:1} @9
+! Exercise {vt:1,af:1} @9
 - Stress or anxiety {anx:2} @10
 - Caffeine or alcohol {drug:1,ect:1,af:1} @11
 - At rest or lying in bed {ect:2,svt:1} @12
@@ -371,6 +374,7 @@ H Drugs and stimulants|pick|Takes:
 - Tricyclic antidepressants {drug:2} @x808
 - Beta-blocker, verapamil, diltiazem or amiodarone (slow the heart) {brady:2} @x809
 - Smoker (pack-years) {drug:1,ect:1} @x24
+- Antipsychotic, macrolide or methadone (long QT) {vt:2} @x900
 H Family history|pick|Family history:
 ! Sudden unexplained death at a young age {vt:2} @39
 - Known arrhythmia {vt:1} @40
@@ -462,7 +466,7 @@ E Finish|pick
 - Diabetic retinopathy @x150
 @breath|Breathlessness|Respiratory|Medicine
 SC wells,curb,qsofa,news
-I SpO2 and ABG; CXR; ECG; FBC, U&E, BNP; peak flow and spirometry; D-dimer or CTPA guided by Wells; echo; sputum culture
+I SpO2 and ABG; CXR; ECG; troponin if ACS possible; FBC, U&E, BNP; peak flow and spirometry; D-dimer or CTPA guided by Wells; echo; sputum culture
 D hf|Heart failure||1.2
 D copd|COPD exacerbation||1.2
 D ast|Asthma||1
@@ -477,8 +481,10 @@ D mal|Lung cancer / SVC obstruction||0.5
 D anx|Anxiety / hyperventilation||0.7
 D tamp|Pericardial effusion / tamponade|!|0.2
 D nm|Neuromuscular weakness (myasthenia, GBS, MND)|!|0.1
-Y Heart|hf,tamp|Heart
-Y Airways|ast,copd|Airways
+D ana|Anaphylaxis / upper airway obstruction|!|0.05
+D acs|Acute coronary syndrome|!|0.15
+Y Heart|hf,tamp,acs|Heart
+Y Airways|ast,copd,ana|Airways
 Y Lungs and pleura|pneu,ild,mal,ptx,eff|Lungs and pleura
 Y Clot|pe|Clot
 Y Nerve and muscle|nm|Nerve and muscle
@@ -509,6 +515,7 @@ H Triggers|pick|Brought on by:
 * Dust, smoke or cold air {ast:2,copd:1} @14
 - Allergens or the season {ast:2} @15
 - Stress {anx:2} @16
+! After a food, drug or sting, with hives or lip swelling {ana:6} @x900
 H Relieved by|pick|Relieved by:
 * Rest {hf:1,copd:1} @17
 * Inhaler {ast:2,copd:1} @18
@@ -520,6 +527,7 @@ H Heart|pick
 * Ankle swelling {hf:3} @27
 - Central chest pain {hf:1} @28
 - Palpitations {hf:1,pe:1,anaem:1} @29
+! Heavy central chest pain, sweating or nausea {acs:4,hf:1} @x901
 H Airways|pick
 * Wheeze {ast:3,copd:3,hf:1} @24
 * Cough {pneu:1,copd:1,ast:1} @21
@@ -563,6 +571,7 @@ H Past history|pick|Past history:
 - Diabetes {hf:1} @47
 - Immunosuppressed {pneu:1} @48
 - Recent dental surgery (aspiration) {pneu:1} @x301
+! Known cancer, pericarditis or recent heart surgery {tamp:3,eff:2,pe:1} @x902
 H Exposure and habits|pick|Exposure:
 * Smoker (pack-years) {copd:4,mal:3,ild:1} @49
 * Occupational dust or asbestos {ild:1,mal:1} @50
@@ -659,7 +668,7 @@ E Heart|pick
 - Murmur {hf:1} @x120
 @cough|Cough and sputum|Respiratory|Medicine
 SC curb
-I CXR; sputum culture and AFB x3 (GeneXpert if TB suspected); FBC, CRP; spirometry; CT chest; bronchoscopy if mass or haemoptysis; trial off ACE inhibitor
+I CXR; sputum GeneXpert (rapid molecular test) first if TB suspected, plus smear and culture; FBC, CRP; spirometry; CT chest; bronchoscopy if mass or haemoptysis; trial off ACE inhibitor
 D urti|Viral URTI / acute bronchitis||1.5
 D pneu|Pneumonia||1
 D copd|COPD / chronic bronchitis||1
@@ -721,7 +730,7 @@ H Airways|pick
 * Breathlessness {ast:1,copd:1,hf:1} @28
 H TB and cancer|pick
 * Night sweats {tb:1,ca:1} @23
-* Weight loss {tb:1,ca:1} @24
+! Weight loss {tb:1,ca:1} @24
 - Hoarse voice {ca:2} @25
 - Bone pain {ca:2} @26
 H Nose and gut|pick
@@ -863,6 +872,7 @@ H Colour and consistency|pick|Blood is:
 * Pure fresh blood {ca:1,tb:1,pe:1} @7
 - Dark clots {pe:1} @8
 - Pink and frothy {mitral:3} @9
+! Salty fluid or white skin-like pieces coughed up {hyd:5} @x900
 H Course|pick|Course:
 - Single episode after a cold {bronch:3} @10
 - Settles within days {bronch:3} @11
@@ -882,18 +892,18 @@ H Cancer|pick
 * Weight loss {tb:1,ca:1} @19
 - Hoarse voice {ca:1} @20
 H Clot|pick
-! Pleuritic chest pain {pe:1,pneu:1} @16
-* One leg swollen {pe:1} @21
-- Recent surgery {pe:1} @22
+! Pleuritic chest pain {pe:2,pneu:2} @16
+* One leg swollen {pe:3} @21
+- Recent surgery {pe:3} @22
 H Heart|pick
 * Breathlessness {pe:1,mitral:1} @17
 - Breathless lying flat or at night {mitral:1} @23
 - Palpitations {mitral:1} @24
 H Bleeding and vasculitis|pick
 * Bruising or bleeding elsewhere {coag:2} @25
-- Blood in urine {vas:1} @26
-- Sinus problems or nosebleeds {vas:1} @27
-- Rash or joint pain {vas:1} @28
+! Blood in urine {vas:3} @26
+- Sinus problems or nosebleeds {vas:2} @27
+- Rash or joint pain {vas:2} @28
 G Background for this complaint
 M Past · Exposure · Drugs|Old TB or bronchiectasis · smoking, TB contact, dogs and sheep · blood thinners
 H Past history|pick|Past history:
@@ -906,7 +916,7 @@ H Past history|pick|Past history:
 H Exposure|pick|Exposure:
 * Smoker {ca:1} @35
 * TB contact {tb:1} @36
-- Contact with dogs or sheep {hyd:5} @37
+- Contact with dogs or sheep {hyd:3} @37
 - Dust or asbestos at work {ca:1} @38
 H Drugs|pick|Takes:
 * Warfarin or a DOAC {coag:2} @39
@@ -986,7 +996,7 @@ E Back|pick
 - Sacral oedema {mitral:2} @x138
 @pallor|Pallor / anaemia|Haematology|Medicine
 SC
-I FBC with film, reticulocytes, MCV; ferritin, B12, folate; LDH, bilirubin, haptoglobin, DAT; U&E; haemoglobin electrophoresis; OGD and colonoscopy if iron deficient (men, postmenopausal women); bone marrow if cytopenias
+I FBC with film, reticulocytes, MCV; group and save or crossmatch if bleeding or severe; ferritin, B12, folate; coeliac serology and urinalysis if iron deficient; LDH, bilirubin, haptoglobin, DAT, G6PD assay (repeat after recovery); U&E; haemoglobin electrophoresis; OGD and colonoscopy if iron deficient (men, postmenopausal women); bone marrow if cytopenias
 D ida|Iron-deficiency anaemia||2
 D acd|Anaemia of chronic disease||1
 D b12|B12 / folate deficiency||0.8
@@ -1018,8 +1028,8 @@ M Lose · Make · Break|Is blood being lost, not being made, or being broken dow
 H Lose: blood loss|pick|Blood loss:
 N Ask every patient about the gut, and every woman about her periods.
 * Heavy or long periods {ida:3,bl:1} @9
-! Black stool {bl:1,ida:1} @10
-! Vomiting blood {bl:1,ida:1} @11
+! Black stool {bl:3,ida:2} @10
+! Vomiting blood {bl:4,ida:1} @11
 * Blood per rectum or piles {bl:1,ida:1} @12
 - Blood in urine {bl:1} @13
 H Make: diet and gut|pick
@@ -1033,10 +1043,10 @@ H Make: nerves (B12)|pick
 - Unsteady walking {b12:1} @28
 H Make: marrow|pick
 * Fever {bm:1} @18
-- Recurrent infections {bm:1} @19
-* Bone pain {bm:1} @20
-- Easy bruising {bm:1} @21
-- Nosebleeds or gum bleeding {bm:1} @14
+- Recurrent infections {bm:2} @19
+* Bone pain {bm:2} @20
+- Easy bruising {bm:3} @21
+- Nosebleeds or gum bleeding {bm:2} @14
 H Make: chronic disease|pick
 * Weight loss {acd:1,bm:1,ckd:1} @29
 - Night sweats {acd:1,bm:1} @30
@@ -1045,6 +1055,7 @@ H Break: haemolysis|pick
 * Yellow eyes {hem:2} @15
 * Dark urine {hem:2} @16
 - Gallstones {hem:2} @17
+! Dark urine or yellow eyes after fava beans {hem:5} @x900
 G Background for this complaint
 M Past · Drugs · Family|Chronic illness, kidney disease, transfusions, pregnancy · aspirin, NSAIDs, sulfa · family anaemia and ethnic background
 H Past history|pick|Past history:
@@ -1152,7 +1163,7 @@ G The nodes (handbook)
 M Where · How long · Painful? · Changing?|Which groups · duration · pain · getting bigger, painful with alcohol, discharging
 H Where|pick|Nodes in:
 - Neck {inf:1,tb:1,lym:1} @0
-* Above the collarbone {met:2,lym:1} @1
+! Above the collarbone {met:2,lym:1} @1
 - Armpit {met:1,lym:1} @2
 - Groin {inf:1} @3
 * Several areas {lym:1,leuk:1,hiv:1,sle:1} @4
@@ -1307,7 +1318,7 @@ E Neurology|pick
 - Focal neurological signs {met:1,lym:1} @x149
 @bleed|Bleeding tendency|Haematology|Medicine
 SC
-I FBC and film, PT/INR, aPTT, fibrinogen, D-dimer; LFTs; U&E; PFA-100; von Willebrand antigen and activity; factor VIII and IX; blood group; bone marrow if cytopenias
+I FBC and film, PT/INR, aPTT, fibrinogen, D-dimer; LFTs; U&E; PFA-100; von Willebrand antigen and activity; factor VIII and IX; blood group; bone marrow if cytopenias; if TTP possible: blood film for fragments, LDH, and no platelets before haematology advice
 D itp|ITP / thrombocytopenia||1
 D vwd|Von Willebrand disease||0.8
 D hem|Haemophilia A / B||0.5
@@ -1317,8 +1328,9 @@ D dic|DIC / sepsis|!|0.3
 D leuk|Leukaemia / marrow failure|!|0.5
 D vas|Vessel disorder (HSP, vasculitis, scurvy)||0.5
 D vitk|Vitamin K deficiency / malabsorption||0.3
+D ttp|Thrombotic thrombocytopenic purpura (TTP)|!|0.05
 Y Vessels|vas|Vessels
-Y Platelets (and vWD)|itp,vwd,leuk,dic|Where it bleeds,Marrow and platelets,Recent events
+Y Platelets (and vWD)|itp,vwd,leuk,dic,ttp|Where it bleeds,Marrow and platelets,Recent events
 Y Clotting factors|hem,liv,vitk|Where it bleeds,Liver and gut,Family history
 Y Drugs|drug|Drugs
 G The bleeding (handbook)
@@ -1355,10 +1367,12 @@ H Marrow and platelets|pick
 * Getting paler {leuk:1} @20
 - Recurrent infections {leuk:1} @21
 - New lumps {leuk:1} @22
+! Confusion, headache, fits or weakness with the bruising {ttp:4,itp:1,dic:1} @x900
 H Recent events|pick
 * Recent cold or vaccination {itp:1} @28
 ! Severe infection or sepsis {dic:4} @29
 - Recent childbirth complication {dic:1} @30
+! Fever with a purple rash that is spreading fast {dic:5} @x901
 H Vessels|pick
 * Raised purple rash on the legs {vas:2} @25
 - Abdominal pain {vas:2} @26
@@ -1471,7 +1485,7 @@ E Neurology|pick
 - Focal neurological signs {itp:1,dic:1,hem:1} @x146
 @abd|Abdominal pain|Gastrointestinal|Medicine
 SC alv,qsofa
-I Bedside: pregnancy test, urine dip, glucose and ketones; FBC, CRP, U&E, LFT, amylase or lipase, lactate, group and save; erect CXR (free gas); AXR; USS (biliary, pelvic); CT abdomen and pelvis; ECG
+I Bedside: pregnancy test, urine dip, glucose and ketones; FBC, CRP, U&E, LFT, amylase or lipase, lactate, group and save; erect CXR (free gas); AXR; USS (biliary, pelvic); CT abdomen and pelvis; ECG; troponin if upper abdominal pain; aortic ultrasound if AAA possible; CT angiogram at once if ruptured AAA or mesenteric ischaemia suspected; urgent surgical review for testicular torsion
 D app|Appendicitis|!|1.2
 D chol|Biliary colic / cholecystitis||1
 D pan|Acute pancreatitis|!|0.7
@@ -1485,12 +1499,14 @@ D gast|Gastroenteritis||1.2
 D ibd|IBD flare||0.4
 D mi|Inferior MI / lower lobe pneumonia (referred)|!|0.2
 D dka|DKA / metabolic||0.2
-Y Gut|app,pu,ob,div,gast,ibd|Fever,Upper gut,Bowels
+D mes|Acute mesenteric ischaemia|!|0.05
+D tor|Testicular torsion|!|0.05
+Y Gut|app,pu,ob,div,gast,ibd,mes|Fever,Upper gut,Bowels
 Y Bile and pancreas|chol,pan|Bile and pancreas
 Y Kidney|ren|Urine
 Y Pelvis (women)|ect|Women
 Y Aorta|aaa|Outside the gut
-Y Outside the abdomen|mi,dka|Outside the gut
+Y Outside the abdomen|mi,dka,tor|Outside the gut
 G Pain story (handbook)
 M Site first, then the rest|Site (where it started, where it is now) · duration · type · periodicity · severity · radiation · aggravating · relieving
 H Site|pick|Site:
@@ -1573,6 +1589,7 @@ H Outside the gut|pick
 * Chest pain or breathlessness {mi:2} @56
 - Sweating or clammy {mi:3,aaa:1} @x3
 - Thirst and passing a lot of urine {dka:2} @55
+! Pain or swelling in a testis {tor:6} @x901
 G Background for this complaint
 M Past · Drugs · Family · Social|Old gut or kidney problems and operations · gynae · drugs that hurt the gut · family cancers and IBD · alcohol, diet, travel
 H Past history|pick|Past history:
@@ -1586,6 +1603,7 @@ H Past history|pick|Past history:
 - Hypertension or smoker, older man {aaa:2} @x20
 - Gynaecological problems {ect:1} @x300
 - Jaundice, anaemia or blood transfusion @x301
+! Irregular heartbeat (AF) or recent heart attack {mes:3,mi:1} @x900
 H Drugs and habits|pick|Takes:
 * NSAIDs or aspirin {pu:3} @64
 - Steroids {pu:1} @65
@@ -1664,7 +1682,7 @@ E When indicated|pick
 - Hernial orifices tender or irreducible {ob:3} @x115
 @bowel|Change in bowel habit|Gastrointestinal|Medicine
 SC
-I FBC, CRP, U&E, TFT, ferritin, coeliac serology; stool culture, faecal calprotectin, FIT; stool ova and parasites; colonoscopy or flexible sigmoidoscopy; CT colonography
+I FBC, CRP, U&E, TFT, ferritin, coeliac serology; stool culture, faecal calprotectin, FIT; stool ova and parasites; colonoscopy or flexible sigmoidoscopy; CT colonography; C. difficile toxin after recent antibiotics
 D ibs|Irritable bowel syndrome||1.5
 D ca|Colorectal cancer|!|0.7
 D ibd|IBD (Crohn's / UC)||0.6
@@ -1716,6 +1734,7 @@ H Abdominal symptoms|pick
 - Bloating {ibs:2} @19
 - Known diverticular disease {div:2} @x401
 * Vomiting {inf:2} @20
+! No stool or wind, with a swollen belly or vomiting {ca:3,imp:2} @x900
 H Weight and appetite|pick
 ! Weight loss {ca:2,ibd:1,coel:1,thy:1} @21
 * Loss of appetite {ca:2,ibd:1} @22
@@ -1747,10 +1766,11 @@ H Past history|pick|Past history:
 - Hypertension @x20
 - Previous abdominal surgery @x21
 - Depression or anxiety {ibs:1} @x22
+! Told you have anaemia or low iron {ca:3,coel:2,ibd:1} @x901
 H Drugs|pick|Takes:
 N Ask about all medicines, including over-the-counter remedies.
 * Laxatives {drug:3} @40
-* Recent antibiotics {drug:2,inf:1} @41
+* Recent antibiotics {inf:3,drug:2} @41
 - Iron {drug:1} @42
 - Opiates {drug:2,imp:2} @43
 - Antacids {drug:1} @44
@@ -1829,7 +1849,7 @@ E Thyroid|pick
 - Dry skin, slow-relaxing reflexes {hypo:4} @14
 @jaundice|Jaundice|Gastrointestinal|Medicine
 SC cp
-I LFTs (conjugated vs unconjugated bilirubin, ALP, GGT, ALT), FBC with film, reticulocytes, INR; hepatitis serology; USS abdomen; MRCP or CT; ERCP; CA19-9 if pancreatic; autoimmune screen, ferritin, caeruloplasmin
+I LFTs (conjugated vs unconjugated bilirubin, ALP, GGT, ALT), INR, glucose, FBC with film, reticulocytes, U&E; paracetamol level; blood cultures if fever; pregnancy test; hepatitis serology including hepatitis E; G6PD if haemolysis; USS abdomen; MRCP or CT; ERCP; CA19-9 if pancreatic; autoimmune screen, ferritin, caeruloplasmin
 D hep|Viral / alcoholic hepatitis||1.2
 D gall|Bile duct stone||1
 D chang|Ascending cholangitis|!|0.4
@@ -1877,7 +1897,7 @@ H Liver|pick
 - Joint pain {aih:1,wil:1} @29
 H Liver failure|pick
 ! Vomiting blood or black stool {cirr:2} @23
-! Confusion or sleepiness {cirr:2} @24
+! Confusion or sleepiness {cirr:2,hep:2,drug:3} @24
 * Swollen abdomen {cirr:2} @25
 - Easy bruising {cirr:1,hep:1} @26
 H After the liver|pick
@@ -1896,7 +1916,7 @@ H Past history|pick|Past history:
 - Bleeding disorder or splenectomy {hem:2} @33
 - Autoimmune disease or IBD {aih:2} @34
 - Heart failure {rhd:5} @35
-- Pregnancy @36
+! Pregnancy @36
 - Diabetes {panc:1,cirr:1} @x20
 - Obesity (fatty liver) {cirr:1} @x21
 H Exposure|pick|Exposure:
@@ -1907,7 +1927,7 @@ H Exposure|pick|Exposure:
 - Sexual exposure {hep:1,cirr:1} @41
 - Smoker {panc:1,mal:1} @x23
 H Drugs before onset|pick|Took:
-* Paracetamol overdose {drug:4} @42
+! Paracetamol overdose {drug:4} @42
 - Erythromycin or co-amoxiclav {drug:5} @43
 * Isoniazid or rifampicin {drug:5} @44
 - Valproate {drug:2} @45
@@ -1998,7 +2018,7 @@ E When indicated|pick
 - Hernial orifices tender or irreducible @x133
 @hematuria|Haematuria|Genitourinary|Medicine
 SC
-I Urine dipstick, MSU culture and microscopy (RBC casts, dysmorphic RBCs); U&E, creatinine, eGFR, FBC, coagulation; urine cytology; USS KUB; CT urogram; cystoscopy; PSA after counselling; urine ACR/PCR; complement, ANA, ASOT
+I Urine dipstick, MSU culture and microscopy (RBC casts, dysmorphic RBCs); U&E, creatinine, eGFR, FBC, coagulation; urine cytology; USS KUB; CT urogram; cystoscopy; PSA after counselling; urine ACR/PCR; complement, ANA, ASOT; ANCA and anti-GBM if kidney function is falling or blood is coughed up
 D uti|UTI / cystitis||1.5
 D stone|Renal / ureteric stone||1
 D bca|Bladder cancer|!|0.7
@@ -2056,6 +2076,7 @@ H Infection and tumour signs|pick
 H Kidney disease|pick
 * Swelling of the face or legs {gn:2} @22
 * Known high blood pressure {gn:2} @23
+! Coughing blood, rash or joint pain with it {gn:4} @x900
 H Bleeding|pick
 * Bruising or bleeding elsewhere {coag:2} @27
 G Background for this complaint
@@ -2072,7 +2093,7 @@ H Past history|pick|Past history:
 - Kidney disease or dialysis {gn:1,pkd:1} @35
 - Diabetes or hypertension {gn:1} @36
 H Drugs|pick|Takes:
-* Warfarin or other anticoagulant {coag:2} @37
+* Warfarin or other anticoagulant {coag:1,bca:1} @37
 * Aspirin or clopidogrel {coag:2} @38
 - NSAIDs or recent antibiotics {gn:1} @39
 H Family history|pick|Family history:
@@ -2130,7 +2151,7 @@ E Rectal and pelvic|pick
 - Pelvic mass {bca:1} @x119
 @edema|Generalised oedema|Renal / Cardiac|Medicine
 SC
-I FBC; U&E, creatinine; urinalysis; urine PCR or 24 h protein; albumin, LFT, INR; lipids; TFT; ECG, BNP, echo; CXR; renal USS; leg Doppler
+I FBC; U&E, creatinine; urinalysis; urine PCR or 24 h protein; albumin, LFT, INR; lipids; TFT; ECG, BNP, echo; CXR; renal USS; leg Doppler; leg ultrasound if one leg; BP and urine protein if pregnant
 D hf|Heart failure||1.5
 D cld|Cirrhosis / chronic liver disease||0.8
 D nephr|Nephrotic syndrome||0.6
@@ -2144,6 +2165,7 @@ D osa|Sleep apnoea / cor pulmonale||0.3
 D cp|Constrictive pericarditis||0.1
 D allerg|Allergic reaction / angioedema||0.15
 D immob|Dependent oedema from immobility||0.5
+D dvt|Deep vein thrombosis|!|0.15
 Y Heart|hf,cp|Heart and lungs
 Y Liver|cld|Gut and liver
 Y Kidney|nephr,nephritic|Kidney
@@ -2151,7 +2173,7 @@ Y Gut (malnutrition)|malnut|Gut and liver,Other causes
 Y Thyroid|hypo|Endocrine
 Y Sleep apnoea|osa|Sleep
 Y Drugs|drug|Drugs
-Y Veins, cycle and allergy|vi,preg,allerg,immob|Where,Timing,Other causes
+Y Veins, cycle and allergy|vi,preg,allerg,immob,dvt|Where,Timing,Other causes
 G The swelling (handbook)
 M Where · How fast · When worse|Extent and site (ankles, face, sacrum, abdomen) · onset · morning eyes or evening ankles
 H Where|pick|Swelling of:
@@ -2162,6 +2184,7 @@ N Oedema is usually gravity-dependent: ankles when up and about, sacrum when in 
 - Back and sacrum {hf:1,nephr:1} @3
 - One leg only {vi:2} @4
 - Whole body {nephr:2,hf:1,cld:1} @5
+! One leg newly swollen, painful or warm {dvt:5} @x900
 H Onset|one|Onset:
 - Over days {nephritic:2,drug:1} @6
 - Over weeks to months {hf:1,cld:1,nephr:1,hypo:1} @7
@@ -2198,7 +2221,7 @@ H Sleep|pick
 G Background for this complaint
 M Past · Drugs · Social · Family|Diabetes, hypertension, IHD, dialysis, transplant, transfusion · the handbook drug list · smoking and alcohol · family diabetes, hypertension, early heart disease, thyroid
 H Other causes|pick
-- Itch, rash or hives with swelling of lips or face after a food or drug {allerg:5} @x20
+! Itch, rash or hives with swelling of lips or face after a food or drug {allerg:5} @x20
 - Poor diet, alcohol, coeliac disease or pancreatitis (maldigestion, malabsorption) {malnut:3} @x21
 - Sits in a chair all day or is bed-bound {immob:3} @x801
 H Past history|pick|Past history:
@@ -2211,6 +2234,7 @@ H Past history|pick|Past history:
 - Previous DVT or varicose veins {vi:2} @33
 - TB, chest radiotherapy or heart surgery {cp:2} @34
 - Pregnant now {preg:3} @35
+! Pregnant, with headache, blurred vision or upper tummy pain {preg:5} @x901
 H Drugs|pick|Takes:
 * Amlodipine or nifedipine {drug:5} @36
 - NSAIDs {drug:2} @37
@@ -2342,6 +2366,7 @@ H Diabetes|pick
 * Tiredness {dm:2} @8
 * Recurrent infections (skin, urine, thrush) {dm:2} @9
 - Blurred vision or tingling {dm:1} @10
+! Thirst with vomiting, belly pain or fast breathing {dm:4} @x900
 H Thyroid|pick
 * Heat intolerance and sweating {thy:1} @11
 * Palpitations {thy:1} @12
@@ -2359,11 +2384,11 @@ H Gut|pick
 - Bloating {gi:3} @22
 H Chest|pick
 * Cough {ca:1,copd:1,tb:1} @23
-! Coughing blood {ca:1,tb:1} @24
+! Coughing blood {ca:2,tb:2} @24
 - Breathlessness {ca:1,copd:1} @25
 H Infection|pick
-* Fever {tb:1} @26
-* Night sweats {tb:1} @27
+* Fever {tb:2} @26
+* Night sweats {tb:3} @27
 H Lumps|pick
 * Lumps in the neck, armpit or groin {ca:1} @29
 - Breast lump {ca:1} @28
@@ -2371,6 +2396,7 @@ H Lumps|pick
 H Mood|pick
 * Low mood or poor sleep {dep:3} @31
 - Worry about body shape, avoiding food {dep:4} @32
+! Thoughts of ending their life {dep:3} @x901
 H Organ failure and adrenal|pick
 - Dizzy on standing {adr:2} @33
 - Salt craving or darker skin {adr:2} @34
@@ -2398,9 +2424,9 @@ H Past history|pick|Past history:
 - Thyroid disease {thy:1} @x22
 - Hypertension @x23
 H Exposure|pick|Exposure:
-* TB contact {tb:1} @37
+* TB contact {tb:3} @37
 - Travel {tb:1} @38
-- HIV risk {tb:1} @39
+- HIV risk {tb:2} @39
 H Habits|pick
 * Smoker {ca:1,copd:1} @40
 * Alcohol excess {drug:2,ca:1} @41
@@ -2512,10 +2538,12 @@ N Ask about onset and duration of each.
 - Light or absent periods {graves:1,mng:1} @16
 - Muscle weakness {graves:1,mng:1} @17
 - Breathless on exertion {graves:1,mng:1} @18
+! Fever with confusion, agitation or vomiting {graves:3,mng:2} @x902
 H Eyes|pick|Eyes:
 - Gritty or sore {graves:2} @19
 * Double vision {graves:2} @20
 * Eyes bulging {graves:2} @21
+! Blurred or fading vision, or colours look washed out {graves:4} @x901
 H Too little thyroid|pick|Hypothyroid:
 * Cold intolerance {hash:1,post:1} @22
 * Tiredness, slowed thinking {hash:1,post:1} @23
@@ -2539,6 +2567,7 @@ H Drugs|pick|Takes:
 - Lithium {drug:2} @37
 * Antithyroid drugs {drug:2} @38
 * Thyroxine {drug:2} @39
+! Sore throat, mouth ulcers or fever on antithyroid tablets {drug:4} @x900
 H Family history|pick|Family history:
 * Thyroid disease {graves:1,hash:1} @40
 - Autoimmune disease {graves:1,hash:1} @41
@@ -2630,7 +2659,7 @@ E Interpret the neck findings|pick
 - Fixed, immobile goitre {ca:4} @x131
 @dysph|Dysphagia|Upper GI|Surgery
 SC
-I Urgent OGD with biopsy if alarm features; barium swallow (achalasia: bird's beak); manometry; CT chest and abdomen for staging; endoscopic ultrasound; videofluoroscopy and speech therapy review; FBC, ferritin
+I Urgent OGD (within 2 weeks) for oesophageal or unexplained dysphagia, with biopsies even if it looks normal; barium swallow (achalasia: bird's beak); manometry; CT chest and abdomen for staging; endoscopic ultrasound; videofluoroscopy and speech therapy review; FBC, ferritin
 D ca|Oesophageal carcinoma|!|1
 D strict|Benign peptic stricture / GORD||1
 D ach|Achalasia||0.5
@@ -2649,7 +2678,7 @@ G The dysphagia
 M Where · Solids or liquids · How fast|Cancer: solids stick first, then fluids, with weight loss (Browse) · motility problems: solids and liquids from the start
 H Level|one|Sticks at:
 N Ask the patient to point to where the food sticks.
-* The throat {neuro:2,web:2} @0
+* The throat {neuro:2,web:2,ca:2} @0
 - Behind the breastbone {ca:1,strict:1,ach:1} @1
 - Lower end of the breastbone {ca:1,strict:1,ach:1} @2
 H What is difficult|one|Difficult to swallow:
@@ -2659,7 +2688,7 @@ H Onset and course|pick|Course:
 ! Rapidly getting worse {ca:5} @5
 - Comes and goes {spasm:2,ach:1,eosi:1} @6
 - Chest pain on swallowing hot or cold drinks {spasm:4} @x1
-- Food gets stuck and has to be brought up {eosi:2} @7
+- Food gets stuck and has to be brought up {eosi:4,strict:1,ca:1} @7
 * Years of heartburn before it started {strict:5,ca:1} @8
 H Swallow itself|pick|Swallowing:
 - Hard to start the swallow {neuro:2} @9
@@ -2667,6 +2696,7 @@ H Swallow itself|pick|Swallowing:
 - Fluid comes out of the nose {neuro:2} @11
 * Painful swallowing {can:4,ca:2,eosi:1} @12
 ! Can only manage liquids now @x600
+! Food stuck now, cannot swallow own saliva {eosi:3,strict:1,ca:1} @x900
 H Regurgitation|pick|Regurgitation:
 * Undigested food hours later {web:2,ach:2} @13
 - At night, on the pillow {ach:3} @14
@@ -2771,7 +2801,7 @@ G The lump story (Browse)
 M 7 questions|When noticed · How noticed · Symptoms · Changed? · Ever disappears? · Other lumps? · Cause?
 H Where is it|one|Site:
 - Midline {thyroid:2,tgc:2} @0
-- Front of the side of the neck {bcc:1,inf:1,met:1,cb:1} @1
+- Front of the side of the neck {bcc:1,inf:1,met:3,cb:1} @1
 - Back of the neck {inf:1,lym:1} @2
 - Under the jaw {sal:2,inf:1} @3
 - In front of the ear {sal:2} @4
@@ -2797,10 +2827,10 @@ H Infection|pick
 * Recent sore throat {inf:2} @16
 - Dental infection {inf:2} @17
 H Head and neck cancer|pick
-! Hoarse voice {thyroid:1,met:1} @18
+! Hoarse voice {thyroid:2,met:3} @18
 * Difficulty swallowing {thyroid:1,met:1} @19
-- Noisy breathing or breathless {thyroid:1,met:1} @20
-* Mouth ulcer that does not heal {met:1} @21
+! Noisy breathing or breathless {thyroid:1,met:1} @20
+! Mouth ulcer that does not heal {met:1} @21
 - Ear pain {met:1} @22
 H B symptoms and TB|pick
 * Fever {lym:1,tb:1} @23
@@ -2882,7 +2912,7 @@ N Scalp, ears, nose, mouth, pharynx; bimanual palpation of the floor of the mout
 
 @breast|Breast lump|Breast|Surgery
 SC
-I Triple assessment: clinical examination, imaging (ultrasound at any age, plus mammography from 40) and core biopsy (FNAC is less reliable); if malignant: CXR, LFT, bone scan, CT staging; BRCA counselling when indicated
+I Triple assessment: clinical examination, imaging (ultrasound at any age, plus mammography from 40) and core biopsy (FNAC is less reliable), also for "mastitis" that does not settle: inflammatory cancer, granulomatous mastitis or TB; if malignant: CXR, LFT, bone scan, CT staging; BRCA counselling when indicated
 D fib|Fibroadenoma||1.2
 D ca|Breast carcinoma|!|1
 D cyst|Breast cyst||1
@@ -2899,10 +2929,10 @@ Y Cancer|ca|Nipple and skin,Spread
 Y Infection and inflammation|abs,fn,mond|Pain and infection
 Y Nipple and ducts|duct,ecz|Nipple and skin
 G The lump story (Browse)
-M Age first|Under 30: fibroadenoma · 30 to 50: cysts and fibrocystic change · over 50: think cancer
+M Age first|Under 30: fibroadenoma · 30 to 50: cysts and fibrocystic change · over 50: think cancer first · cancer can come at any age, and in Iraq often before 50
 H Age|one|Age:
 * Under 30 {fib:4} @0
-- 30 to 50 {cyst:4,fcc:2} @1
+- 30 to 50 {cyst:4,fcc:2,ca:2} @1
 - Over 50 {ca:4} @2
 H The lump|pick|Lump:
 * Appeared suddenly {cyst:3} @3
@@ -2921,7 +2951,7 @@ M Nipple: the 7 Ds (Browse)|Destruction · Depression (inversion) · Discolourat
 H Nipple and skin|pick|Has:
 ! Bloody discharge {ca:3,duct:4} @12
 ! Newly pulled in {ca:5} @14
-* One nipple, not itchy, nipple eroded (Paget's) {ca:4} @15
+! One nipple, not itchy, nipple eroded (Paget's) {ca:4} @15
 - Itchy rash on both nipples, nipple intact (eczema) {ecz:3} @x501
 - Green or sticky discharge {duct:5} @13
 - Clear or straw-coloured discharge {fcc:2,duct:2} @x201
@@ -2929,8 +2959,9 @@ H Nipple and skin|pick|Has:
 - Black or green discharge from many ducts {duct:4} @x203
 - Milky discharge {gal:2} @x304
 ! Skin dimpling or puckering {ca:5} @16
-* Redness and warmth {abs:2} @17
+* Redness and warmth {abs:2,ca:2} @17
 - Bruising {fn:2} @18
+! Skin thick and pitted like orange peel {ca:5} @x900
 H Spread|pick
 * Lump in the armpit {ca:2} @23
 * Bone pain {ca:1} @19
@@ -3029,7 +3060,7 @@ M Spine · chest · liver (Browse)|Spinal tenderness · pleural effusion · hepa
 
 @groin|Groin lump / hernia|Hernia|Surgery
 SC
-I Usually a clinical diagnosis; USS groin if unclear; CT for complex cases; Doppler if vascular; if strangulation suspected: FBC, U&E, lactate, group and save, early theatre; FNAC or biopsy of nodes
+I Usually a clinical diagnosis; USS groin if unclear; CT for complex cases; Doppler if vascular; if strangulation suspected: FBC, U&E, lactate, group and save, early theatre; FNAC or biopsy of nodes only after duplex excludes an aneurysm; prompt repair of a femoral hernia even without symptoms
 D ing|Indirect inguinal hernia||1.5
 D fem|Femoral hernia|!|0.5
 D dir|Direct inguinal hernia||0.9
@@ -3062,7 +3093,7 @@ H Comes and goes|pick|Lump:
 - Appears after lifting or straining {ing:2,dir:2,fem:1} @x203
 H Pain and pulsation|pick|Pain:
 * Dragging ache, worse with lifting {ing:3,dir:3} @9
-- Painless {lip:1,node:1} @10
+- Painless {ing:2,dir:2,fem:1,hyd:1,lip:1,node:1} @10
 ! Suddenly painful and will not go back {fem:3,ing:2} @11
 - Pulsates {fa:5} @12
 G Complications first
@@ -3084,7 +3115,7 @@ H Why is the pressure up?|pick|Causes of straining:
 - Smoking {ing:1,dir:1,fem:1} @x205
 - Several pregnancies {fem:2} @x206
 - Poor stream, dribbling or retention {dir:2,ing:1} @x207
-- Bleeding, narrow stool or new constipation {dir:1,ing:1} @x208
+! Bleeding, narrow stool or new constipation {dir:1,ing:1} @x208
 H Nodes and abscess|pick
 * Infection or sore on the leg, foot or genitals {node:1} @21
 - STI {node:1} @22
@@ -3098,6 +3129,7 @@ H Past history|pick|Past history:
 - Appendicectomy or groin surgery {dir:2} @27
 - TB {psoas:2} @28
 - Obesity {ing:1,dir:1,fem:1} @29
+! Recent catheter test or injection into the groin {fa:4} @x900
 G Inspection
 E Inspection|pick
 M Stand, both sides, cough|Standing first, compare both sides, ask to cough, then lie down. Look for scars.
@@ -3200,9 +3232,9 @@ H General|pick
 ! Weight loss {ca:2} @20
 - Tiredness, breathless (anaemia) {ca:1} @21
 - Fever {inf:1,ibd:1} @22
-- Dizzy or fainted {div:1,ugib:1} @23
+! Dizzy or fainted {div:1,ugib:1} @23
 H Upper GI|pick
-- Vomiting blood {ugib:1} @24
+! Vomiting blood {ugib:5} @24
 - Epigastric pain {ugib:1} @25
 G Background for this complaint
 H Past history|pick|Past history:
@@ -3210,10 +3242,11 @@ H Past history|pick|Past history:
 - Known diverticular disease {div:2} @27
 - IBD {ibd:3} @28
 - AF or vascular disease {isch:2} @29
-- Aortic stenosis {ang:6} @30
+- Aortic stenosis {ang:3} @30
 - Pelvic radiotherapy {fist:4} @31
 - Hypertension or diabetes {isch:1} @x20
 - Kidney disease or dialysis {ang:2} @x21
+* Liver disease, hepatitis or known varices {ugib:4} @x900
 H Drugs|pick|Takes:
 - Anticoagulants {div:1,ang:1} @32
 - Antiplatelets {div:1,ang:1} @33
@@ -3260,7 +3293,7 @@ E Proctoscopy|pick
 
 @acuteabd|Acute abdomen (surgical)|Emergency|Surgery
 SC alv,qsofa,news
-I Resuscitate first; bedside lactate, ABG, glucose; FBC, U&E, CRP, amylase or lipase, LFT, coagulation, group and save or crossmatch; urine and beta-hCG; ECG; erect CXR; contrast CT abdomen and pelvis once stable; early senior surgical review
+I Resuscitate first; bedside lactate, ABG, glucose; FBC, U&E, CRP, amylase or lipase, LFT, coagulation, group and save or crossmatch; urine and beta-hCG; ECG; erect CXR; contrast CT abdomen and pelvis; mesenteric ischaemia or ruptured AAA: CT angiogram and surgeon at once; ketones if glucose is high; early senior surgical review
 D pu|Perforated peptic ulcer|!|1
 D app|Appendicitis / perforated appendix|!|1.5
 D ob|Bowel obstruction / strangulation|!|1
@@ -3271,11 +3304,13 @@ D chol|Acute cholecystitis / cholangitis||0.8
 D div|Perforated diverticulitis||0.8
 D vol|Volvulus|!|0.3
 D ect|Ruptured ectopic / ovarian torsion|!|0.5
+D med|Medical or referred cause (MI, DKA, testicular torsion)|!|0.2
 Y Perforation|pu,div|Perforation
 Y Inflammation|app,chol,pan|Inflammation
 Y Obstruction|ob,vol|Obstruction
 Y Bleeding and pelvis|aaa,ect|Bleeding inside
 Y Ischaemia|mes|Ischaemia
+Y Outside the abdomen|med|Ischaemia
 G First: is the patient stable?
 H Resuscitation|yn
 N If unwell, do ABCDE and resuscitate before the full history.
@@ -3293,6 +3328,7 @@ H Site|pick|Site:
 - Lower abdomen or pelvis {ect:2} @5
 * Generalised {pu:2,ob:1,mes:2} @6
 - Back or flank {aaa:3,pan:1} @7
+! Pain in the testis {med:5} @x901
 H Character|pick|Character:
 * Colicky {ob:2,vol:1} @10
 * Constant {pu:1,app:1,pan:1,div:1} @11
@@ -3315,6 +3351,7 @@ H Perforation|pick
 * Vomiting blood or black stool {pu:1} @24
 H Inflammation|pick
 * Fever {chol:2,div:2,app:1} @25
+! Yellow eyes, dark urine or shivering attacks {chol:4,pan:1} @x902
 H Obstruction|pick
 M 4 cardinal symptoms|Pain · Vomiting · Distension · Absolute constipation
 * Vomiting {ob:2,vol:1,pan:1,chol:1} @21
@@ -3327,6 +3364,7 @@ N Ask every woman of child-bearing age; do a pregnancy test.
 * Vaginal bleeding {ect:2} @28
 H Ischaemia|pick
 * AF, recent MI or vascular disease {mes:2} @34
+! Chest pain, breathless or sweating {med:4} @x900
 G Background for this complaint
 M Past · Drugs|Operations and hernias (obstruction) · ulcers and NSAIDs (perforation) · gallstones and alcohol (pancreatitis) · aneurysm (bleeding)
 H Past history|pick|Past history:
@@ -3415,9 +3453,9 @@ Y Veins|dvt|Other
 Y Nerves and spine|neuro,dpn|Other
 Y Joints|oa|Relieved by
 SC news
-I ABPI and toe pressures; arterial duplex; CT or MR angiography; glucose, lipids, FBC, U&E; ECG and echo for embolic source; acute ischaemia: heparin and urgent vascular review, do not delay for imaging; risk-factor control: statin, antiplatelet, stop smoking, supervised exercise
+I ABPI and toe pressures (a normal or high ABPI does not exclude arterial disease in diabetes); arterial duplex; CT or MR angiography; glucose, lipids, FBC, U&E; ECG and echo for embolic source; acute ischaemia: heparin and urgent vascular review, do not delay for imaging; risk-factor control: statin, antiplatelet, stop smoking, supervised exercise
 D claud|Chronic limb ischaemia (claudication)||1.5
-D clti|Critical limb-threatening ischaemia|!|0.6
+D clti|Chronic limb-threatening ischaemia|!|0.6
 D ali|Acute limb ischaemia|!|0.4
 D dvt|DVT||0.4
 D neuro|Neurogenic claudication (spinal stenosis)||0.6
@@ -3457,16 +3495,17 @@ H Acute features|pick|Leg is:
 ! Pale {ali:1} @19
 ! Cold {ali:1} @20
 ! Numb or tingling {ali:1} @21
-! Weak or paralysed {ali:1} @22
+! Weak or paralysed {ali:4} @22
 G Associated symptoms
 H Skin|pick
 ! Toe ulcer that will not heal {clti:3} @23
 ! Black toes (gangrene) {clti:3} @24
 H Other|pick
 - Back pain {neuro:3} @25
-- One leg swollen after immobility {dvt:5} @26
+! One leg swollen after immobility {dvt:5} @26
 - Pulsating lump behind the knee {popl:5} @27
 - Fingers turn white in the cold {bu:2} @28
+! Numb saddle area, or new bladder or bowel trouble {neuro:4} @x900
 G Background for this complaint
 H Risk factors|pick|Risk factor:
 - Smoker {claud:1,clti:1,ali:1,bu:1} @29
@@ -3532,8 +3571,9 @@ Y Arteries|art|Arterial
 Y Nerves and pressure|neu,prs|Nerves
 Y Cancer|scc|Duration and course
 Y Systemic|pg,vas,inf|Systemic
+Y Infection (leishmaniasis)|leish|Duration and course
 SC
-I ABPI before any compression; wound swab; measurement and photograph; arterial and venous duplex; biopsy if suspicious; glucose and HbA1c; FBC, ESR; foot X-ray for osteomyelitis; treatment follows the cause: compression (venous), revascularisation (arterial), offloading (neuropathic)
+I ABPI before any compression; wound swab only if infected; slit-skin smear or biopsy if leishmaniasis possible; measurement and photograph; arterial and venous duplex; biopsy if suspicious; glucose and HbA1c; FBC, ESR; foot X-ray for osteomyelitis; treatment follows the cause: compression (venous), revascularisation (arterial), offloading (neuropathic)
 D ven|Venous ulcer||2
 D art|Arterial ulcer||1
 D neu|Neuropathic (diabetic) ulcer||1
@@ -3543,6 +3583,7 @@ D pg|Pyoderma gangrenosum||0.2
 D vas|Vasculitic / sickle cell||0.2
 D inf|Infective (TB, tropical)||0.3
 D prs|Pressure ulcer||0.5
+D leish|Cutaneous leishmaniasis (Baghdad boil)||0.3
 G The ulcer
 H Site|one|Site:
 - Gaiter area, above the medial ankle {ven:5} @0
@@ -3555,6 +3596,7 @@ H Duration and course|pick|Ulcer:
 ! Long-standing and now growing or bleeding {scc:3} @6
 - Grew fast, very painful, purple edge {pg:3} @7
 - Previous ulcers {neu:1,ven:1} @8
+* Began as a small red bump, then a painless crusted sore {leish:5} @x900
 H Pain|one|Pain:
 - Painless {neu:4} @9
 - Aching, better with the leg up {ven:2} @10
@@ -3572,6 +3614,7 @@ H Nerves|pick
 H Systemic|pick
 - Fever {inf:1} @18
 - Joint pain, rash or vasculitis symptoms {vas:2} @19
+! Foot ulcer with fever, pus or spreading redness {neu:3,inf:2} @x901
 G Background for this complaint
 H Past history|pick|Past history:
 - Previous DVT {ven:2} @20
@@ -3582,6 +3625,7 @@ H Past history|pick|Past history:
 - Immobile, bed-bound or spinal injury {prs:2} @25
 - Travel to the tropics {inf:3} @26
 - Hypertension or high cholesterol {art:1,mix:1} @x20
+* Sandfly bites, or others at home with similar sores {leish:4,inf:1} @x902
 H Habits|pick
 - Smoker {art:1,mix:1} @27
 G The ulcer
@@ -3722,8 +3766,9 @@ Y Infection|mening|Meningism
 Y Pressure|mass|Raised pressure
 Y Arteries|gca|Temporal arteritis
 Y Eye and sinus|glau,sinus|Eye,Nose
+Y Poisoning (carbon monoxide)|co|Timing
 SC gcs
-I Neurological exam and fundoscopy first; if red flags: urgent CT head, then lumbar puncture if CT is clear and SAH or meningitis suspected; ESR/CRP if over 50 (giant cell arteritis); BP; blood glucose; FBC, U&E; MRI/MRV if raised ICP features; sinus imaging only if indicated
+I Neurological exam and fundoscopy first; if red flags: urgent CT head; SAH: a clear CT within 6 h makes it unlikely, a clear CT after 6 h needs lumbar puncture at least 12 h from onset; meningitis: cultures and antibiotics without delay; ESR/CRP if over 50, but do not delay steroids if giant cell arteritis is likely; carboxyhaemoglobin if carbon monoxide possible; BP; blood glucose; FBC, U&E; MRI with venography if raised pressure, pregnant or just delivered; sinus imaging only if indicated
 D mig|Migraine||2
 D tth|Tension-type headache||2.5
 D sah|Subarachnoid haemorrhage|!|0.2
@@ -3734,6 +3779,7 @@ D clus|Cluster headache||0.3
 D sinus|Sinusitis||0.8
 D moh|Medication-overuse headache||0.6
 D glau|Acute angle-closure glaucoma|!|0.1
+D co|Carbon monoxide poisoning|!|0.05
 G Pain (SOCRATES)
 H Site|pick|Site:
 - One side {mig:2} @0
@@ -3743,7 +3789,7 @@ H Site|pick|Site:
 - Face and forehead {sinus:2} @4
 - Back of the head and neck {sah:1,mening:1,tth:1} @5
 H Onset|one|Onset:
-! Sudden, worst ever, at maximum within a minute {sah:6} @6
+! Sudden, worst ever, at its peak within 5 minutes {sah:6} @6
 - Builds up over minutes to hours {mig:2} @7
 - Gradually worsening over weeks {mass:2} @8
 H Character|pick|Character:
@@ -3757,6 +3803,7 @@ H Timing|pick|Timing:
 ! Worse in the morning on waking {mass:1} @15
 ! New headache after 50 {gca:3,mass:1} @16
 ! Different from their usual headaches @x600
+! Others at home ill too, or heater or generator indoors {co:6} @x900
 H Exacerbating factors|pick|Worse with:
 ! Coughing, straining or lying flat {mass:1} @17
 - Bending forward {sinus:2} @18
@@ -3808,6 +3855,7 @@ H Past history|pick|Past history:
 - Sinus or ear infection {sinus:2,mening:1} @x21
 - Previous stroke or TIA {sah:1,mass:1} @x22
 - Kidney disease @x23
+! Pregnant, or gave birth in the last 6 weeks {mass:2,sah:1} @x901
 H Drugs|pick|Takes:
 - Anticoagulants {sah:1} @50
 - Contraceptive pill {mig:1} @51
@@ -3869,7 +3917,7 @@ H Onset|one|Onset:
 - Gradual {mass:1,anaem:1} @4
 H Duration of episodes|one|Lasts:
 - Seconds, under a minute {bppv:3} @5
-- Minutes {arr:1,orth:1,anx:1} @6
+- Minutes {arr:1,orth:1,anx:1,post:2} @6
 - Hours {men:2} @7
 - Continuous for days {vn:2,post:1} @8
 H Triggers|pick|Brought on by:
@@ -3891,12 +3939,13 @@ N Any of these with vertigo means a central cause until proven otherwise.
 ! Slurred speech {post:2} @20
 ! Facial numbness {post:2} @21
 ! Cannot walk straight {post:2} @22
+! New severe headache or neck pain with the dizziness {post:3} @x900
 H Vomiting|pick
 - Vomiting {vn:2} @23
 H Heart|pick
 - Palpitations {arr:2} @24
 - Chest pain {arr:2} @25
-- Blackouts {arr:2} @26
+! Blackouts {arr:2} @26
 H Anaemia and sugar|pick
 - Tiredness, pallor, heavy periods or bleeding {anaem:1} @27
 - Sweating, hunger, tremor, better with sugar {hypog:2} @28
@@ -3956,7 +4005,7 @@ Y Standing BP and bleeding|orth,bleed|Bleeding,Trigger
 Y Heart|arr,as,pe,dis|Past medical history,Clot,Family history,Warning
 Y Mimics (fit, sugar, stroke)|sz,hypog,dka,cns|During,After,Sugar and neurology
 SC
-I ECG in all; lying and standing BP; glucose; FBC; troponin if chest pain; echo; 24 h Holter or event recorder; tilt-table test if vasovagal unclear; CTPA if PE suspected; EEG/CT head only if seizure or injury suspected
+I ECG in all; lying and standing BP; glucose; FBC; troponin if chest pain; echo; 24 h Holter or event recorder; tilt-table test if vasovagal unclear; CTPA if PE suspected; EEG/CT head only if seizure or injury suspected; pregnancy test in any woman who could be pregnant
 D vv|Vasovagal||2
 D orth|Orthostatic hypotension||1.2
 D arr|Arrhythmia (VT, heart block)|!|0.6
@@ -3978,7 +4027,7 @@ N Near-faints too: ask what brings them on (standing up, standing for long, stro
 - In a hot room {vv:1} @1
 * On standing up quickly {orth:6} @2
 ! During exertion {as:5,arr:4} @3
-- Lying down {arr:2} @4
+! Lying down {arr:2} @4
 - After passing urine, coughing or swallowing {sit:7} @5
 - Turning the head or tight collar {carot:4} @6
 H Trigger|pick|Triggered by:
@@ -4007,13 +4056,14 @@ H After|pick|After:
 - Quick recovery, clear-headed {vv:1,arr:1} @20
 * Confused for minutes to hours {sz:3} @21
 ! Injured {arr:2} @22
-- Flushed on recovery {vv:2,arr:1} @23
+- Flushed on recovery {arr:3} @23
 - Nausea or vomiting on waking {vv:2} @x805
 - Drives (including for work) or works at heights (safety advice) @x600
 G Associated symptoms
 H Bleeding|pick
 ! Black stool or vomiting blood {bleed:3} @24
 - Heavy vaginal bleeding {bleed:3} @25
+! Missed period or early pregnancy, with tummy pain {bleed:4} @x900
 H Clot|pick
 - One leg swollen or recent surgery {pe:2} @26
 G Background for this complaint
@@ -4120,6 +4170,7 @@ H Before|pick|Before:
 - Upset or emotional trigger {pnes:2} @3
 - Missed a meal on insulin or tablets {hypog:4} @4
 - Sleep deprivation {epi:1} @5
+! During exercise, or palpitations or chest pain first {syn:4} @x900
 G During
 H During|pick|During:
 - Stiffened then jerked rhythmically, both sides {epi:2} @6
@@ -4127,7 +4178,7 @@ H During|pick|During:
 - Eyes closed, side-to-side head movement {pnes:2} @8
 - Bit the side of the tongue {epi:2} @9
 - Incontinent {epi:2} @10
-- Lasted over 5 minutes {pnes:1,epi:1} @11
+! Lasted over 5 minutes {pnes:1,epi:1} @11
 G After
 H After|pick|After:
 - Confused or sleepy for minutes to hours {epi:2} @12
@@ -4154,6 +4205,7 @@ H Substances|pick|Substance:
 - Heavy alcohol use {alc:3} @26
 - Recently stopped or binged {alc:3} @27
 - Recreational drug use or withdrawal {alc:3} @28
+- Tramadol, or too much of a medicine {alc:4} @x901
 H Past history|pick|Past history:
 - Diabetes on insulin or sulfonylurea {hypog:4} @29
 - Previous stroke {strk:1} @30
@@ -4167,7 +4219,7 @@ H Past history|pick|Past history:
 - Head injury or brain surgery in the past {epi:1,trauma:1} @x26
 - Fits with fever in childhood, or birth injury {epi:1} @x27
 - Previous meningitis or encephalitis {epi:1} @x28
-- Pregnant or just delivered {eclamp:2} @x29
+! Pregnant or just delivered {eclamp:2} @x29
 - Atrial fibrillation or heart disease {strk:1,syn:1} @x30
 H Family history|pick|Family history:
 - Epilepsy {epi:2} @32
@@ -4203,7 +4255,7 @@ Y Muscle and junction|mg,myop,hypok|Muscle
 Y MS|ms|Course
 Y Sugar|hypog|Other
 SC gcs
-I Blood glucose and ABC first; urgent CT or MRI brain; ECG and telemetry; FBC, U&E, glucose, lipids, ESR; carotid imaging; echo; thrombolysis or thrombectomy window decided by stroke team; MRI spine and lumbar puncture, nerve conduction studies as indicated for non-stroke causes
+I Blood glucose and ABC first; urgent CT or MRI brain; ECG and telemetry; FBC, U&E, glucose, lipids, ESR; carotid imaging; echo; thrombolysis or thrombectomy window decided by stroke team; MRI spine and lumbar puncture, nerve conduction studies as indicated for non-stroke causes; repeated vital capacity if Guillain-Barre or myasthenia suspected
 D strk|Stroke (ischaemic / haemorrhagic)|!|1.2
 D tia|TIA||0.5
 D gbs|Guillain-Barre syndrome|!|0.2
@@ -4231,7 +4283,7 @@ H Distribution|pick|Weak:
 - Hands and feet {pn:2,gbs:1} @8
 - Starts in the feet and climbs {gbs:4} @9
 H Course|pick|Course:
-- Fully resolved within 24 hours {tia:6,strk:-3} @10
+! Fully resolved within 24 hours {tia:6,strk:-3} @10
 - Worse with use, by the evening {mg:3} @11
 - Relapses and remissions {ms:2} @12
 G Associated symptoms
@@ -4240,6 +4292,7 @@ H Stroke symptoms|pick
 ! Loss of vision or double vision {strk:1,ms:1} @14
 - Drooping eyelid {mg:3} @15
 - Difficulty swallowing {mnd:2,mg:1} @16
+! Short of breath, weak cough or choking on fluids {gbs:3,mg:3} @x900
 H Sensation|pick
 - Numb or tingling feet and hands {pn:2,gbs:2} @17
 - Tingling that comes and goes, in a young adult {ms:2} @18
@@ -4323,11 +4376,12 @@ D ca|Gastric or oesophageal cancer|!|0.4
 D oes|Oesophagitis||0.5
 D ang|Angiodysplasia / Dieulafoy lesion||0.2
 D coag|Coagulopathy / anticoagulants||0.3
+D aef|Aorto-enteric fistula|!|0.05
 Y Ulcer and erosions|pu,gast,oes|Before the bleed,Drugs
 Y Varices|var|Liver,Alcohol
 Y Tear|mw|Before the bleed
 Y Cancer|ca|Cancer
-Y Clotting and vessel lesions|coag,ang|Drugs
+Y Clotting and vessel lesions|coag,ang,aef|Drugs
 G The bleed (Browse)
 M Vomited · Coffee grounds · Melaena|Make sure it was vomited, not coughed up · coffee grounds = blood altered by stomach acid · melaena = black tarry stool from an upper GI bleed
 H What came up|pick|Vomited:
@@ -4363,7 +4417,7 @@ H Past history|pick|Past history:
 * Known liver disease or varices {var:3} @18
 - Bleeding disorder {coag:2} @19
 - Aortic stenosis {ang:3} @20
-! Previous aortic graft (aorto-enteric fistula) @x501
+! Previous aortic graft (aorto-enteric fistula) {aef:6} @x501
 - Recurrent bleeds with no cause found {ang:2} @21
 - Kidney disease or dialysis {ang:2} @x20
 - Hypertension, IHD or stroke on aspirin {coag:1} @x21
@@ -4404,7 +4458,7 @@ E Rectal examination|pick
 
 @ascites|Abdominal distension / ascites|Gastrointestinal|Medicine
 SC cp
-I Ascitic tap: cell count and neutrophils (over 250 = SBP), albumin (SAAG), protein, culture, cytology; LFT, albumin, INR, FBC, U&E; urine protein; USS with Doppler; CT abdomen; AFP; echo if cardiac; upper endoscopy for varices
+I Ascitic tap: cell count and neutrophils (over 250 = SBP), albumin (SAAG), protein, culture, cytology; LFT, albumin, INR, FBC, U&E; urine protein; USS with Doppler; CT abdomen; AFP; echo if cardiac; upper endoscopy for varices; pregnancy test; CA125 in women; urgent CT if obstruction suspected
 D cirr|Cirrhosis / portal hypertension||1.5
 D mal|Malignant ascites (ovarian, GI, peritoneal)|!|0.6
 D hf|Heart failure||0.6
@@ -4414,12 +4468,14 @@ D budd|Budd-Chiari / portal vein thrombosis|!|0.1
 D sbp|Spontaneous bacterial peritonitis|!|0.2
 D obes|Obesity / gas / faeces / pregnancy / fibroid||0.8
 D ovar|Large ovarian cyst||0.2
+D ob|Bowel obstruction|!|0.3
 Y Liver|cirr,budd,sbp|Liver,Infected ascites
 Y Cancer|mal|Cancer
 Y Heart|hf|Heart
 Y Kidney|nephr|Kidney
 Y TB|tb|TB
 Y The other F's|obes,ovar|The other F's
+Y Blocked bowel|ob|The other F's
 G The swelling (Browse)
 M The 6 F's|Fetus · Flatus · Faeces · Fat · Fluid (free ascites or a cyst) · Fibroids and other big tumours
 H Onset|one|Onset:
@@ -4432,6 +4488,7 @@ H Course|pick|Course:
 H The other F's|pick
 * Missed period {obes:3} @19
 - Constipation, wind, bloating {obes:1} @18
+! No stool or wind at all, with vomiting {ob:5} @x900
 G If it is fluid: which organ?
 M Liver · Cancer · Heart · Kidney · TB|Then ask about infection of the fluid (fever, pain, confusion)
 H Liver|pick
@@ -4441,6 +4498,7 @@ H Cancer|pick
 ! Weight loss and poor appetite {mal:2} @7
 - Change in bowel habit {mal:2} @8
 - Pelvic pain or abnormal vaginal bleeding {mal:1,ovar:1} @9
+! Bloated most days, or full after a few bites {mal:2,ovar:1} @x901
 H Heart|pick
 * Breathless lying flat {hf:3} @10
 * Ankle swelling {hf:3} @11
@@ -4510,8 +4568,9 @@ Y Urine|uti|Urine
 Y Skin and joints|ctd|Skin and joints
 Y Sepsis|sep|General
 Y Not infection|lym,drug|General,Drugs
+Y Bleeding fever (Crimean-Congo)|cchf|Exposure
 SC qsofa,news
-I Blood cultures before antibiotics if unwell; FBC, CRP, U&E, LFT, lactate; urine dip and culture; CXR; malaria film if travel; Widal, Brucella serology, typhoid culture in endemic areas; echo if murmur; sputum AFB; CT if abscess or malignancy suspected; HIV test
+I Blood cultures before antibiotics if unwell; FBC, CRP, U&E, LFT, lactate; urine dip and culture; CXR; malaria film if travel; Widal, Brucella serology, typhoid culture in endemic areas; echo if murmur; sputum AFB; CT if abscess or malignancy suspected; HIV test; if bleeding, or livestock or tick contact: isolate, wear full protection before taking blood, then CCHF PCR and clotting
 D vir|Viral infection||2
 D uti|UTI / pyelonephritis||1
 D pneu|Pneumonia||1
@@ -4524,6 +4583,7 @@ D ctd|Connective tissue disease / vasculitis||0.3
 D drug|Drug fever||0.2
 D mening|Meningitis|!|0.2
 D sep|Sepsis (any source)|!|0.5
+D cchf|Crimean-Congo haemorrhagic fever|!|0.1
 G The fever
 H Duration|one|Fever for:
 - Under 2 weeks {vir:2} @0
@@ -4557,6 +4617,7 @@ H Skin and joints|pick
 ! Rash {mening:2,ctd:1} @18
 - Joint pain {ctd:2,ent:1} @19
 - Mouth ulcers or sun-sensitive rash {ctd:2} @20
+! Bleeding gums, nosebleeds or easy bruising {cchf:4,sep:2,lym:1} @x901
 H General|pick
 - Weight loss {tb:2,lym:1} @21
 - Itch {lym:2} @22
@@ -4571,6 +4632,7 @@ H Exposure|pick|Exposure:
 - Injecting drugs {ie:3} @29
 - Unsafe water or street food {ent:2} @x601
 - Similar illness in the family or neighbours {vir:1,ent:1} @x602
+* Slaughtering, handling raw meat, or a tick bite {cchf:2} @x900
 H Past history|pick|Past history:
 - Valve disease or prosthetic valve {ie:3} @30
 - Recent dental work {ie:3} @31
@@ -4579,7 +4641,7 @@ H Past history|pick|Past history:
 - Diabetes {sep:1,uti:1,abs:1} @x20
 - Kidney disease or dialysis {uti:1,ie:1} @x21
 - Liver disease {sep:1,abs:1} @x22
-- Cancer or on chemotherapy {lym:2,sep:1} @x23
+! Cancer or on chemotherapy {lym:2,sep:1} @x23
 - Sickle cell or splenectomy {sep:2} @x24
 - HIV {tb:2,sep:1} @x25
 - Recent hospital stay or catheter {uti:2,sep:1} @x26
@@ -4680,11 +4742,12 @@ H Past history|pick|Past history:
 - Head injury or pituitary surgery {di:3} @27
 - Known diabetes on insulin or tablets {dm:2,dka:1} @x20
 - Family history of diabetes {dm:1} @x21
+! Known cancer {hyperca:4} @x900
 H Drugs|pick|Takes:
 - Diuretics {drug:2} @28
 - Lithium {drug:2} @29
-- Steroids {drug:2} @30
-- SGLT2 inhibitor {drug:2} @31
+- Steroids {dm:2} @30
+- SGLT2 inhibitor {drug:2,dka:2} @31
 H Family history|pick|Family history:
 - Diabetes {dm:1} @32
 G General examination
@@ -4735,7 +4798,7 @@ G The blood pressure
 H How found|pick|Found:
 N Hypertension is almost always symptomless; only severe hypertension rarely causes headache or visual upset. Most is essential; look for a secondary cause in the young, the sudden or the resistant (Macleod p55 to 56, Box 4.13).
 - On routine check @0
-- Diagnosed under 30 {coarct:3,ren:1,pa:1} @1
+- Diagnosed under 40 {ren:2,pa:2,coarct:1,rav:1} @1
 * Came on quickly or suddenly worse {rav:3} @2
 - Hard to control on 3 drugs {pa:2,rav:1} @3
 - Years ago, on treatment since @x600
@@ -4764,7 +4827,7 @@ H Sleep|pick
 H Legs|pick
 - Leg pain on walking in a young patient {coarct:3} @17
 H Pregnancy|pick
-! Over 20 weeks pregnant {preg:5} @18
+! Over 20 weeks pregnant, or gave birth in last 6 weeks {preg:5} @18
 ! Swelling of face and hands {preg:3} @19
 ! Flashing lights or pain under the right ribs {preg:3} @x4
 G Background for this complaint
@@ -4822,9 +4885,9 @@ E Urine and legs|pick
 Y Wear and injury|oa,trauma|Timing
 Y Inflammatory|ra,ps,sle|Skin and nails,General
 Y Crystals|gout|Diet
-Y Infection|sept,react,viral|Infection,Preceding illness
+Y Infection|sept,react,viral,bruc|Infection,Preceding illness
 SC
-I FBC, ESR/CRP; uric acid; RF and anti-CCP; ANA; HLA-B27 if spondyloarthropathy suspected; X-ray; joint aspiration with Gram stain, culture and crystal microscopy if a hot swollen joint; urgent orthopaedic or rheumatology review if septic arthritis is possible
+I FBC, ESR/CRP; uric acid; RF and anti-CCP; ANA; HLA-B27 if spondyloarthropathy suspected; X-ray; joint aspiration with Gram stain, culture and crystal microscopy if a hot swollen joint; urgent orthopaedic or rheumatology review if septic arthritis is possible; Brucella serology and blood cultures if raw milk or animal contact
 D oa|Osteoarthritis||2
 D ra|Rheumatoid arthritis||0.8
 D gout|Gout / pseudogout||0.8
@@ -4834,6 +4897,7 @@ D sle|SLE||0.2
 D react|Reactive arthritis||0.2
 D viral|Viral arthritis||0.3
 D trauma|Trauma / mechanical||0.6
+D bruc|Brucellosis (joint)||0.15
 G Pain (SOCRATES)
 H Site and number|pick|Joints:
 - One joint {sept:2,gout:2,trauma:1} @0
@@ -4848,12 +4912,12 @@ H Onset|one|Onset:
 - After an injury {trauma:4} @8
 - Gradual over months {oa:2,ra:1} @9
 H Character|pick|Joint is:
-- Red and hot {gout:2,sept:2} @10
+! Red and hot {gout:2,sept:2} @10
 - Swollen {ra:1,gout:1,sept:1} @11
 - Locks or gives way {trauma:3} @12
 H Timing|pick|Timing:
 - Worse with use, better with rest {oa:3} @13
-- Stiff in the morning for over an hour {ra:4} @14
+- Stiff in the morning for over 30 minutes {ra:4} @14
 - Stiff in the morning for under 30 minutes {oa:2} @15
 - Back stiffness that improves with exercise {ps:3} @16
 - Started at night {gout:2} @17
@@ -4869,6 +4933,7 @@ H Infection|pick
 H Preceding illness|pick
 - Diarrhoea, urethritis or red eye in the last weeks {react:3} @23
 - Recent viral illness, settling in weeks {viral:6} @24
+* Raw milk or soft cheese, or works with farm animals {bruc:4} @x900
 H Skin and nails|pick
 - Psoriasis {ps:3} @25
 - Pitted nails {ps:3} @26
@@ -4965,7 +5030,7 @@ H Character|pick|Character:
 - Colicky {renal:3} @10
 H Radiation|pick|Radiates to:
 - Below the knee, in a nerve root pattern {disc:4} @11
-- Both legs {cord:1,stenosis:2} @12
+! Both legs {cord:1,stenosis:2} @12
 - Around to the abdomen {aaa:1,renal:1} @13
 H Timing|pick|Timing:
 ! Night pain, not eased by rest {mets:2,inf:1} @14
@@ -4981,17 +5046,19 @@ H Severity|one|Severity:
 G Red flags for the spine
 H Cauda equina and cord|pick
 N Ask every patient with back pain.
-! Numb around the anus or genitals (saddle) {cord:2} @22
-! Difficulty passing urine or incontinence {cord:2} @23
-! Bowel incontinence {cord:2} @24
+! Numb around the anus or genitals (saddle) {cord:5} @22
+! Difficulty passing urine or incontinence {cord:4} @23
+! Bowel incontinence {cord:4} @24
 ! Weakness of both legs {cord:2} @25
+! New loss of sexual function or feeling {cord:3} @x900
 H Cancer and infection|pick
 ! Age over 50 with new pain {mets:2} @26
-! Previous cancer {mets:2} @27
+! Previous cancer {mets:4} @27
 ! Weight loss {mets:2} @28
 ! Fever {inf:2} @29
 ! Injecting drugs or immunosuppressed {inf:2} @30
 ! TB {inf:2} @31
+* Raw milk or farm animals (brucellosis) {inf:3} @x901
 G Associated symptoms
 H Other causes|pick
 - Blood in urine {renal:3} @32
@@ -5076,6 +5143,7 @@ H Character|pick|Rash:
 - Wheals that come and go within 24 hours {urt:4} @12
 - Blisters {sjs:2,viral:1} @13
 - Red, hot, spreading area {inf:5} @14
+! Purple spots that do not fade when pressed {mening:4,vas:4} @x900
 H Course|pick|Course:
 - Spots appear in crops {viral:3} @15
 - Preceded by fever and malaise {viral:3} @16
@@ -5086,6 +5154,8 @@ H Danger|pick
 ! Fever with headache, vomiting or drowsiness {mening:2} @19
 ! Mouth or eye sores {sjs:2} @20
 ! Skin peeling or painful {sjs:2} @21
+! Swollen tongue or throat, wheeze or faint with the rash {urt:4} @x901
+! Pain far worse than the skin looks, getting worse fast {inf:4} @x902
 H Systemic|pick
 - Joint pain {sle:2,vas:2} @22
 - Tiredness {sle:2} @23
@@ -5103,7 +5173,7 @@ H Past history|pick|Past history:
 - Diabetes {inf:2} @x20
 - Immunosuppressed or HIV {viral:1,inf:1} @x21
 H Drugs|pick|Takes:
-- New drug in the last 3 weeks {sjs:2,urt:1} @32
+- New drug in the last 2 months {sjs:2,urt:1} @32
 - Antibiotics, anticonvulsants or allopurinol {sjs:1} @33
 H Exposure|pick
 - New soap, cream or contact at work {ecz:2} @34
@@ -5169,11 +5239,13 @@ H Kidney itself|pick
 - Swelling of face or legs {gn:2} @13
 - Rash, fever after a new drug {ain:2} @14
 - Muscle pain after a fall, long lie or crush {rhab:2} @15
+! Coughing blood, or repeated nosebleeds {gn:4} @x900
 G Post-renal: obstruction
 H Obstruction|pick
 - Hesitancy or poor stream {post:2} @16
 - Loin-to-groin colic {post:2} @17
 - Pelvic or prostate cancer {post:2} @18
+! Only one working kidney, or a transplant {post:2} @x901
 G Background for this complaint
 H Drugs|pick|Takes:
 N Stop or hold nephrotoxins.
@@ -5240,7 +5312,7 @@ H Urinary symptoms|pick|With:
 - Suprapubic pain {cys:2} @4
 - No frequency {urethr:2,vag:1} @5
 - Blood in urine {cys:1,stone:2} @6
-- Painless blood in urine {ca:2} @7
+! Painless blood in urine {ca:2} @7
 - Burning at the start of the stream {urethr:1} @x600
 - Burning at the end of the stream {cys:1} @x601
 - Getting up at night to pass urine {cys:1} @x602
@@ -5261,9 +5333,10 @@ H Men|pick
 - Poor stream {pros:3} @16
 H Stone|pick
 - Colicky loin-to-groin pain {stone:4} @17
+! Stone-type pain together with fever or shivering {urosep:4,stone:2,pyelo:1} @x900
 G Background for this complaint
 H Risk factors|pick|Risk factor:
-- Pregnant {cys:1,pyelo:1} @18
+! Pregnant {cys:1,pyelo:1} @18
 - Diabetes {cys:1,pyelo:1} @19
 - Catheter {cys:1,pyelo:1} @20
 - Known urinary tract abnormality {cys:1,pyelo:1} @21
@@ -5303,7 +5376,7 @@ Y Veins and lymph|ven,lymph,stp|Extent,Pain
 Y Pelvic mass|ca|Cancer
 Y Injury|trauma|Onset
 SC
-I Wells DVT score; D-dimer if low or moderate probability; compression Doppler USS of the leg; start anticoagulation if high probability and imaging is delayed; CT abdomen and pelvis for pelvic mass if unprovoked; cellulitis: bloods and skin swab; Baker's cyst: USS
+I Wells DVT score; score 2 or more: leg ultrasound within 4 h, or anticoagulate while waiting; score 1 or less: D-dimer first; pregnant: ultrasound, not Wells or D-dimer; look for cancer only if symptoms or signs suggest it; cellulitis: bloods and skin swab; Baker's cyst: USS
 D dvt|DVT|!|1
 D cell|Cellulitis|!|0.8
 D bak|Ruptured Baker's cyst / calf muscle tear||0.4
@@ -5330,6 +5403,7 @@ H Pain|pick|Pain:
 - Red, tender cord along a vein {stp:4} @x804
 - Bursting pain in the whole leg on walking, eased by raising the leg {ven:2,dvt:1} @x803
 - Painless {lymph:1,ven:1} @10
+! Pain far worse than the leg looks {cell:3} @x900
 G Associated symptoms
 H Infection|pick
 - Fever {cell:3} @11
@@ -5399,7 +5473,7 @@ Y Liver and kidney|hepat,ur|Liver and kidney
 Y Salts|elec|Electrolytes
 Y Memory and mood|dem,dep|Mood,Baseline
 SC gcs,news,qsofa
-I ABC, glucose first; GCS and observations; FBC, U&E, Ca, LFT, ammonia, glucose, blood ketones, osmolality, ABG, CRP, TFT, B12; blood and urine cultures; urine dip; ECG; CXR; CT head; lumbar puncture if infection suspected; toxicology; 4AT or MMSE/MOCA for cognition; thiamine before glucose in alcohol-dependent patients
+I ABC, glucose first; GCS and observations; FBC, U&E, Ca, LFT, ammonia, glucose, blood ketones, osmolality, ABG, CRP, TFT, B12; blood and urine cultures; urine dip; ECG; CXR; CT head; lumbar puncture if infection suspected; toxicology; 4AT or MMSE/MOCA for cognition; low sugar: give glucose at once, with thiamine alongside or straight after if alcohol-dependent; carboxyhaemoglobin if carbon monoxide possible
 D del|Delirium (infection, drugs, metabolic)|!|2
 D dem|Dementia||1
 D hypog|Hypoglycaemia|!|0.4
@@ -5440,13 +5514,14 @@ H Brain|pick
 - Witnessed fit, tongue bite or incontinence before the confusion {ict:4,strk:1} @x24
 - Recent head injury or fall {strk:3} @x25
 H Sugar|pick
-- Sweating, missed meal, on insulin or sulfonylurea {hypog:3} @15
+! Sweating, missed meal, on insulin or sulfonylurea {hypog:3} @15
 - Known diabetes, very thirsty and passing a lot of urine for days {dka:4,del:1} @x20
 - Missed insulin, or a recent infection in a diabetic {dka:3} @x21
 - Type 2 diabetes, drinking little, drowsy over days {dka:3} @x22
 ! Vomiting, abdominal pain and deep fast breathing {dka:4} @x23
 H Breathing|pick
 - COPD, breathless, on oxygen {hyp:4} @16
+! Heater or generator indoors, or others at home ill too {hyp:4} @x900
 H Liver and kidney|pick
 - Known liver disease, bleeding or constipation {hepat:4} @17
 - Known kidney disease, vomiting, itch {ur:4} @18
@@ -5455,7 +5530,7 @@ H Mood|pick
 - Hearing voices or false beliefs {dep:2} @20
 H Alcohol|pick
 - Heavy drinking, poor diet {alc:2} @21
-- Unsteady walking, double vision {alc:2} @22
+! Unsteady walking, double vision {alc:2} @22
 - Stopped or cut down drinking in the last few days {alc:4} @x1
 ! Shaking, sweating, seeing things or very agitated {alc:3,del:1} @x2
 H Electrolytes|pick
@@ -5515,7 +5590,7 @@ E Chest, abdomen, bladder|pick
 
 @vomit|Vomiting / nausea|Gastrointestinal|Medicine
 SC
-I Pregnancy test; glucose, ketones, U&E, Ca, LFT, amylase or lipase; FBC, CRP; urine dip; ECG if epigastric pain; AXR or CT if obstruction; OGD if upper GI alarm features; stop likely drugs; rehydrate
+I Pregnancy test; glucose, ketones, U&E, Ca, LFT, amylase or lipase; FBC, CRP; urine dip; ECG if epigastric pain; AXR or CT if obstruction; OGD if upper GI alarm features; stop likely drugs; rehydrate; CT or ultrasound if appendicitis possible; pelvic ultrasound if ectopic pregnancy possible
 D gast|Gastroenteritis||2
 D pu|Peptic ulcer / gastritis||0.8
 D ob|Bowel obstruction|!|0.4
@@ -5525,6 +5600,7 @@ D dka|DKA / metabolic (uraemia, hypercalcaemia)|!|0.3
 D drug|Drugs / chemotherapy||0.8
 D panc|Pancreatitis / biliary|!|0.4
 D mi|Inferior MI|!|0.2
+D app|Acute appendicitis|!|0.3
 Y Gut infection|gast|Infection
 Y Ulcer|pu|What comes up,Gut
 Y Obstruction|ob|What comes up,Gut
@@ -5534,6 +5610,7 @@ Y Metabolic|dka|Metabolic
 Y Pregnancy|preg|Pregnancy
 Y Drugs and alcohol|drug|Drugs and habits
 Y Heart|mi|Chest
+Y Appendix|app|Gut
 G The vomiting (Browse)
 M What comes up tells the level|Watery and acid, no bile: pyloric · green, bile-stained: high small bowel · brown, foul, faeculent: low small bowel
 H Onset|one|Onset:
@@ -5563,6 +5640,7 @@ H Gut|pick
 * Colicky pain and distension {ob:1} @13
 ! No stool or wind {ob:2} @14
 - Epigastric pain to the back {panc:3} @15
+! Pain moved from the navel to the lower right side {app:5} @x900
 H Head|pick
 ! Headache or neck stiffness {cns:2} @16
 - Visual disturbance {cns:2} @17
@@ -5571,6 +5649,7 @@ H Metabolic|pick
 ! Thirst, passing a lot of urine, deep breathing {dka:2} @19
 H Pregnancy|pick
 * Missed period or breast tenderness {preg:3} @20
+! Early pregnancy with lower tummy pain or bleeding {preg:4} @x901
 H Chest|pick
 ! Chest pain and sweating {mi:2} @21
 G Background for this complaint
@@ -5617,7 +5696,7 @@ E Neuro and rectal|pick
 
 @scrotum|Scrotal swelling / testicular pain|Urology|Surgery
 Y Twist|tors,tort|Onset
-Y Infection|epid|With pain
+Y Infection|epid,fg|With pain
 Y Fluid|hyd,spc|Character
 Y Veins|var|Timing
 Y Tumour|ca|Tumour
@@ -5634,16 +5713,17 @@ D spc|Epididymal cyst / spermatocele||0.6
 D hern|Inguinoscrotal hernia||0.6
 D trauma|Trauma / haematocele||0.3
 D tort|Torsion of the appendix testis||0.3
+D fg|Fournier's gangrene|!|0.1
 G Pain or swelling
 H Onset|one|Onset:
 ! Sudden severe pain {tors:3} @0
 - Over a day or two {epid:2} @1
 - Gradual painless swelling {hyd:3,ca:1,spc:1} @2
-- After an injury {trauma:6} @3
+- After an injury {trauma:4,tors:2} @3
 H Character|pick|It is:
 - Severe pain {tors:2,epid:1} @4
 - Dragging ache, worse standing {var:3} @5
-- Painless lump in the testis {ca:3} @6
+! Painless lump in the testis {ca:3} @6
 - Smooth lump above the testis {spc:6} @7
 - Comes down from the groin, goes back {hern:3} @8
 H Side|pick|Side:
@@ -5656,6 +5736,7 @@ H With pain|pick
 ! Nausea or vomiting {tors:2} @12
 - Burning urine or discharge {epid:2} @13
 - Fever {epid:2} @14
+! Skin dark, blistered or redness spreading fast, very ill {fg:6} @x900
 H Tumour|pick
 - Back pain {ca:1} @15
 - Breast swelling {ca:1} @16
@@ -5712,7 +5793,7 @@ Y Bladder|bca,oab|Storage
 Y Nerves|neuro|Spine
 Y Drugs and bowel|drug,constip|Drugs,Bowel
 SC
-I Urine dip and MSU; U&E and creatinine; PSA after counselling; bladder scan and post-void residual; catheterise for acute retention and record residual volume; renal and bladder USS; urodynamics; cystoscopy; flow rate; frequency-volume chart
+I Urine dip and MSU; U&E and creatinine; PSA after counselling, about 6 weeks after any urine infection or retention; emergency spinal MRI if leg weakness or saddle numbness; bladder scan and post-void residual; catheterise for acute retention and record residual volume; renal and bladder USS; urodynamics; cystoscopy; flow rate; frequency-volume chart
 D bph|Benign prostatic hyperplasia||2
 D pca|Prostate cancer|!|0.5
 D uti|UTI / prostatitis||0.8
@@ -5739,7 +5820,8 @@ H Storage|pick|Storage:
 G Retention
 H Retention|pick|Retention:
 ! Sudden, painful, cannot pass urine {bph:3,drug:2,constip:2} @10
-- Painless, overflow dribbling {bph:1,neuro:1} @11
+! Painless, overflow dribbling {bph:1,neuro:1} @11
+! New bed-wetting at night {bph:3,neuro:1} @x900
 G Associated symptoms
 H Infection|pick
 - Burning on passing urine {uti:4} @12
@@ -5750,8 +5832,8 @@ H Cancer|pick
 ! Bone pain {pca:2,bca:2} @16
 - Smoker, or worked with dyes or rubber {bca:3} @x1
 H Spine|pick
-! Back pain with leg weakness {neuro:2} @17
-! Numbness around the anus {neuro:2} @18
+! Back pain with leg weakness {neuro:5} @17
+! Numbness around the anus {neuro:5} @18
 - Bowel problems {neuro:2} @19
 H Bowel|pick
 - Constipation {constip:4} @20
@@ -5844,7 +5926,8 @@ G Associated symptoms
 H Urine|pick
 - Blood in urine {stone:4} @16
 - Burning or frequency {pyelo:3} @17
-- No urinary symptoms {msk:3} @18
+- No urinary symptoms {msk:1,aaa:1} @18
+! Passing little or no urine {stone:2,pyon:2} @x900
 H Infection|pick
 - Fever and rigors {pyelo:3} @19
 ! Fever with colic {pyon:6,stone:-3} @20
@@ -5859,8 +5942,8 @@ G Background for this complaint
 H Past history|pick|Past history:
 - Previous stones {stone:1} @26
 - Gout {stone:1} @27
-! Only one kidney {pyon:4} @28
-- Older hypertensive smoker {aaa:2} @29
+! Only one kidney {stone:2,pyon:1} @28
+! Older hypertensive smoker {aaa:4} @29
 - Diabetes {pyelo:2} @x20
 - Hypertension @x21
 H Habits|pick
@@ -5904,7 +5987,7 @@ Y Prolapse|prolaps|Lump
 Y Skin|pruritus|Bleeding and discharge
 Y Crohn's|crohn|General
 SC
-I Inspect, then gentle PR; proctoscopy or examination under anaesthetic if too painful; FBC, CRP; MRI pelvis for complex fistula; colonoscopy if bleeding or bowel change; incision and drainage for abscess; stool softener and topical GTN or diltiazem for fissure; haemorrhoid banding or surgery by grade
+I Inspect, then gentle PR; proctoscopy or examination under anaesthetic if too painful; FBC, CRP; MRI pelvis for complex fistula; colonoscopy if bleeding or bowel change; incision and drainage for abscess (emergency if sepsis, diabetes or low immunity); glucose; biopsy of any unexplained anal lump or ulcer; stool softener and topical GTN or diltiazem for fissure; haemorrhoid banding or surgery by grade
 D haem|Haemorrhoids||1.5
 D thromb|Thrombosed external haemorrhoid / perianal haematoma||0.8
 D fiss|Anal fissure||1.2
@@ -5928,7 +6011,7 @@ H Timing|pick|Timing:
 H Lump|pick|Lump:
 - Comes down with straining, goes back {haem:3} @7
 - Whole rectum comes out {prolaps:3} @8
-- Hard lump that does not go back {ca:1,thromb:1} @9
+! Hard lump that does not go back {ca:3,thromb:1} @9
 - Warty growths {pruritus:3} @10
 G Associated symptoms
 H Bleeding and discharge|pick
@@ -5941,6 +6024,7 @@ H General|pick
 ! Weight loss {ca:2,crohn:1} @16
 ! Change in bowel habit {ca:2} @17
 - Diarrhoea and abdominal pain {crohn:2} @18
+! Very ill, or redness spreading to scrotum, vulva or groin {abs:5} @x900
 G Background for this complaint
 H Past history|pick|Past history:
 - Previous abscess or drainage {fist:3} @19
@@ -5984,7 +6068,7 @@ E Nodes|pick
 
 @obstr|Vomiting and distension (bowel obstruction)|Emergency|Surgery
 SC news
-I Resuscitate: nil by mouth, IV fluids, NG tube if vomiting, catheter for fluid balance; U&E, lactate, FBC, CRP, amylase, group and save; erect CXR and AXR; contrast CT abdomen and pelvis; early surgical review; urgent theatre if strangulation or peritonism
+I Resuscitate: nil by mouth, IV fluids, NG tube if vomiting, catheter for fluid balance; U&E, lactate, FBC, CRP, amylase, group and save; erect CXR and AXR; contrast CT abdomen and pelvis; adhesions without strangulation: water-soluble contrast, then a film within 24 h; early surgical review; urgent theatre if strangulation or peritonism
 D adh|Adhesional small bowel obstruction||1.5
 D herni|Obstructed or strangulated hernia|!|0.8
 D ca|Colorectal cancer obstruction|!|0.6
@@ -6017,13 +6101,13 @@ H Distension|one|Distension:
 - Marked {ca:3,vol:3} @6
 H Bowels|pick|Bowels:
 * No stool {adh:2,ca:3,vol:3,ileus:2} @7
-* No wind {adh:2,ca:3,vol:3,ileus:2} @8
+! No wind {adh:2,ca:3,vol:3,ileus:2} @8
 - Redcurrant jelly stool (child) {intus:4} @9
 G Find the cause
 M Small bowel: hernias and adhesions · Large bowel: cancer, diverticulitis, volvulus|The commonest causes (Browse). Look at the hernial orifices and for scars.
 H Before this|pick
-* Altered bowel habit, weight loss or rectal bleeding {ca:3} @10
-* Lump in the groin or abdominal wall {herni:3} @11
+! Altered bowel habit, weight loss or rectal bleeding {ca:3} @10
+! Lump in the groin or abdominal wall {herni:3} @11
 - Recent operation {ileus:2} @12
 - Previous attacks of left iliac fossa pain {div:3} @13
 - Gallstone symptoms in an older woman {gall:6} @14
@@ -6080,7 +6164,7 @@ N Always check the hernial orifices.
 
 @mass|Abdominal mass|Gastrointestinal|Surgery
 SC
-I FBC, CRP, U&E, LFT; tumour markers as guided (CEA, CA19-9, CA-125, AFP, beta-hCG); USS abdomen and pelvis; contrast CT chest, abdomen and pelvis; colonoscopy for lower GI mass; OGD for epigastric mass; biopsy under imaging guidance; urgent referral if cancer suspected
+I FBC, CRP, U&E, LFT; tumour markers as guided (CEA, CA19-9, CA-125, AFP, beta-hCG); USS abdomen and pelvis; contrast CT chest, abdomen and pelvis; colonoscopy for lower GI mass; OGD for epigastric mass; biopsy under imaging guidance, but never needle a cystic liver mass before hydatid serology; urgent referral if cancer suspected
 D ca|Colorectal / gastric cancer|!|1
 D hep|Hepatomegaly (cirrhosis, metastases, HCC)|!|0.8
 D spl|Splenomegaly||0.6
@@ -6094,7 +6178,8 @@ D lym|Lymphoma / lymph node mass||0.2
 D fecal|Faecal loading||0.6
 D psoas|Psoas abscess / iliac node or artery mass||0.15
 D divm|Diverticular mass / abscess||0.3
-Y Liver|hep|Liver and spleen
+D hyd|Hydatid cyst of the liver|!|0.3
+Y Liver|hep,hyd|Liver and spleen
 Y Spleen|spl|Liver and spleen
 Y Kidney|kid|Kidney
 Y Bowel|ca,crohn,fecal,divm|Gut
@@ -6130,7 +6215,7 @@ H Gut|pick
 - Chronic constipation {fecal:4} @18
 - Diarrhoea with right iliac fossa pain {crohn:3} @19
 H Liver and spleen|pick
-* Yellow eyes {hep:2} @20
+* Yellow eyes {hep:2,panc:3} @20
 * Fever, night sweats, itch {lym:2,spl:1} @21
 - Lumps elsewhere {lym:1,spl:1} @22
 H Kidney|pick
@@ -6143,6 +6228,7 @@ H Pelvis|pick
 H Other|pick
 - Back pain {aaa:2} @27
 - Hip pain or limp with fever {psoas:2} @28
+! Collapse, or sudden severe tummy or back pain {aaa:5} @x901
 G Background for this complaint
 H Past history|pick|Past history:
 * Alcohol or hepatitis {hep:2} @29
@@ -6150,6 +6236,7 @@ H Past history|pick|Past history:
 - Previous pancreatitis {panc:4} @31
 - TB contact {psoas:2} @32
 - Smoker with hypertension {aaa:2} @33
+- Lives with or handles dogs or sheep {hyd:4} @x900
 H Family history|pick|Family history:
 * Bowel or stomach cancer {ca:1} @34
 - Polycystic kidneys {kid:2} @35
@@ -6213,11 +6300,11 @@ E Rectal and nodes|pick
 
 @varicose|Varicose veins / venous disease|Vascular|Surgery
 Y Superficial valves|prim,scj,spj|Where,Symptoms
-Y Deep veins|dvt|Risk factors
+Y Deep veins|dvt,adv|Risk factors
 Y Thrombophlebitis|acute|Acute
 Y Arteries|art,av|Arterial
 SC
-I Duplex ultrasound of the leg to map reflux (saphenofemoral and saphenopopliteal junctions); ABPI before compression; consider thrombophilia screen only in young or unprovoked DVT; treatment ladder: compression, endovenous ablation, foam sclerotherapy, ligation and stripping
+I Duplex ultrasound of the leg to map reflux (saphenofemoral and saphenopopliteal junctions); ABPI before compression; consider thrombophilia screen only in young or unprovoked DVT; treatment order: endothermal ablation, then foam, then surgery; compression only if these do not suit; thrombophlebitis: duplex, and anticoagulate if long or near the groin junction
 D prim|Primary varicose veins||2
 D scj|Saphenofemoral incompetence||1
 D spj|Saphenopopliteal incompetence||0.4
@@ -6225,6 +6312,7 @@ D dvt|Previous DVT / post-thrombotic syndrome||0.5
 D acute|Superficial thrombophlebitis|!|0.3
 D art|Arterial disease (ulcer, claudication)||0.2
 D av|Arteriovenous malformation / pelvic cause||0.05
+D adv|Acute DVT / pulmonary embolism|!|0.15
 G The veins
 H Where|pick|Veins on:
 - Inner thigh and calf {scj:2} @0
@@ -6235,9 +6323,10 @@ H Symptoms|pick|Symptoms:
 - Itching {prim:2} @4
 - Worse at the end of the day and in heat {prim:2} @5
 - Cosmetic concern only {prim:1} @6
-- Bled from a vein {prim:3} @7
+! Bled from a vein {prim:3} @7
 H Acute|pick|Now:
 ! Sudden painful hard red cord along a vein {acute:6} @8
+! New swelling or pain in one calf, or sudden breathlessness {adv:5} @x900
 G Complications
 H Skin|pick
 - Brown skin at the ankle {scj:1,dvt:1} @9
@@ -6282,7 +6371,7 @@ N Tourniquet (Trendelenburg) test; then hand-held Doppler at the junctions; list
 
 @skinlump|Skin or soft tissue lump|Surgery|Surgery
 SC
-I Examine all lumps for site, size, shape, surface, edge, consistency, fluctuance, transillumination, pulsatility, mobility, skin and nodes; excision biopsy for suspected melanoma (2 mm margins) with urgent referral; USS or MRI for deep or large soft tissue lump over 5 cm (sarcoma); FNAC; swab for abscess; incision and drainage
+I Examine all lumps for site, size, shape, surface, edge, consistency, fluctuance, transillumination, pulsatility, mobility, skin and nodes; excision biopsy for suspected melanoma (2 mm margins) with urgent referral; USS or MRI for deep or large soft tissue lump over 5 cm (sarcoma); FNAC for lymph nodes; core biopsy, not FNAC, for suspected sarcoma; swab for abscess; incision and drainage
 D lip|Lipoma||2
 D seb|Sebaceous (epidermoid) cyst||2
 D abs|Abscess||1
@@ -6293,9 +6382,10 @@ D sarc|Soft tissue sarcoma|!|0.1
 D gang|Ganglion||0.5
 D node|Lymph node||0.8
 D derm|Dermatofibroma / wart / benign naevus||0.6
+D leish|Cutaneous leishmaniasis (Baghdad boil)||0.3
 Y Skin|seb,bcc,scc,mel,derm|Symptoms,Look
 Y Fat|lip|Feel
-Y Infection|abs|Symptoms
+Y Infection|abs,leish|Symptoms
 Y Tendon sheath|gang|Where is it
 Y Lymph node|node|Cause,Nodes and local tissues
 Y Deep tissue|sarc|Relations
@@ -6307,6 +6397,7 @@ H Where is it|pick|Site:
 - Near a joint or tendon, wrist {gang:3} @1
 - Neck, armpit or groin {node:4} @2
 - Trunk, shoulders or limbs {lip:1,seb:1} @3
+! Dark patch on the sole, palm or under a nail {mel:4} @x900
 H When first noticed|one|First noticed:
 N Write "first noticed", not "appeared": many lumps are present long before the patient finds them.
 * Days ago {abs:2} @6
@@ -6323,7 +6414,7 @@ N Pain usually means inflammation, not cancer. A painless lump is not reassuring
 * Painful, red and hot (throbbing) {abs:2} @10
 - Discharges cheesy material {seb:4} @11
 ! Bleeds or itches (mole) {mel:3} @12
-- Crusted or ulcerated {scc:4,bcc:2} @13
+! Crusted or ulcerated {scc:4,bcc:2} @13
 - Interferes with movement, breathing or swallowing @x305
 H Changed since noticed|pick|Lump:
 ! Growing quickly {scc:4,sarc:2} @5
@@ -6341,6 +6432,7 @@ H Cause|pick|Patient links it to:
 - An injury at the site @x311
 * Infection or a cut in the area it drains {node:4} @15
 - Fever {abs:2} @14
+* Insect bite, then a slow painless crusted sore {leish:5} @x901
 G Background for this complaint
 H Risk factors|pick|Risk factor:
 * Sun exposure or sunburn {mel:1,bcc:1,scc:1} @16
@@ -6397,7 +6489,7 @@ N Never examine only the lump: examine the whole patient.
 - Signs of systemic illness (weight loss, fever) {node:1,sarc:1} @x209
 @dyspep|Dyspepsia / epigastric pain|Upper GI|Surgery
 SC
-I Test and treat for H. pylori; urgent OGD if alarm features (age over 55 with new symptoms, dysphagia, weight loss, anaemia, vomiting, melaena, mass); FBC, ferritin, LFT, amylase or lipase; ECG if chest pain; USS biliary; trial of PPI; stop NSAIDs
+I Test and treat for H. pylori (2 weeks off PPI, 4 weeks off antibiotics); urgent OGD for dysphagia at any age, or at 55 and over with weight loss plus pain, reflux or dyspepsia; same-day admission for vomiting blood or black stool; FBC, ferritin, LFT, amylase or lipase; ECG if chest pain; USS biliary; trial of PPI; stop NSAIDs
 D gerd|GORD||2
 D pu|Peptic ulcer disease||1.2
 D gast|Gastritis / functional dyspepsia||1.5
@@ -6407,9 +6499,10 @@ D panc|Pancreatitis|!|0.3
 D mi|Cardiac (angina, MI)|!|0.3
 D hpylori|Helicobacter pylori infection||0.8
 D gastropar|Gastroparesis||0.2
+D pcan|Pancreatic cancer|!|0.1
 Y Oesophagus (reflux)|gerd|Reflux,Exacerbating factors
 Y Stomach and duodenum|pu,gast,hpylori,gastropar|Timing,Stomach
-Y Cancer|ca|Alarm features
+Y Cancer|ca,pcan|Alarm features
 Y Gallbladder and pancreas|gall,panc|Radiation
 Y Heart|mi|Cardiac
 G Pain (SOCRATES)
@@ -6430,7 +6523,7 @@ H Character|pick|Character:
 H Radiation|pick|Radiates to:
 * Through to the back {panc:2,pu:1} @10
 - Right shoulder {gall:3} @11
-- Arm or jaw {mi:3} @12
+! Arm or jaw {mi:3} @12
 H Timing|pick|Timing:
 * At night, eased by eating (duodenal) {pu:3} @13
 * Worse straight after food (gastric) {pu:2} @14
@@ -6463,6 +6556,7 @@ N Any of these needs an urgent endoscopy.
 ! Tiredness or pallor (anaemia) {ca:1,pu:1} @32
 ! Vomiting blood or black stool {ca:1,pu:1} @33
 ! New symptoms over 55 {ca:3} @34
+! Yellow eyes, dark urine or pale stools {pcan:4,gall:2} @x900
 H Cardiac|pick
 * Sweating with the pain {mi:4} @35
 G Background for this complaint
@@ -6475,7 +6569,7 @@ H Drugs and habits|pick|Takes:
 - Periods of stress {pu:1} @x300
 H Past history|pick|Past history:
 * H. pylori or ulcer {hpylori:2,pu:1} @40
-- Gallstones {panc:2,gall:1} @41
+- Gallstones {gall:3,panc:2} @41
 - Diabetes with early satiety and vomiting {gastropar:6} @42
 - Hypertension, IHD or smoker {mi:2} @x20
 H Family history|pick|Family history:
@@ -6513,7 +6607,7 @@ E Rectal examination|pick
 
 @postop|Post-operative review / complication|Emergency|Surgery
 SC qsofa,news
-I Check the operation note and post-operative day (POD); full vitals, NEWS2, urine output and fluid balance chart; wound inspection and swab; drain output and character; FBC, CRP, U&E, calcium after neck surgery, lactate, blood, urine and wound cultures; CXR; urine dip; Doppler leg (DVT) or CTPA (PE); CT abdomen and pelvis for collection or leak; early senior review
+I Check the operation note and post-operative day (POD); full vitals, NEWS2, urine output and fluid balance chart; wound inspection and swab; drain output and character; FBC, CRP, U&E, calcium after neck surgery, lactate, blood, urine and wound cultures; CXR; urine dip; Doppler leg (DVT) or CTPA (PE); CT abdomen and pelvis for collection or leak; early senior review; ECG and troponin if chest pain, breathless or unwell; airway swelling after neck surgery: open the wound at once
 D bleed|Haemorrhage (primary, reactionary or secondary)|!|0.5
 D atel|Atelectasis / chest infection||1.5
 D uti|UTI / catheter infection||1
@@ -6527,20 +6621,22 @@ D ileus|Paralytic ileus||0.7
 D hypoca|Hypocalcaemia (after thyroid or parathyroid surgery)||0.2
 D drug|Drug or transfusion reaction||0.3
 D line|Cannula or line infection / phlebitis||0.4
+D mi|Myocardial infarction or injury|!|0.15
 Y Wind (chest)|atel|Wind: chest
 Y Water (urine)|uti,ret|Water: urine
 Y Walking (clots)|vte|Walking: legs
 Y Wound and bleeding|wi,dehis,bleed|Wound and bleeding
 Y Wonder drugs and lines|drug,line,hypoca|Wonder drugs and lines
 Y Inside the abdomen|leak,abs,ileus|Inside the abdomen
+Y Heart|mi|Wind: chest
 G The operation and the timing
 M Immediate · Early · Late|Under 6 h: bleeding, shock, breathing, arrhythmia, anaphylaxis · 6 to 72 h: atelectasis, aspiration, retention, UTI, phlebitis · over 72 h: wound infection, dehiscence, abscess, leak, DVT/PE, sepsis
 H When did it start|one|Problem began:
 N Read the operation note first: what was done, when, and any complications.
 * Within hours of surgery {bleed:2} @0
-- Days 1 to 2 (wind: chest) {atel:5} @1
+- Days 1 to 2 (wind: chest) {atel:3,mi:1,bleed:1} @1
 - Days 3 to 4 (water: urine) {uti:5,ret:2} @2
-- Days 5 to 6 (walking: legs and lungs) {vte:5} @3
+- Days 5 to 6 (walking: legs and lungs) {vte:3,leak:3,wi:2} @3
 - Day 7 or later (wound, collection, leak, secondary bleeding) {wi:3,abs:3,leak:3,dehis:2,bleed:1} @4
 H The operation|pick|Operation:
 * Bowel surgery with an anastomosis {leak:2,ileus:1} @5
@@ -6554,13 +6650,14 @@ H Wind: chest|pick
 * Breathless {atel:2,vte:2} @11
 ! Pleuritic chest pain {vte:3} @12
 - Not breathing deeply or mobilising {atel:2} @13
+! Central chest tightness, sweating or palpitations {mi:5} @x900
 H Water: urine|pick
 * Burning or frequency {uti:3} @17
 * Cannot pass urine, lower abdominal discomfort {ret:4} @18
 H Walking: legs|pick
 * Calf pain or swelling {vte:3} @21
 H Wound and bleeding|pick
-! Hoarse voice or noisy breathing after neck surgery {bleed:2,hypoca:1} @x501
+! Hoarse voice or noisy breathing after neck surgery {bleed:5,hypoca:1} @x501
 * Pain, redness or swelling {wi:2} @14
 * Discharge {wi:2} @15
 ! Burst open, or pink fluid leaking on coughing {dehis:3} @16
