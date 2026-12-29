@@ -1,6 +1,6 @@
 /* Offline: the whole app is one page, so it can never load half old and half new.
    The page is fetched fresh when there is internet and falls back to the saved copy after 3 seconds or when offline. */
-const V = 'bhe-next-c677bdcde3', CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './legacy.json'];
+const V = 'bhe-next-5cc167ec07', CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './legacy.json'];
 const scope = new URL(self.registration.scope).pathname;
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(CORE.map(u => new Request(u, {cache: 'reload'}))))); });
 /* browsers sometimes lose that first request to take over, so the page repeats it while this version is still waiting */
